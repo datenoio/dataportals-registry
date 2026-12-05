@@ -1,0 +1,69 @@
+access_mode:
+- open
+- restricted
+api: true
+api_status: active
+catalog_type: Data marketplace
+content_types:
+- dataset
+coverage:
+- location:
+    country:
+      id: World
+      name: World
+    level: 10
+    macroregion:
+      id: '001'
+      name: World
+description: Domain name datasets for 1,500+ TLDs (full domain lists, newly registered
+  and deleted domains, WHOIS registrar and DNS provider lists), sold by subscription.
+  Free CC BY 4.0 datasets are open without an account (the NetAPI Top 1M websites and
+  live lists of compromised domains and IP addresses), and a JSON API covers lookups
+  and new-domain search.
+endpoints:
+- type: openapi
+  url: https://raw.githubusercontent.com/coderockers/netapi/main/openapi.yaml
+id: netapicom
+langs:
+- id: EN
+  name: English
+link: https://netapi.com/
+name: NetAPI
+owner:
+  link: https://netapi.com/
+  location:
+    country:
+      id: CY
+      name: Cyprus
+    level: 20
+  name: CodeRockers LTD
+  type: Business
+properties:
+  has_doi: false
+  is_national: false
+rights:
+  license_id: null
+  license_name: null
+  license_url: null
+  privacy_policy_url: https://netapi.com/privacy/
+  rights_type: granular
+  tos_url: https://netapi.com/tos/
+software:
+  id: custom
+  name: Custom software
+status: active
+tags:
+- marketplace
+- data marketplace
+- domain names
+- DNS
+- WHOIS
+- internet measurement
+- security
+- threat intelligence
+- has_api
+topics:
+- id: TECH
+  name: Science and technology
+  type: eudatatheme
+uid: cdi00013864
