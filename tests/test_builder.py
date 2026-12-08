@@ -755,6 +755,25 @@ class TestAddBatchManifest:
         assert record["langs"] == [{"id": "PT", "name": "Portuguese"}]
         assert record["owner"]["location"]["subregion"]["id"] == "PT-08"
 
+    def test_second_batch_in_other_country_gets_next_uid(self, temp_dir, monkeypatch):
+        builder, scheduled_dir = self._prepare(temp_dir, monkeypatch)
+        first = self._write_manifest(temp_dir, [
+            {"url": "https://dados-faro.example.pt", "name": "Faro", "software": "ckan",
+             "country": "PT"},
+        ])
+        assert list(builder._add_batch_manifest(first)["assigned_uids"].values()) == [
+            "temp00000001"
+        ]
+        # without the high-water mark, only the full tree scan sees the PT record
+        os.remove(builder.UID_HIGH_WATER_FILE)
+        second = self._write_manifest(temp_dir, [
+            {"url": "https://dati-milano.example.it", "name": "Milano", "software": "ckan",
+             "country": "IT"},
+        ])
+        assert list(builder._add_batch_manifest(second)["assigned_uids"].values()) == [
+            "temp00000002"
+        ]
+
     def test_skips_export_duplicates(self, temp_dir, monkeypatch):
         builder, _ = self._prepare(temp_dir, monkeypatch)
         manifest = self._write_manifest(temp_dir, [
@@ -814,8 +833,7 @@ class TestAssignDryrun:
     def test_dryrun_does_not_write(self, temp_dir, monkeypatch):
         import builder
 
-        monkeypatch.setattr(builder, "_query_export_uid_collisions", lambda uids: {})
-        monkeypatch.setattr(builder, "_export_uid_numbers", lambda prefix: set())
+        monkeypatch.setattr(builder, "_read_export_uids", lambda: {})
         entries_dir = os.path.join(temp_dir, "entities")
         os.makedirs(entries_dir, exist_ok=True)
         path = os.path.join(entries_dir, "sample.yaml")
@@ -839,8 +857,7 @@ class TestAssignInvalidUid:
     def test_reassigns_nine_digit_uids(self, temp_dir, monkeypatch):
         import builder
 
-        monkeypatch.setattr(builder, "_query_export_uid_collisions", lambda uids: {})
-        monkeypatch.setattr(builder, "_export_uid_numbers", lambda prefix: set())
+        monkeypatch.setattr(builder, "_read_export_uids", lambda: {})
         entries_dir = os.path.join(temp_dir, "entities")
         os.makedirs(entries_dir, exist_ok=True)
 
@@ -882,9 +899,10 @@ class TestUidAllocation:
         """Write records with tree_uids plus one without a uid; return its new uid."""
         import builder
 
-        monkeypatch.setattr(builder, "_query_export_uid_collisions", lambda uids: {})
         monkeypatch.setattr(
-            builder, "_export_uid_numbers", lambda prefix: set(exported)
+            builder,
+            "_read_export_uids",
+            lambda: {builder._format_uid("cdi", n): f"gone{n}" for n in exported},
         )
         entries_dir = os.path.join(temp_dir, "entities")
         os.makedirs(entries_dir, exist_ok=True)
@@ -941,6 +959,59 @@ class TestUidAllocation:
         with pytest.raises(RuntimeError, match="legacy block"):
             builder._next_available_uid_numbers(used, 1)
 
+    def test_removed_top_uid_gone_from_yaml_and_exports_is_not_reused(
+        self, temp_dir, monkeypatch
+    ):
+        # cdi00000003 was the highest uid. Its record is deleted and the exports
+        # are rebuilt without it; only the high-water mark remembers it.
+        import builder
+
+        with open(builder.UID_HIGH_WATER_FILE, "w", encoding="utf8") as f:
+            f.write("cdi: 3\n")
+        uid = self._assign_one(temp_dir, monkeypatch, ["cdi00000001", "cdi00000002"])
+        assert uid == "cdi00000004"
+
+    def test_high_water_is_raised_and_never_lowered(self, temp_dir, monkeypatch):
+        import builder
+
+        with open(builder.UID_HIGH_WATER_FILE, "w", encoding="utf8") as f:
+            f.write("cdi: 1\ntemp: 50\n")
+        assert self._assign_one(temp_dir, monkeypatch, ["cdi00000001"]) == "cdi00000002"
+        assert builder._read_uid_high_water("cdi") == 2
+        assert builder._read_uid_high_water("temp") == 50
+
+        builder._raise_uid_high_water({"a.yaml": "cdi00000001", "b.yaml": "temp00000007"})
+        assert builder._read_uid_high_water("cdi") == 2
+        assert builder._read_uid_high_water("temp") == 50
+
+    def test_dryrun_leaves_high_water_alone(self, temp_dir, monkeypatch):
+        import builder
+
+        monkeypatch.setattr(builder, "_read_export_uids", lambda: {})
+        entries_dir = os.path.join(temp_dir, "entities")
+        os.makedirs(entries_dir, exist_ok=True)
+        with open(os.path.join(entries_dir, "new.yaml"), "w", encoding="utf8") as f:
+            f.write("id: new\n")
+        builder.assign_by_dir("cdi", entries_dir, dryrun=True)
+        assert not os.path.exists(builder.UID_HIGH_WATER_FILE)
+        assert builder._read_uid_high_water("cdi") == 0
+
+    def test_registry_high_water_covers_registry_uids(self):
+        """data/reference/uid_high_water.yaml is at or above every uid in the tree."""
+        import builder
+        from dpr.yaml_io import Loader
+
+        path = os.path.join(builder._REPO_ROOT, "data", "reference", "uid_high_water.yaml")
+        with open(path, encoding="utf8") as f:
+            marks = yaml.load(f, Loader=Loader)
+        for prefix, root in (("cdi", builder.ROOT_DIR), ("temp", builder.SCHEDULED_DIR)):
+            below_block = {
+                n
+                for n in builder._collect_used_uid_numbers([root], prefix)
+                if n < builder.UID_LEGACY_BLOCK_START
+            }
+            assert max(below_block, default=0) <= marks[prefix]
+
     def test_export_uid_numbers_reads_parquet(self, temp_dir, monkeypatch):
         import duckdb
 
@@ -959,11 +1030,13 @@ class TestUidAllocation:
         finally:
             con.close()
 
-        assert builder._export_uid_numbers("cdi") == {3}
-        assert builder._export_uid_numbers("temp") == {9}
-        assert builder._query_export_uid_collisions(
-            ["cdi00000003", "cdi00000004"]
-        ) == {"cdi00000003": "gone"}
+        exported = builder._read_export_uids()
+        assert exported == {"cdi00000003": "gone", "temp00000009": "sched"}
+        assert builder._export_uid_numbers("cdi", exported) == {3}
+        assert builder._export_uid_numbers("temp", exported) == {9}
+        builder._raise_on_export_collisions(["cdi00000004"], exported)
+        with pytest.raises(ValueError, match="cdi00000003 \\(export id: gone\\)"):
+            builder._raise_on_export_collisions(["cdi00000003"], exported)
 
 
 class TestAssignNew:
@@ -973,8 +1046,7 @@ class TestAssignNew:
         import builder
 
         monkeypatch.setattr(builder, "_REPO_ROOT", temp_dir)
-        monkeypatch.setattr(builder, "_query_export_uid_collisions", lambda uids: {})
-        monkeypatch.setattr(builder, "_export_uid_numbers", lambda prefix: set())
+        monkeypatch.setattr(builder, "_read_export_uids", lambda: {})
         monkeypatch.setattr(builder, "_collect_used_uid_numbers", lambda dirs, prefix: set())
         entities_dir = os.path.join(temp_dir, "data", "entities", "US", "Federal", "opendata")
         scheduled_dir = os.path.join(temp_dir, "data", "scheduled", "US", "opendata")
@@ -1008,7 +1080,7 @@ class TestAssignNew:
 
     def test_skips_uids_still_in_exports(self, temp_dir, monkeypatch):
         builder, entities_dir, _ = self._setup_repo(temp_dir, monkeypatch)
-        monkeypatch.setattr(builder, "_export_uid_numbers", lambda prefix: {7})
+        monkeypatch.setattr(builder, "_read_export_uids", lambda: {"cdi00000007": "gone"})
         path = os.path.join(entities_dir, "needsuid.yaml")
         with open(path, "w", encoding="utf8") as f:
             f.write("id: needsuid\n")
@@ -1030,11 +1102,12 @@ class TestAssignNew:
 
     def test_collision_aborts_before_writes(self, temp_dir, monkeypatch):
         builder, entities_dir, _ = self._setup_repo(temp_dir, monkeypatch)
+        # allocation ignores the exports here, as a bug would; the collision
+        # check must still stop the write
         monkeypatch.setattr(
-            builder,
-            "_query_export_uid_collisions",
-            lambda uids: {"cdi00000001": "otherrecord"},
+            builder, "_read_export_uids", lambda: {"cdi00000001": "otherrecord"}
         )
+        monkeypatch.setattr(builder, "_export_uid_numbers", lambda prefix, exported: set())
         path = os.path.join(entities_dir, "needsuid.yaml")
         with open(path, "w", encoding="utf8") as f:
             f.write("id: needsuid\n")
@@ -1047,7 +1120,7 @@ class TestAssignNew:
 
     def test_missing_exports_warn_and_continue(self, temp_dir, monkeypatch):
         builder, entities_dir, _ = self._setup_repo(temp_dir, monkeypatch)
-        monkeypatch.setattr(builder, "_query_export_uid_collisions", lambda uids: None)
+        monkeypatch.setattr(builder, "_read_export_uids", lambda: None)
         path = os.path.join(entities_dir, "needsuid.yaml")
         with open(path, "w", encoding="utf8") as f:
             f.write("id: needsuid\n")
