@@ -749,6 +749,16 @@ def stats(output="country_software.csv"):
 
 UID_NUMERIC_WIDTH = 8
 UID_NUMERIC_MAX = 10 ** UID_NUMERIC_WIDTH - 1
+# Legacy block: cdi99990001 was hand-set on one record in July 2026 (commit
+# 6683c18ea9), and max+1 then handed out cdi99990002-cdi99999999. Those uids
+# stay as they are. The allocator ignores the block when it looks for the
+# highest uid and never allocates inside it.
+UID_LEGACY_BLOCK_START = 99_990_001
+# Highest uid number ever assigned, per prefix. Every assign path reads it and
+# raises it after writing, so a uid survives the deletion of its record and the
+# rebuild of the exports.
+UID_HIGH_WATER_FILE = os.path.join(_REPO_ROOT, "data", "reference", "uid_high_water.yaml")
+_UID_PARTS_RE = re.compile(r"^([a-z]+)(\d{%d})$" % UID_NUMERIC_WIDTH)
 _UID_LINE_RE = re.compile(r"^uid:\s*\S+.*$", re.MULTILINE)
 
 
@@ -772,34 +782,62 @@ def _format_uid(prefix, num):
 
 
 def _next_available_uid_numbers(used, count):
-    """Allocate unused 8-digit UID numbers, wrapping to gaps after overflow."""
+    """Allocate `count` UID numbers after the highest used one (max+1).
+
+    Numbers in the legacy block (>= UID_LEGACY_BLOCK_START) do not count as the
+    highest. Gaps are never filled: a gap can be the uid of a deleted record,
+    and downstream consumers join on uid.
+    """
     if count <= 0:
         return []
-    used = set(used)
-    allocated = []
-    start = 1
-    if used:
-        highest = max(used)
-        if highest < UID_NUMERIC_MAX:
-            start = highest + 1
-
-    def _candidates(begin):
-        for number in range(begin, UID_NUMERIC_MAX + 1):
-            yield number
-        if begin > 1:
-            for number in range(1, begin):
-                yield number
-
-    for number in _candidates(start):
-        if number in used:
-            continue
-        allocated.append(number)
-        used.add(number)
-        if len(allocated) >= count:
-            return allocated
-    raise RuntimeError(
-        f"Exhausted {UID_NUMERIC_WIDTH}-digit UID space; cannot assign {count} UIDs"
+    highest = max(
+        (number for number in used if number < UID_LEGACY_BLOCK_START), default=0
     )
+    start = highest + 1
+    if start + count > UID_LEGACY_BLOCK_START:
+        raise RuntimeError(
+            f"Cannot assign {count} UIDs after {highest}: the numbers would reach "
+            f"the legacy block at {UID_LEGACY_BLOCK_START}"
+        )
+    return list(range(start, start + count))
+
+
+def _load_uid_high_water():
+    """Return {prefix: highest number ever assigned} from UID_HIGH_WATER_FILE."""
+    try:
+        with open(UID_HIGH_WATER_FILE, "r", encoding="utf8") as handle:
+            data = yaml.load(handle, Loader=Loader) or {}
+    except FileNotFoundError:
+        return {}
+    return {prefix: int(number) for prefix, number in data.items()}
+
+
+def _read_uid_high_water(prefix):
+    """Return the highest uid number ever assigned for prefix, or 0."""
+    return _load_uid_high_water().get(prefix, 0)
+
+
+def _raise_uid_high_water(assignments):
+    """Raise the stored mark to the highest uid in assignments; never lower it."""
+    data = _load_uid_high_water()
+    changed = False
+    for uid in assignments.values():
+        match = _UID_PARTS_RE.match(uid)
+        if not match:
+            continue
+        prefix, number = match.group(1), int(match.group(2))
+        if number > data.get(prefix, 0):
+            data[prefix] = number
+            changed = True
+    if not changed:
+        return
+    lines = [
+        "# Highest uid number ever assigned, per prefix. Written by",
+        "# `builder.py assign` and add-batch. Never lower these numbers.",
+    ]
+    lines += [f"{prefix}: {data[prefix]}" for prefix in sorted(data)]
+    with open(UID_HIGH_WATER_FILE, "w", encoding="utf8") as handle:
+        handle.write("\n".join(lines) + "\n")
 
 
 def _upsert_uid_in_yaml(filepath, new_uid):
@@ -835,13 +873,16 @@ def assign_by_dir(prefix="cdi", dirpath=ROOT_DIR, dryrun=False, check_exports=Tr
     logger.info("Processed %d", len(files))
     if not needs_assign:
         return
+    exported = _read_export_uids() if check_exports else None
+    used |= _export_uid_numbers(prefix, exported)
+    used.add(_read_uid_high_water(prefix))
     numbers = _next_available_uid_numbers(used, len(needs_assign))
     assignments = {
         filepath: _format_uid(prefix, number)
         for filepath, number in zip(needs_assign, numbers)
     }
     if check_exports:
-        _raise_on_export_collisions(list(assignments.values()))
+        _raise_on_export_collisions(list(assignments.values()), exported)
     _write_uid_assignments(assignments, dryrun=dryrun)
 
 
@@ -928,51 +969,63 @@ def _git_yaml_files_since(ref, repo_root=None):
     return sorted(set(files))
 
 
-def _query_export_uid_collisions(uids):
-    """Return {uid: record_id} for uids already present in dataset exports.
+def _read_export_uids():
+    """Return {uid: record_id} for every record in the dataset exports.
 
     Reads datasets.duckdb read-only; falls back to full.parquet on lock.
-    Returns None when no export exists (caller warns and continues).
+    Returns None when no export exists.
     """
-    if not uids:
-        return {}
     import duckdb
 
     db_path = os.path.join(DATASETS_DIR, "datasets.duckdb")
     parquet_path = os.path.join(DATASETS_DIR, "full.parquet")
-    placeholders = ", ".join(["?"] * len(uids))
     if os.path.exists(db_path):
         try:
             con = duckdb.connect(db_path, read_only=True)
             try:
-                rows = con.execute(
-                    f"SELECT uid, id FROM catalogs WHERE uid IN ({placeholders})",
-                    list(uids),
-                ).fetchall()
+                rows = con.execute("SELECT uid, id FROM catalogs").fetchall()
             finally:
                 con.close()
-            return {uid: rid for uid, rid in rows}
+            return {uid: rid for uid, rid in rows if uid}
         except Exception as exc:
             logger.warning("DuckDB export unreadable (%s); falling back to parquet", exc)
     if os.path.exists(parquet_path):
         con = duckdb.connect(":memory:")
         try:
             rows = con.execute(
-                f"SELECT uid, id FROM read_parquet(?) WHERE uid IN ({placeholders})",
-                [parquet_path, *uids],
+                "SELECT uid, id FROM read_parquet(?)", [parquet_path]
             ).fetchall()
         finally:
             con.close()
-        return {uid: rid for uid, rid in rows}
+        return {uid: rid for uid, rid in rows if uid}
     return None
 
 
-def _raise_on_export_collisions(uids):
-    """Fail loudly when any of the to-be-assigned UIDs already exists in exports."""
-    collisions = _query_export_uid_collisions(uids)
-    if collisions is None:
+def _export_uid_numbers(prefix, exported):
+    """Return the uid numbers with this prefix in exported ({uid: id} or None).
+
+    Allocation counts them as used, so the uid of a record deleted since the
+    last build is not handed out again.
+    """
+    numbers = set()
+    for uid in exported or {}:
+        number = _valid_uid_number(uid, prefix)
+        if number is not None:
+            numbers.add(number)
+    return numbers
+
+
+def _raise_on_export_collisions(uids, exported):
+    """Fail loudly when a to-be-assigned uid is already in the exports.
+
+    exported is the {uid: id} map from _read_export_uids(), or None when no
+    export exists. Allocation already counts export uids as used, so this is
+    an assertion that catches a bug before any file is written.
+    """
+    if exported is None:
         logger.warning("Dataset exports not found; skipping UID collision cross-check")
         return
+    collisions = {uid: exported[uid] for uid in uids if uid in exported}
     if collisions:
         details = ", ".join(
             f"{uid} (export id: {rid})" for uid, rid in sorted(collisions.items())
@@ -1000,6 +1053,7 @@ def assign_new(dryrun=False):
     entity_files = [f for f in files if os.path.abspath(f).startswith(entities_prefix)]
     scheduled_files = [f for f in files if os.path.abspath(f).startswith(scheduled_prefix)]
 
+    exported = _read_export_uids()
     all_assignments = {}
     for prefix, group, scan_dir in (
         ("cdi", entity_files, ROOT_DIR),
@@ -1008,13 +1062,14 @@ def assign_new(dryrun=False):
         if not group:
             continue
         used = _collect_used_uid_numbers([scan_dir], prefix)
+        used |= _export_uid_numbers(prefix, exported)
         all_assignments.update(_compute_uid_assignments(group, prefix, used))
 
     if not all_assignments:
         typer.echo("All changed files already have valid UIDs")
         return {}
 
-    _raise_on_export_collisions(list(all_assignments.values()))
+    _raise_on_export_collisions(list(all_assignments.values()), exported)
     _write_uid_assignments(all_assignments, dryrun=dryrun)
     typer.echo(f"Assigned {len(all_assignments)} UIDs to changed files")
     return all_assignments
@@ -1030,7 +1085,7 @@ def assign(
     if new:
         try:
             assign_new(dryrun=dryrun)
-        except ValueError as e:
+        except (ValueError, RuntimeError) as e:
             typer.echo(str(e), err=True)
             raise typer.Exit(1)
         return
@@ -1039,7 +1094,7 @@ def assign(
             assign_by_dir("cdi", ROOT_DIR, dryrun=dryrun)
         else:
             assign_by_dir("temp", SCHEDULED_DIR, dryrun=dryrun)
-    except ValueError as e:
+    except (ValueError, RuntimeError) as e:
         typer.echo(str(e), err=True)
         raise typer.Exit(1)
 
@@ -1557,11 +1612,14 @@ def run_validate_yaml(
 
     uid_errors = _duplicate_uid_errors(filenames)
     errors.extend(uid_errors)
+    key_errors = _repeated_key_errors(filenames)
+    errors.extend(key_errors)
 
     typer.echo(f"\nValidation complete:")
     typer.echo(f"  Total files: {total}")
     typer.echo(f"  Valid: {valid}")
     typer.echo(f"  Duplicate uids: {len(uid_errors)}")
+    typer.echo(f"  Repeated keys: {len(key_errors)}")
     typer.echo(f"  Errors: {len(errors)}")
 
     if errors:
@@ -1977,9 +2035,46 @@ def _duplicate_uid_errors(filenames=None, dirpaths=None):
     return errors
 
 
+_TOP_LEVEL_KEY_RE = re.compile(r"^([A-Za-z_][\w-]*):", re.MULTILINE)
+
+
+def _repeated_key_errors(filenames=None, dirpaths=None):
+    """Return (filepath, message) errors for top-level keys written twice.
+
+    PyYAML keeps the last value of a repeated key without a warning, while the
+    uid-line scans read the first, so a repeated `uid:` makes them disagree.
+    With filenames=None every YAML file under dirpaths is checked.
+    """
+    if filenames is None:
+        filenames = []
+        for dirpath in dirpaths or [ROOT_DIR, SCHEDULED_DIR]:
+            if os.path.exists(dirpath):
+                filenames.extend(_iter_yaml_files(dirpath))
+    errors = []
+    for filepath in filenames:
+        try:
+            with open(filepath, "r", encoding="utf8") as handle:
+                text = handle.read()
+        except OSError:
+            continue
+        key_lines = defaultdict(list)
+        for lineno, line in enumerate(text.splitlines(), start=1):
+            match = _TOP_LEVEL_KEY_RE.match(line)
+            if match:
+                key_lines[match.group(1)].append(lineno)
+        for key, linenos in key_lines.items():
+            if len(linenos) > 1:
+                where = ", ".join(str(n) for n in linenos)
+                errors.append(
+                    (filepath, f"repeated top-level key '{key}' (lines {where})")
+                )
+    return errors
+
+
 def _compute_uid_assignments(filepaths, prefix, used_numbers):
     """Compute {filepath: new_uid} for files lacking a valid uid. No writes."""
     used = set(used_numbers)
+    used.add(_read_uid_high_water(prefix))
     needs_assign = []
     for filepath in filepaths:
         with open(filepath, "r", encoding="utf8") as handle:
@@ -2010,13 +2105,15 @@ def _write_uid_assignments(assignments, dryrun=False):
         if dryrun:
             continue
         _upsert_uid_in_yaml(filepath, new_uid)
+    if not dryrun:
+        _raise_uid_high_water(assignments)
 
 
 def assign_uids_for_files(filepaths, prefix, used_numbers):
     """Assign UIDs to files lacking a valid one, given the global used-number set.
 
     Scoped alternative to assign_by_dir: allocation still respects every used
-    number known from the exports plus the affected directories.
+    number passed in, the uid high-water mark and the files themselves.
     """
     assignments = _compute_uid_assignments(filepaths, prefix, used_numbers)
     _write_uid_assignments(assignments)
@@ -2139,13 +2236,7 @@ def _add_batch_manifest(filename, scheduled=True, detect=False):
             if number is not None:
                 used_numbers.add(number)
         root_dir = SCHEDULED_DIR if scheduled else ROOT_DIR
-        affected_dirs = sorted(
-            {
-                os.path.join(root_dir, os.path.relpath(f, root_dir).split(os.sep)[0])
-                for f in written_files
-            }
-        )
-        used_numbers |= _collect_used_uid_numbers(affected_dirs, prefix)
+        used_numbers |= _collect_used_uid_numbers([root_dir], prefix)
         assigned = assign_uids_for_files(written_files, prefix, used_numbers)
 
     return {
