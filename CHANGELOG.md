@@ -19,6 +19,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Python support was documented as 3.10–3.12, but `duckdb==2.0.1` does not install on 3.10. Supported versions are now 3.11–3.13, and CI runs the tests on all three.
 
 - **Duplicate UIDs**: 177 `uid` values were shared by 385 catalog records (up to 7 records per value). Each value now stays with one record and the other 208 records get new UIDs `cdi00043952`–`cdi00044159`, a range never used in git history. The record that keeps a value is the one added to git first; for 36 pairs added in the same commit it is the first by path, except `cdi00020014`, which stays with `w3clovportallirmmfr` as in v1.4.0. The old → new mapping is in `dataquality/uid_reassignments_2026-11-21.jsonl`.
+- **UID allocator**: when the highest uid reached `cdi99999999`, `builder.py assign` wrapped around and filled numbering gaps from `cdi00000001`. A gap can be the uid of a deleted record. Now `assign` takes the next number after the highest uid in the YAML tree or the dataset exports, and it never fills gaps. The block `cdi99990001`–`cdi99999999` does not count as the highest uid. `techroleru` was added with `cdi99990001` in July 2026, and 9,944 records then got the numbers after it. Those records keep their uids. The next new uid is `cdi00044160`.
+- **UIDs reused in published releases**: 154 uids name one catalog in an earlier release and an unrelated catalog in a later one.
+  - By the release where the new catalog first appears: v1.20.0 (10), v1.21.0 (64), v1.23.0 (35) and v1.24.0 (45).
+  - Example: `cdi00000467` is `wwwoffenedatenkoelnde` up to v1.8.0 and `eisecowasint` from v1.21.0.
+  - One more is not released yet. `cdi00022605` was `researchrepositorywvuedu` up to v1.16.0 and is now on `wisdomdhhsnhgov`.
+  - Nothing is renumbered: each uid stays with its current record. When you join exports from different releases on `uid`, compare `id` as well.
+  - `dataquality/uid_reuse_2026-12-08.jsonl` has one row per uid whose record `id` changed between two releases. Each row has the earlier and later `id`, `link` and release.
+  - `previous_id_current_uid` gives the earlier record's uid today when that record still exists. It does for 33 of the 154.
+  - `same_site` is `true` when both links are on the same host or one host is a subdomain of the other, which usually means the same catalog under a new `id`.
+  - Besides the 155 reuse rows, the file has 3 same-site `id` changes in v1.22.0–v1.23.0 and 96 `id` changes from v1.1.0 to v1.19.0. Of those 96, 55 are same-site. The other 41 mix renames that moved to a new host (`datagovmd` → `datasetgovmd`) with records that moved to another uid.
+  - Changes from the 2026-11-21 duplicate-UID fix are in `uid_reassignments_2026-11-21.jsonl` and are not repeated.
 - **`validate-yaml` exit code**: schema errors now exit with code 1. Before, the command returned 1 but Typer ignored the return value, so the CI step always passed.
 - **CI on `main`**: `website/static/llms.txt` and `website/static/.well-known/llms.txt` are synced with the root `llms.txt` again. `promote_scheduled.py --id` now exits with code 1 when `data/scheduled/` does not exist.
 
