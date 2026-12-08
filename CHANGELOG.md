@@ -23,13 +23,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **UIDs reused in published releases**: 154 uids name one catalog in an earlier release and an unrelated catalog in a later one.
   - By the release where the new catalog first appears: v1.20.0 (10), v1.21.0 (64), v1.23.0 (35) and v1.24.0 (45).
   - Example: `cdi00000467` is `wwwoffenedatenkoelnde` up to v1.8.0 and `eisecowasint` from v1.21.0.
-  - One more is not released yet. `cdi00022605` was `researchrepositorywvuedu` up to v1.16.0 and is now on `wisdomdhhsnhgov`.
   - Nothing is renumbered: each uid stays with its current record. When you join exports from different releases on `uid`, compare `id` as well.
   - `dataquality/uid_reuse_2026-12-08.jsonl` has one row per uid whose record `id` changed between two releases. Each row has the earlier and later `id`, `link` and release.
   - `previous_id_current_uid` gives the earlier record's uid today when that record still exists. It does for 33 of the 154.
   - `same_site` is `true` when both links are on the same host or one host is a subdomain of the other, which usually means the same catalog under a new `id`.
-  - Besides the 155 reuse rows, the file has 3 same-site `id` changes in v1.22.0–v1.23.0 and 96 `id` changes from v1.1.0 to v1.19.0. Of those 96, 55 are same-site. The other 41 mix renames that moved to a new host (`datagovmd` → `datasetgovmd`) with records that moved to another uid.
+  - Besides the 154 reuse rows, the file has 3 same-site `id` changes in v1.22.0–v1.23.0 and 96 `id` changes from v1.1.0 to v1.19.0. Of those 96, 55 are same-site. The other 41 mix renames that moved to a new host (`datagovmd` → `datasetgovmd`) with records that moved to another uid.
   - Changes from the 2026-11-21 duplicate-UID fix are in `uid_reassignments_2026-11-21.jsonl` and are not repeated.
+- **Repeated `uid` lines**: `wisdomdhhsnhgov.yaml` had a stray `uid: cdi00022605` line above its own `uid: cdi00022607`. PyYAML keeps the last value, so every export lists the record as `cdi00022607`. The `uid:`-line scans in `assign` and `validate-yaml` read the first line, so to them the record looked like `cdi00022605`, which was `researchrepositorywvuedu` up to v1.16.0. The stray line is removed, and `cdi00022605` stays retired. `travelbiturismodeportugalpt.yaml` had its `uid: cdi99994796` line twice, and the copy is removed. No published uid changes.
 - **`validate-yaml` exit code**: schema errors now exit with code 1. Before, the command returned 1 but Typer ignored the return value, so the CI step always passed.
 - **CI on `main`**: `website/static/llms.txt` and `website/static/.well-known/llms.txt` are synced with the root `llms.txt` again. `promote_scheduled.py --id` now exits with code 1 when `data/scheduled/` does not exist.
 
