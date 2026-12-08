@@ -1575,11 +1575,14 @@ def run_validate_yaml(
 
     uid_errors = _duplicate_uid_errors(filenames)
     errors.extend(uid_errors)
+    key_errors = _repeated_key_errors(filenames)
+    errors.extend(key_errors)
 
     typer.echo(f"\nValidation complete:")
     typer.echo(f"  Total files: {total}")
     typer.echo(f"  Valid: {valid}")
     typer.echo(f"  Duplicate uids: {len(uid_errors)}")
+    typer.echo(f"  Repeated keys: {len(key_errors)}")
     typer.echo(f"  Errors: {len(errors)}")
 
     if errors:
@@ -1992,6 +1995,42 @@ def _duplicate_uid_errors(filenames=None, dirpaths=None):
                 os.path.relpath(p, _REPO_ROOT) for p in sorted(others)
             )
             errors.append((filepath, f"duplicate uid {uid} (also in: {shared})"))
+    return errors
+
+
+_TOP_LEVEL_KEY_RE = re.compile(r"^([A-Za-z_][\w-]*):", re.MULTILINE)
+
+
+def _repeated_key_errors(filenames=None, dirpaths=None):
+    """Return (filepath, message) errors for top-level keys written twice.
+
+    PyYAML keeps the last value of a repeated key without a warning, while the
+    uid-line scans read the first, so a repeated `uid:` makes them disagree.
+    With filenames=None every YAML file under dirpaths is checked.
+    """
+    if filenames is None:
+        filenames = []
+        for dirpath in dirpaths or [ROOT_DIR, SCHEDULED_DIR]:
+            if os.path.exists(dirpath):
+                filenames.extend(_iter_yaml_files(dirpath))
+    errors = []
+    for filepath in filenames:
+        try:
+            with open(filepath, "r", encoding="utf8") as handle:
+                text = handle.read()
+        except OSError:
+            continue
+        key_lines = defaultdict(list)
+        for lineno, line in enumerate(text.splitlines(), start=1):
+            match = _TOP_LEVEL_KEY_RE.match(line)
+            if match:
+                key_lines[match.group(1)].append(lineno)
+        for key, linenos in key_lines.items():
+            if len(linenos) > 1:
+                where = ", ".join(str(n) for n in linenos)
+                errors.append(
+                    (filepath, f"repeated top-level key '{key}' (lines {where})")
+                )
     return errors
 
 

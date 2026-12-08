@@ -29,7 +29,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - `same_site` is `true` when both links are on the same host or one host is a subdomain of the other, which usually means the same catalog under a new `id`.
   - Besides the 154 reuse rows, the file has 3 same-site `id` changes in v1.22.0–v1.23.0 and 96 `id` changes from v1.1.0 to v1.19.0. Of those 96, 55 are same-site. The other 41 mix renames that moved to a new host (`datagovmd` → `datasetgovmd`) with records that moved to another uid.
   - Changes from the 2026-11-21 duplicate-UID fix are in `uid_reassignments_2026-11-21.jsonl` and are not repeated.
-- **Repeated `uid` lines**: `wisdomdhhsnhgov.yaml` had a stray `uid: cdi00022605` line above its own `uid: cdi00022607`. PyYAML keeps the last value, so every export lists the record as `cdi00022607`. The `uid:`-line scans in `assign` and `validate-yaml` read the first line, so to them the record looked like `cdi00022605`, which was `researchrepositorywvuedu` up to v1.16.0. The stray line is removed, and `cdi00022605` stays retired. `travelbiturismodeportugalpt.yaml` had its `uid: cdi99994796` line twice, and the copy is removed. No published uid changes.
+- **Repeated `uid` lines**: `wisdomdhhsnhgov.yaml` had a stray `uid: cdi00022605` line above its own `uid: cdi00022607`. PyYAML keeps the last value, so every export lists the record as `cdi00022607`. The `uid:`-line scans in `assign` and `validate-yaml` read the first line, so to them the record looked like `cdi00022605`, which was `researchrepositorywvuedu` up to v1.16.0. The stray line is removed, and `cdi00022605` stays retired. `travelbiturismodeportugalpt.yaml` had its `uid: cdi99994796` line twice, and `wwwstatcangcca.yaml` had its `api_status: active` line twice. Both copies are removed. No published value changes.
 - **`validate-yaml` exit code**: schema errors now exit with code 1. Before, the command returned 1 but Typer ignored the return value, so the CI step always passed.
 - **CI on `main`**: `website/static/llms.txt` and `website/static/.well-known/llms.txt` are synced with the root `llms.txt` again. `promote_scheduled.py --id` now exits with code 1 when `data/scheduled/` does not exist.
 
@@ -37,7 +37,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - `ruff check` runs in CI with a narrow, bug-only rule set (`pyproject.toml`).
 - Test and lint dependencies (`pytest`, `pytest-cov`, `pytest-mock`, `jsonschema`, `ruff`) move to `requirements-dev.txt`. CI installs the pinned set in `requirements.lock`.
-- `validate-yaml` checks that every `uid` is unique across `data/entities/` and `data/scheduled/`, in every mode (`--file`, `--id`, `--changed` and a full run), and `tests/test_uid_uniqueness.py` checks the same for the registry data.
+- `validate-yaml` checks that every `uid` is unique across `data/entities/` and `data/scheduled/`, in every mode (`--file`, `--id`, `--changed` and a full run), and `tests/test_uid_uniqueness.py` checks the same for the registry data. Every mode also fails on a file that repeats a top-level key, such as two `uid:` lines. A full run checks every file under `data/entities/` and `data/scheduled/`, and the test checks the registry data.
 - OpenSpec proposal `update-committed-dataset-exports`: stop tracking `full.jsonl`, `full.jsonl.zst` and `datasets.duckdb` in git, and keep them as release assets. Proposal only; nothing changes until it is approved.
 
 ### Changed
