@@ -30,30 +30,16 @@ endpoints:
 - type: oaipmh20
   url: https://metadaten.geoportal-bw.de/geonetwork/srv/eng/oaipmh?verb=Identify
   version: '2.0'
+- type: openapi
+  url: https://metadaten.geoportal-bw.de/geonetwork/srv/v2/api-docs
+  version: '2'
+- type: opensearch
+  url: https://metadaten.geoportal-bw.de/geonetwork/srv/eng/portal.opensearch
+  version: '1.0'
 - type: geonetwork:selections
   url: https://metadaten.geoportal-bw.de/geonetwork/srv/api/selections
 - type: geonetwork:site
   url: https://metadaten.geoportal-bw.de/geonetwork/srv/api/site
-- type: geonetwork:query
-  url: https://www.geoportal-bw.de/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://www.geoportal-bw.de/geonetwork/srv/api/records
-- type: openapi
-  url: https://www.geoportal-bw.de/geonetwork/srv/v2/api-docs
-  version: '2'
-- type: csw202
-  url: https://www.geoportal-bw.de/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: opensearch
-  url: https://www.geoportal-bw.de/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://www.geoportal-bw.de/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
-- type: geonetwork:selections
-  url: https://www.geoportal-bw.de/geonetwork/srv/api/selections
-- type: geonetwork:site
-  url: https://www.geoportal-bw.de/geonetwork/srv/api/site
 id: metadatengeoportalbwde
 langs:
 - id: DE
@@ -61,7 +47,7 @@ langs:
 link: https://metadaten.geoportal-bw.de/geonetwork
 name: Metainformationssystem GDI-BW
 owner:
-  link: https://www.geoportal-bw.de
+  link: https://www.lgl-bw.de
   location:
     country:
       id: DE
@@ -70,7 +56,7 @@ owner:
     subregion:
       id: DE-BW
       name: Baden-Württemberg
-  name: Baden-Württemberg
+  name: State Office for Geoinformation and Land Development Baden-Württemberg
   type: Regional government
 properties:
   has_doi: true
@@ -78,9 +64,9 @@ rights:
   license_id: null
   license_name: null
   license_url: null
-  privacy_policy_url: null
+  privacy_policy_url: https://www.geoportal-bw.de/datenschutz
   rights_type: granular
-  tos_url: null
+  tos_url: https://www.geoportal-bw.de/nutzungsbedingungen
 software:
   id: geonetwork
   name: GeoNetwork

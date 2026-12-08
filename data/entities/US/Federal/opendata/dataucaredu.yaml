@@ -27,6 +27,8 @@ endpoints:
 - type: ckan:package-list
   url: https://data.ucar.edu/api/3/action/package_list
   version: '3'
+- type: sitemap
+  url: https://data.ucar.edu/sitemap.xml
 id: dataucaredu
 langs:
 - id: EN
@@ -47,9 +49,9 @@ rights:
   license_id: null
   license_name: null
   license_url: null
-  privacy_policy_url: null
-  rights_type: unknown
-  tos_url: null
+  privacy_policy_url: http://www.ucar.edu/privacy-policy
+  rights_type: granular
+  tos_url: https://www.ucar.edu/terms-of-use
 software:
   id: ckan
   name: CKAN
