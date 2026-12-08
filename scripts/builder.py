@@ -749,6 +749,11 @@ def stats(output="country_software.csv"):
 
 UID_NUMERIC_WIDTH = 8
 UID_NUMERIC_MAX = 10 ** UID_NUMERIC_WIDTH - 1
+# Legacy block: cdi99990001 was hand-set on one record in July 2026 (commit
+# 6683c18ea9), and max+1 then handed out cdi99990002-cdi99999999. Those uids
+# stay as they are. The allocator ignores the block when it looks for the
+# highest uid and never allocates inside it.
+UID_LEGACY_BLOCK_START = 99_990_001
 _UID_LINE_RE = re.compile(r"^uid:\s*\S+.*$", re.MULTILINE)
 
 
@@ -772,34 +777,24 @@ def _format_uid(prefix, num):
 
 
 def _next_available_uid_numbers(used, count):
-    """Allocate unused 8-digit UID numbers, wrapping to gaps after overflow."""
+    """Allocate `count` UID numbers after the highest used one (max+1).
+
+    Numbers in the legacy block (>= UID_LEGACY_BLOCK_START) do not count as the
+    highest. Gaps are never filled: a gap can be the uid of a deleted record,
+    and downstream consumers join on uid.
+    """
     if count <= 0:
         return []
-    used = set(used)
-    allocated = []
-    start = 1
-    if used:
-        highest = max(used)
-        if highest < UID_NUMERIC_MAX:
-            start = highest + 1
-
-    def _candidates(begin):
-        for number in range(begin, UID_NUMERIC_MAX + 1):
-            yield number
-        if begin > 1:
-            for number in range(1, begin):
-                yield number
-
-    for number in _candidates(start):
-        if number in used:
-            continue
-        allocated.append(number)
-        used.add(number)
-        if len(allocated) >= count:
-            return allocated
-    raise RuntimeError(
-        f"Exhausted {UID_NUMERIC_WIDTH}-digit UID space; cannot assign {count} UIDs"
+    highest = max(
+        (number for number in used if number < UID_LEGACY_BLOCK_START), default=0
     )
+    start = highest + 1
+    if start + count > UID_LEGACY_BLOCK_START:
+        raise RuntimeError(
+            f"Cannot assign {count} UIDs after {highest}: the numbers would reach "
+            f"the legacy block at {UID_LEGACY_BLOCK_START}"
+        )
+    return list(range(start, start + count))
 
 
 def _upsert_uid_in_yaml(filepath, new_uid):
@@ -835,6 +830,8 @@ def assign_by_dir(prefix="cdi", dirpath=ROOT_DIR, dryrun=False, check_exports=Tr
     logger.info("Processed %d", len(files))
     if not needs_assign:
         return
+    if check_exports:
+        used |= _export_uid_numbers(prefix)
     numbers = _next_available_uid_numbers(used, len(needs_assign))
     assignments = {
         filepath: _format_uid(prefix, number)
@@ -928,43 +925,63 @@ def _git_yaml_files_since(ref, repo_root=None):
     return sorted(set(files))
 
 
-def _query_export_uid_collisions(uids):
-    """Return {uid: record_id} for uids already present in dataset exports.
+def _read_export_uids():
+    """Return {uid: record_id} for every record in the dataset exports.
 
     Reads datasets.duckdb read-only; falls back to full.parquet on lock.
-    Returns None when no export exists (caller warns and continues).
+    Returns None when no export exists.
     """
-    if not uids:
-        return {}
     import duckdb
 
     db_path = os.path.join(DATASETS_DIR, "datasets.duckdb")
     parquet_path = os.path.join(DATASETS_DIR, "full.parquet")
-    placeholders = ", ".join(["?"] * len(uids))
     if os.path.exists(db_path):
         try:
             con = duckdb.connect(db_path, read_only=True)
             try:
-                rows = con.execute(
-                    f"SELECT uid, id FROM catalogs WHERE uid IN ({placeholders})",
-                    list(uids),
-                ).fetchall()
+                rows = con.execute("SELECT uid, id FROM catalogs").fetchall()
             finally:
                 con.close()
-            return {uid: rid for uid, rid in rows}
+            return {uid: rid for uid, rid in rows if uid}
         except Exception as exc:
             logger.warning("DuckDB export unreadable (%s); falling back to parquet", exc)
     if os.path.exists(parquet_path):
         con = duckdb.connect(":memory:")
         try:
             rows = con.execute(
-                f"SELECT uid, id FROM read_parquet(?) WHERE uid IN ({placeholders})",
-                [parquet_path, *uids],
+                "SELECT uid, id FROM read_parquet(?)", [parquet_path]
             ).fetchall()
         finally:
             con.close()
-        return {uid: rid for uid, rid in rows}
+        return {uid: rid for uid, rid in rows if uid}
     return None
+
+
+def _query_export_uid_collisions(uids):
+    """Return {uid: record_id} for uids already present in dataset exports.
+
+    Returns None when no export exists (caller warns and continues).
+    """
+    if not uids:
+        return {}
+    exported = _read_export_uids()
+    if exported is None:
+        return None
+    return {uid: exported[uid] for uid in uids if uid in exported}
+
+
+def _export_uid_numbers(prefix):
+    """Return the uid numbers with this prefix found in the dataset exports.
+
+    Allocation counts them as used, so the uid of a record deleted since the
+    last build is not handed out again.
+    """
+    numbers = set()
+    for uid in _read_export_uids() or {}:
+        number = _valid_uid_number(uid, prefix)
+        if number is not None:
+            numbers.add(number)
+    return numbers
 
 
 def _raise_on_export_collisions(uids):
@@ -1008,6 +1025,7 @@ def assign_new(dryrun=False):
         if not group:
             continue
         used = _collect_used_uid_numbers([scan_dir], prefix)
+        used |= _export_uid_numbers(prefix)
         all_assignments.update(_compute_uid_assignments(group, prefix, used))
 
     if not all_assignments:
@@ -1030,7 +1048,7 @@ def assign(
     if new:
         try:
             assign_new(dryrun=dryrun)
-        except ValueError as e:
+        except (ValueError, RuntimeError) as e:
             typer.echo(str(e), err=True)
             raise typer.Exit(1)
         return
@@ -1039,7 +1057,7 @@ def assign(
             assign_by_dir("cdi", ROOT_DIR, dryrun=dryrun)
         else:
             assign_by_dir("temp", SCHEDULED_DIR, dryrun=dryrun)
-    except ValueError as e:
+    except (ValueError, RuntimeError) as e:
         typer.echo(str(e), err=True)
         raise typer.Exit(1)
 

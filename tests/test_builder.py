@@ -815,6 +815,7 @@ class TestAssignDryrun:
         import builder
 
         monkeypatch.setattr(builder, "_query_export_uid_collisions", lambda uids: {})
+        monkeypatch.setattr(builder, "_export_uid_numbers", lambda prefix: set())
         entries_dir = os.path.join(temp_dir, "entities")
         os.makedirs(entries_dir, exist_ok=True)
         path = os.path.join(entries_dir, "sample.yaml")
@@ -835,10 +836,11 @@ class TestAssignDryrun:
 class TestAssignInvalidUid:
     """assign_by_dir must repair overflowed UIDs without rewriting YAML bodies."""
 
-    def test_reassigns_nine_digit_uids_using_gaps(self, temp_dir, monkeypatch):
+    def test_reassigns_nine_digit_uids(self, temp_dir, monkeypatch):
         import builder
 
         monkeypatch.setattr(builder, "_query_export_uid_collisions", lambda uids: {})
+        monkeypatch.setattr(builder, "_export_uid_numbers", lambda prefix: set())
         entries_dir = os.path.join(temp_dir, "entities")
         os.makedirs(entries_dir, exist_ok=True)
 
@@ -873,6 +875,97 @@ class TestAssignInvalidUid:
         assert re.search(r"^(cdi|temp)\d{8}$", yaml.safe_load(invalid_text)["uid"])
 
 
+class TestUidAllocation:
+    """New uids are max+1: no wraparound into gaps, no reuse of removed uids."""
+
+    def _assign_one(self, temp_dir, monkeypatch, tree_uids, exported=()):
+        """Write records with tree_uids plus one without a uid; return its new uid."""
+        import builder
+
+        monkeypatch.setattr(builder, "_query_export_uid_collisions", lambda uids: {})
+        monkeypatch.setattr(
+            builder, "_export_uid_numbers", lambda prefix: set(exported)
+        )
+        entries_dir = os.path.join(temp_dir, "entities")
+        os.makedirs(entries_dir, exist_ok=True)
+        for i, uid in enumerate(tree_uids):
+            path = os.path.join(entries_dir, f"rec{i}.yaml")
+            with open(path, "w", encoding="utf8") as f:
+                f.write(f"id: rec{i}\nuid: {uid}\n")
+        new_path = os.path.join(entries_dir, "newrec.yaml")
+        with open(new_path, "w", encoding="utf8") as f:
+            f.write("id: newrec\n")
+        builder.assign_by_dir("cdi", entries_dir, dryrun=False)
+        with open(new_path, encoding="utf8") as f:
+            return yaml.safe_load(f)["uid"]
+
+    def test_no_wraparound_with_stray_near_max_uids(self, temp_dir, monkeypatch):
+        # cdi99999998/cdi99999999 sit in the legacy block and must not make
+        # the allocator wrap around to cdi00000001
+        uid = self._assign_one(
+            temp_dir, monkeypatch, ["cdi00000005", "cdi99999998", "cdi99999999"]
+        )
+        assert uid == "cdi00000006"
+
+    def test_removed_uid_in_gap_is_not_reused(self, temp_dir, monkeypatch):
+        # cdi00000002 belonged to a deleted record: the gap stays empty
+        uid = self._assign_one(
+            temp_dir, monkeypatch, ["cdi00000001", "cdi00000003", "cdi99999999"]
+        )
+        assert uid == "cdi00000004"
+
+    def test_removed_top_uid_still_in_exports_is_not_reused(
+        self, temp_dir, monkeypatch
+    ):
+        # cdi00000003 was the highest uid; its record is deleted from YAML but
+        # the exports still list it
+        uid = self._assign_one(
+            temp_dir,
+            monkeypatch,
+            ["cdi00000001", "cdi00000002"],
+            exported={1, 2, 3},
+        )
+        assert uid == "cdi00000004"
+
+    def test_allocator_ignores_legacy_block(self):
+        import builder
+
+        used = {1, 5, builder.UID_LEGACY_BLOCK_START, 99999999}
+        assert builder._next_available_uid_numbers(used, 2) == [6, 7]
+        assert builder._next_available_uid_numbers(set(), 1) == [1]
+
+    def test_allocator_refuses_to_enter_legacy_block(self):
+        import builder
+
+        used = {builder.UID_LEGACY_BLOCK_START - 1}
+        with pytest.raises(RuntimeError, match="legacy block"):
+            builder._next_available_uid_numbers(used, 1)
+
+    def test_export_uid_numbers_reads_parquet(self, temp_dir, monkeypatch):
+        import duckdb
+
+        import builder
+
+        monkeypatch.setattr(builder, "DATASETS_DIR", temp_dir)
+        parquet_path = os.path.join(temp_dir, "full.parquet")
+        con = duckdb.connect(":memory:")
+        try:
+            con.execute(
+                "COPY (SELECT * FROM (VALUES ('cdi00000003', 'gone'), "
+                "('temp00000009', 'sched'), (NULL, 'nouid')) AS t(uid, id)) "
+                "TO ? (FORMAT PARQUET)",
+                [parquet_path],
+            )
+        finally:
+            con.close()
+
+        assert builder._export_uid_numbers("cdi") == {3}
+        assert builder._export_uid_numbers("temp") == {9}
+        assert builder._query_export_uid_collisions(
+            ["cdi00000003", "cdi00000004"]
+        ) == {"cdi00000003": "gone"}
+
+
 class TestAssignNew:
     """assign --new: incremental, git-scoped, export-cross-checked UID assignment."""
 
@@ -881,6 +974,7 @@ class TestAssignNew:
 
         monkeypatch.setattr(builder, "_REPO_ROOT", temp_dir)
         monkeypatch.setattr(builder, "_query_export_uid_collisions", lambda uids: {})
+        monkeypatch.setattr(builder, "_export_uid_numbers", lambda prefix: set())
         monkeypatch.setattr(builder, "_collect_used_uid_numbers", lambda dirs, prefix: set())
         entities_dir = os.path.join(temp_dir, "data", "entities", "US", "Federal", "opendata")
         scheduled_dir = os.path.join(temp_dir, "data", "scheduled", "US", "opendata")
@@ -911,6 +1005,18 @@ class TestAssignNew:
             assert yaml.safe_load(f)["uid"] == "cdi00000005"
         with open(untouched, encoding="utf8") as f:
             assert "uid" not in yaml.safe_load(f)
+
+    def test_skips_uids_still_in_exports(self, temp_dir, monkeypatch):
+        builder, entities_dir, _ = self._setup_repo(temp_dir, monkeypatch)
+        monkeypatch.setattr(builder, "_export_uid_numbers", lambda prefix: {7})
+        path = os.path.join(entities_dir, "needsuid.yaml")
+        with open(path, "w", encoding="utf8") as f:
+            f.write("id: needsuid\n")
+
+        monkeypatch.setattr(builder, "_git_changed_yaml_files", lambda: [path])
+        assigned = builder.assign_new()
+        # cdi00000007 is in the exports (a record deleted since the last build)
+        assert assigned[path] == "cdi00000008"
 
     def test_scheduled_files_get_temp_prefix(self, temp_dir, monkeypatch):
         builder, _, scheduled_dir = self._setup_repo(temp_dir, monkeypatch)
