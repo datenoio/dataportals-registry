@@ -1,8 +1,8 @@
 access_mode:
-- open
+- restricted
 api: false
 api_status: uncertain
-catalog_type: Scientific data repository
+catalog_type: Data marketplace
 content_types:
 - dataset
 coverage:
@@ -10,18 +10,19 @@ coverage:
     country:
       id: World
       name: World
-    level: 20
+    level: 10
     macroregion:
-      id: World
+      id: '001'
       name: World
 description: Project Sonar internet-wide scan datasets covering DNS, TLS, HTTP, and
-  related internet measurements.
+  related internet measurements. Access is granted on a commercial basis to qualified
+  organizations.
 id: opendatarapid7com
 langs:
 - id: EN
   name: English
-link: https://opendata.rapid7.com
-name: Rapid7 Open Data
+link: https://sonardata.rapid7.com
+name: Rapid7 Sonar Data
 owner:
   link: https://www.rapid7.com
   location:
@@ -48,11 +49,11 @@ software:
   name: Custom software
 status: active
 tags:
-- scientific
+- marketplace
+- data marketplace
 - computer science
 - internet measurement
 - security
-- research data
 topics:
 - id: TECH
   name: Science and technology
