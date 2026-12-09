@@ -19,6 +19,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Python support was documented as 3.10–3.12, but `duckdb==2.0.1` does not install on 3.10. Supported versions are now 3.11–3.13, and CI runs the tests on all three.
 
 - **Duplicate UIDs**: 177 `uid` values were shared by 385 catalog records (up to 7 records per value). Each value now stays with one record and the other 208 records get new UIDs `cdi00043952`–`cdi00044159`, a range never used in git history. The record that keeps a value is the one added to git first; for 36 pairs added in the same commit it is the first by path, except `cdi00020014`, which stays with `w3clovportallirmmfr` as in v1.4.0. The old → new mapping is in `dataquality/uid_reassignments_2026-11-21.jsonl`.
+- **UID allocator**: when the highest uid reached `cdi99999999`, `builder.py assign` wrapped around and filled numbering gaps from `cdi00000001`. A gap can be the uid of a deleted record. Now `assign` takes the next number after the highest uid in the YAML tree, the dataset exports or `data/reference/uid_high_water.yaml`, and it never fills gaps. The high-water file keeps the highest number ever assigned per prefix. Every assign path raises it after writing and never lowers it, so a uid stays retired after its record is deleted and the exports are rebuilt. It starts at `cdi: 44159` and `temp: 999999`, the highest numbers found in git history below the legacy block. `add-batch` now scans the whole `data/entities/` or `data/scheduled/` tree for used uids, not only the folders it wrote. The block `cdi99990001`–`cdi99999999` does not count as the highest uid. `techroleru` was added with `cdi99990001` in July 2026, and 9,944 records then got the numbers after it. Those records keep their uids. The next new uid is `cdi00044160`.
+- **UIDs reused in published releases**: 154 uids name one catalog in an earlier release and an unrelated catalog in a later one.
+  - By the release where the new catalog first appears: v1.20.0 (10), v1.21.0 (64), v1.23.0 (35) and v1.24.0 (45).
+  - Example: `cdi00000467` is `wwwoffenedatenkoelnde` up to v1.8.0 and `eisecowasint` from v1.21.0.
+  - Nothing is renumbered: each uid stays with its current record. When you join exports from different releases on `uid`, compare `id` as well.
+  - `dataquality/uid_reuse_2026-12-08.jsonl` has one row per uid whose record `id` changed between two releases. Each row has the earlier and later `id`, `link` and release.
+  - `previous_id_current_uid` gives the earlier record's uid today when that record still exists. It does for 33 of the 154.
+  - `same_site` is `true` when both links are on the same host or one host is a subdomain of the other, which usually means the same catalog under a new `id`.
+  - `kind` tells the rows apart. To get the 154 reused uids, filter on `kind == "reuse"`.
+    - `reuse` (154): the uid moved to an unrelated catalog between v1.20.0 and v1.24.0.
+    - `rename` (77): probably the same catalog under a new `id`. 58 rows are same-site. The other 19, from v1.1.0–v1.19.0, moved to a new host (`datagovmd` → `datasetgovmd`); these were checked by eye.
+    - `moved` (22): from v1.1.0–v1.17.0, where the earlier record still exists under another uid (`previous_id_current_uid`).
+  - Changes from the 2026-11-21 duplicate-UID fix are in `uid_reassignments_2026-11-21.jsonl` and are not repeated.
+- **Repeated `uid` lines**: `wisdomdhhsnhgov.yaml` had a stray `uid: cdi00022605` line above its own `uid: cdi00022607`. PyYAML keeps the last value, so every export lists the record as `cdi00022607`. The `uid:`-line scans in `assign` and `validate-yaml` read the first line, so to them the record looked like `cdi00022605`, which was `researchrepositorywvuedu` up to v1.16.0. The stray line is removed, and `cdi00022605` stays retired. `travelbiturismodeportugalpt.yaml` had its `uid: cdi99994796` line twice, and `wwwstatcangcca.yaml` had its `api_status: active` line twice. Both copies are removed. No published value changes.
 - **`validate-yaml` exit code**: schema errors now exit with code 1. Before, the command returned 1 but Typer ignored the return value, so the CI step always passed.
 - **CI on `main`**: `website/static/llms.txt` and `website/static/.well-known/llms.txt` are synced with the root `llms.txt` again. `promote_scheduled.py --id` now exits with code 1 when `data/scheduled/` does not exist.
 
@@ -26,7 +40,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - `ruff check` runs in CI with a narrow, bug-only rule set (`pyproject.toml`).
 - Test and lint dependencies (`pytest`, `pytest-cov`, `pytest-mock`, `jsonschema`, `ruff`) move to `requirements-dev.txt`. CI installs the pinned set in `requirements.lock`.
-- `validate-yaml` checks that every `uid` is unique across `data/entities/` and `data/scheduled/`, in every mode (`--file`, `--id`, `--changed` and a full run), and `tests/test_uid_uniqueness.py` checks the same for the registry data.
+- `validate-yaml` checks that every `uid` is unique across `data/entities/` and `data/scheduled/`, in every mode (`--file`, `--id`, `--changed` and a full run), and `tests/test_uid_uniqueness.py` checks the same for the registry data. Every mode also fails on a file that repeats a top-level key, such as two `uid:` lines. A full run checks every file under `data/entities/` and `data/scheduled/`, and the test checks the registry data.
 - OpenSpec proposal `update-committed-dataset-exports`: stop tracking `full.jsonl`, `full.jsonl.zst` and `datasets.duckdb` in git, and keep them as release assets. Proposal only; nothing changes until it is approved.
 
 ### Changed

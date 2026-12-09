@@ -7,6 +7,16 @@ import pytest
 from pathlib import Path
 
 
+@pytest.fixture(autouse=True)
+def _isolated_uid_high_water(tmp_path_factory, monkeypatch):
+    """Point the uid high-water file at a temp file, so tests never read or
+    raise data/reference/uid_high_water.yaml."""
+    import builder
+
+    path = tmp_path_factory.mktemp("uid_high_water") / "uid_high_water.yaml"
+    monkeypatch.setattr(builder, "UID_HIGH_WATER_FILE", str(path))
+
+
 @pytest.fixture
 def temp_dir():
     """Create a temporary directory for test files"""
