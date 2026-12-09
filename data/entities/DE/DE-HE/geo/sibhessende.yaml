@@ -22,28 +22,14 @@ description: A catalog to manage spatially referenced resources via GeoNetwork. 
   provides powerful metadata editing and search functions as well as an interactive
   web map viewer.
 endpoints:
-- type: geonetwork:query
-  url: https://sibhessen.de/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://sibhessen.de/geonetwork/srv/api/records
-- type: openapi
-  url: https://sibhessen.de/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://sibhessen.de/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://sibhessen.de/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
 - type: oaipmh20
   url: https://sibhessen.de/geonetwork/srv/eng/oaipmh?verb=Identify
   version: '2.0'
 - type: geonetwork:site
   url: https://sibhessen.de/geonetwork/srv/api/site
-- type: opensearch
-  url: https://sibhessen.de/portal.opensearch
-- type: dcat:xml
-  url: https://sibhessen.de/geonetwork/srv/api/records?accept=application/rdf+xml
 id: sibhessende
 langs:
 - id: DE

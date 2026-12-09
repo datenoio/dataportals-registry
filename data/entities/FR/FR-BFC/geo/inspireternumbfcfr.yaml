@@ -21,25 +21,7 @@ coverage:
 description: GeoNetwork opensource permet de partager des informations géographiques
   thématiques entre divers acteurs. Ce catalogue regroupe des jeux de données conformes
   aux spécifications INSPIRE.
-endpoints:
-- type: geonetwork:query
-  url: https://inspire.ternum-bfc.fr/geonetwork/srv/eng/q
-- type: openapi
-  url: https://inspire.ternum-bfc.fr/geonetwork/srv/v2/api-docs
-  version: '2'
-- type: csw202
-  url: https://inspire.ternum-bfc.fr/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: opensearch
-  url: https://inspire.ternum-bfc.fr/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://inspire.ternum-bfc.fr/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
-- type: geonetwork:site
-  url: https://inspire.ternum-bfc.fr/geonetwork/srv/api/site
-- type: opensearch
-  url: https://inspire.ternum-bfc.fr/portal.opensearch
+endpoints: []
 id: inspireternumbfcfr
 langs:
 - id: FR

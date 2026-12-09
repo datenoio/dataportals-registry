@@ -18,10 +18,6 @@ coverage:
 description: Data catalog providing access to geospatial datasets and metadata managed
   by IDERA.
 endpoints:
-- type: geonetwork:query
-  url: http://servicios.idera.gob.ar/geonetwork/srv/eng/q
-- type: csw202
-  url: http://servicios.idera.gob.ar/geonetwork/srv/api
 - type: csw202
   url: http://servicios.idera.gob.ar/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
@@ -30,8 +26,6 @@ endpoints:
   version: '2.0'
 - type: geonetwork:site
   url: http://servicios.idera.gob.ar/geonetwork/srv/api/site
-- type: opensearch
-  url: http://servicios.idera.gob.ar/portal.opensearch
 id: serviciosideragobar
 langs:
 - id: ES

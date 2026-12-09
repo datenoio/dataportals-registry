@@ -20,21 +20,7 @@ coverage:
       name: Entre Ríos
 description: GeoNetwork is a catalog application to manage spatially referenced resources,
   providing metadata editing and search functions.
-endpoints:
-- type: geonetwork:query
-  url: https://geoservicios.entrerios.gov.ar/geonetwork/srv/eng/q
-- type: openapi
-  url: https://geoservicios.entrerios.gov.ar/geonetwork/srv/v2/api-docs
-  version: '2'
-- type: csw202
-  url: https://geoservicios.entrerios.gov.ar/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: opensearch
-  url: https://geoservicios.entrerios.gov.ar/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://geoservicios.entrerios.gov.ar/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
+endpoints: []
 id: geoserviciosentreriosgovar
 langs:
 - id: ES

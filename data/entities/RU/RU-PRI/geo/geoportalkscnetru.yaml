@@ -22,15 +22,7 @@ description: Geospatial metadata catalogue used for managing and publishing spat
   referenced resources (geodata layers, maps, services). Supports ISO19115/119/110
   and Dublin Core standards for metadata. Provides web-based search, editing, and
   visualization tools for geographic data.
-endpoints:
-- type: geonetwork:query
-  url: http://geoportal.kscnet.ru/geonetwork/srv/eng/q
-- type: csw202
-  url: http://geoportal.kscnet.ru/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: oaipmh20
-  url: http://geoportal.kscnet.ru/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
+endpoints: []
 id: geoportalkscnetru
 langs:
 - id: RU

@@ -21,22 +21,9 @@ description: The ECCC Data Catalogue provides a solution to describing, publishi
   information, supports decision making, and promotes multidisciplinary approaches
   to sustainable development.
 endpoints:
-- type: geonetwork:query
-  url: https://catalogue.ec.gc.ca/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://catalogue.ec.gc.ca/geonetwork/srv/api/records
-- type: openapi
-  url: https://catalogue.ec.gc.ca/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://catalogue.ec.gc.ca/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://catalogue.ec.gc.ca/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://catalogue.ec.gc.ca/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:selections
   url: https://catalogue.ec.gc.ca/geonetwork/srv/api/selections
 - type: geonetwork:site

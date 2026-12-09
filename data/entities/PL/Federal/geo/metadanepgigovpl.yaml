@@ -18,19 +18,9 @@ coverage:
 description: Polish Geological Institute’s metadata catalog providing geological,
   tectonic, glaciation and topographic data.
 endpoints:
-- type: geonetwork:query
-  url: https://metadane.pgi.gov.pl/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://metadane.pgi.gov.pl/geonetwork/srv/api/records
 - type: csw202
   url: https://metadane.pgi.gov.pl/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://metadane.pgi.gov.pl/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://metadane.pgi.gov.pl/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:selections
   url: https://metadane.pgi.gov.pl/geonetwork/srv/api/selections
 - type: geonetwork:site

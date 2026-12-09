@@ -23,19 +23,9 @@ description: A regional spatial and open data geoportal for the Prešov region, 
   geospatial layers (ZBGIS®), address data, and OpenStreetMap integration. It enables
   metadata editing, geospatial data discovery, and access to web maps and services.
 endpoints:
-- type: geonetwork:query
-  url: https://geopresovregion.sk/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://geopresovregion.sk/geonetwork/srv/api/records
-- type: openapi
-  url: https://geopresovregion.sk/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://geopresovregion.sk/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://geopresovregion.sk/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
 - type: oaipmh20
   url: https://geopresovregion.sk/geonetwork/srv/eng/oaipmh?verb=Identify
   version: '2.0'

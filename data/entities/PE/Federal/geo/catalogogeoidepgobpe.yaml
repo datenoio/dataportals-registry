@@ -18,22 +18,9 @@ coverage:
 description: Sistema de gestión centralizada de metadatos de información georreferenciada
   producidos por entidades públicas y privadas, conforme a la normatividad peruana.
 endpoints:
-- type: geonetwork:query
-  url: https://catalogo.geoidep.gob.pe/metadatos/srv/eng/q
-- type: geonetwork:records
-  url: https://catalogo.geoidep.gob.pe/metadatos/srv/api/records
-- type: openapi
-  url: https://catalogo.geoidep.gob.pe/metadatos/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://catalogo.geoidep.gob.pe/metadatos/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://catalogo.geoidep.gob.pe/metadatos/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://catalogo.geoidep.gob.pe/metadatos/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 id: catalogogeoidepgobpe
 langs:
 - id: ES

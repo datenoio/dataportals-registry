@@ -19,17 +19,9 @@ description: Enhances discovery of GNS Science datasets. Users can search for da
   by topic, place, and date. Contact details and conditions of use are included. Some
   datasets link to online resources.
 endpoints:
-- type: geonetwork:query
-  url: https://data.gns.cri.nz/metadata/srv/eng/q
-- type: openapi
-  url: https://data.gns.cri.nz/metadata/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://data.gns.cri.nz/metadata/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://data.gns.cri.nz/metadata/srv/eng/portal.opensearch
-  version: '1.0'
 - type: oaipmh20
   url: https://data.gns.cri.nz/metadata/srv/eng/oaipmh?verb=Identify
   version: '2.0'

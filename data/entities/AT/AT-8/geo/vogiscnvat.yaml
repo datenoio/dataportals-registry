@@ -21,26 +21,14 @@ coverage:
 description: Official geoportal for Vorarlberg, Austria, operated by a regional government
   entity
 endpoints:
-- type: geonetwork:query
-  url: https://vogis.cnv.at/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://vogis.cnv.at/geonetwork/srv/api/records
-- type: openapi
-  url: https://vogis.cnv.at/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://vogis.cnv.at/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://vogis.cnv.at/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
 - type: oaipmh20
   url: https://vogis.cnv.at/geonetwork/srv/eng/oaipmh?verb=Identify
   version: '2.0'
 - type: geonetwork:site
   url: https://vogis.cnv.at/geonetwork/srv/api/site
-- type: opensearch
-  url: https://vogis.cnv.at/portal.opensearch
 - type: geonetwork:selections
   url: https://vogis.cnv.at/geonetwork/srv/api/selections
 id: vogiscnvat

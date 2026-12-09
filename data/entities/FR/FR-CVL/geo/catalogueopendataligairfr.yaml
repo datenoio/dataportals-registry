@@ -21,9 +21,6 @@ coverage:
 description: GeoNetwork-based geospatial data catalogue for Lig'Air in Centre-Val
   de Loire.
 endpoints:
-- type: openapi
-  url: https://catalogue.opendata-ligair.fr/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://catalogue.opendata-ligair.fr/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2

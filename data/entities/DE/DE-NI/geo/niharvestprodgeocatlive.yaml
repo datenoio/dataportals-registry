@@ -26,11 +26,6 @@ endpoints:
 - type: csw202
   url: https://ni-harvest-prod.geocat.live/catalogue/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: geonetwork:query
-  url: https://ni-harvest-prod.geocat.live/catalogue/srv/eng/q
-- type: opensearch
-  url: https://ni-harvest-prod.geocat.live/catalogue/srv/eng/portal.opensearch
-  version: '1.0'
 - type: geonetwork:selections
   url: https://ni-harvest-prod.geocat.live/catalogue/srv/api/selections
 - type: geonetwork:site

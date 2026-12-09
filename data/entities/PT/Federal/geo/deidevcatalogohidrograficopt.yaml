@@ -19,22 +19,9 @@ description: Development catalog for spatially referenced resources at Instituto
   providing metadata editing and search, and access to maps and datasets related to
   hydrography and marine sciences.
 endpoints:
-- type: geonetwork:query
-  url: https://deidev-catalogo.hidrografico.pt/geonetwork/srv/eng/q
 - type: openapi
   url: https://deidev-catalogo.hidrografico.pt/geonetwork/srv/v2/api-docs
   version: '2'
-- type: csw202
-  url: https://deidev-catalogo.hidrografico.pt/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: opensearch
-  url: https://deidev-catalogo.hidrografico.pt/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://deidev-catalogo.hidrografico.pt/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
-- type: geonetwork:site
-  url: https://deidev-catalogo.hidrografico.pt/geonetwork/srv/api/site
 id: deidevcatalogohidrograficopt
 langs:
 - id: PT

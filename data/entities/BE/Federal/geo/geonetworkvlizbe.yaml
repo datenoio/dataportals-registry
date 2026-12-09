@@ -18,16 +18,9 @@ coverage:
 description: Flanders Marine Institute (VLIZ) Data Portal. Here you will find data,
   services and maps and more. Search over 847 data sets, services and maps.
 endpoints:
-- type: geonetwork:query
-  url: http://geonetwork.vliz.be/geonetwork/srv/eng/q
 - type: csw202
   url: http://geonetwork.vliz.be/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: oaipmh20
-  url: http://geonetwork.vliz.be/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
-- type: opensearch
-  url: http://geonetwork.vliz.be/portal.opensearch
 - type: geonetwork:selections
   url: http://geonetwork.vliz.be/geonetwork/srv/api/selections
 - type: geonetwork:site

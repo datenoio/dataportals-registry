@@ -18,22 +18,9 @@ coverage:
 description: Catalog for managing metadata of spatially referenced resources, providing
   search, editing, and interoperability functions based on open standards.
 endpoints:
-- type: geonetwork:query
-  url: https://metadata.bgs.ac.uk/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://metadata.bgs.ac.uk/geonetwork/srv/api/records
-- type: openapi
-  url: https://metadata.bgs.ac.uk/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://metadata.bgs.ac.uk/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://metadata.bgs.ac.uk/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://metadata.bgs.ac.uk/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:selections
   url: https://metadata.bgs.ac.uk/geonetwork/srv/api/selections
 - type: geonetwork:site

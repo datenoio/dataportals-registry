@@ -16,21 +16,7 @@ coverage:
       id: '155'
       name: Western Europe
 description: https://maps.gis.vanoord.com/search. This geoportal. managed by vanOord.
-endpoints:
-- type: geonetwork:query
-  url: https://maps.gis.vanoord.com/search/srv/eng/q
-- type: openapi
-  url: https://maps.gis.vanoord.com/search/srv/v2/api-docs
-  version: '2'
-- type: csw202
-  url: https://maps.gis.vanoord.com/search/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: opensearch
-  url: https://maps.gis.vanoord.com/search/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://maps.gis.vanoord.com/search/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
+endpoints: []
 id: mapsgisvanoordcom
 langs:
 - id: EN

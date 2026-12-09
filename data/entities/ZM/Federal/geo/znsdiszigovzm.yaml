@@ -19,10 +19,6 @@ description: Zambia National Spatial Data Infrastructure (ZNSDI) geoportal hoste
   by SMART Zambia Institute. Public GeoNetwork catalog for discovering, viewing, and
   sharing national geospatial datasets and metadata.
 endpoints:
-- type: geonetwork:query
-  url: https://znsdi.szi.gov.zm/srv/eng/q
-- type: csw202
-  url: https://znsdi.szi.gov.zm/srv/api
 - type: csw202
   url: https://znsdi.szi.gov.zm/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2

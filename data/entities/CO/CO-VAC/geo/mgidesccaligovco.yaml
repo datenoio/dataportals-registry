@@ -20,27 +20,7 @@ coverage:
       name: Valle del Cauca
 description: GeoNetwork metadata catalog of Cali's spatial data infrastructure (IDESC),
   publishing municipal geospatial metadata for the city of Cali.
-endpoints:
-- type: geonetwork:query
-  url: http://mg-idesc.cali.gov.co:8080/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: http://mg-idesc.cali.gov.co:8080/geonetwork/srv/api/records
-- type: openapi
-  url: http://mg-idesc.cali.gov.co:8080/geonetwork/srv/v2/api-docs
-  version: '2'
-- type: csw202
-  url: http://mg-idesc.cali.gov.co:8080/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: opensearch
-  url: http://mg-idesc.cali.gov.co:8080/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: http://mg-idesc.cali.gov.co:8080/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
-- type: geonetwork:site
-  url: http://mg-idesc.cali.gov.co:8080/geonetwork/srv/api/site
-- type: opensearch
-  url: http://mg-idesc.cali.gov.co:8080/portal.opensearch
+endpoints: []
 id: mgidesccaligovco
 langs:
 - id: ES

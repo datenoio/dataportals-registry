@@ -20,27 +20,7 @@ coverage:
       name: Bragança
 description: GeoNetwork metadata catalogue of the Comunidade Intermunicipal das Terras
   de Trás-os-Montes (CIM-TTM).
-endpoints:
-- type: geonetwork:query
-  url: https://ide.cim-ttm.pt/geonetwork/srv/eng/q
-- type: openapi
-  url: https://ide.cim-ttm.pt/geonetwork/srv/v2/api-docs
-  version: '2'
-- type: csw202
-  url: https://ide.cim-ttm.pt/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: opensearch
-  url: https://ide.cim-ttm.pt/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://ide.cim-ttm.pt/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
-- type: geonetwork:selections
-  url: https://ide.cim-ttm.pt/geonetwork/srv/api/selections
-- type: geonetwork:site
-  url: https://ide.cim-ttm.pt/geonetwork/srv/api/site
-- type: opensearch
-  url: https://ide.cim-ttm.pt/portal.opensearch
+endpoints: []
 id: idecimttmpt
 langs:
 - id: PT

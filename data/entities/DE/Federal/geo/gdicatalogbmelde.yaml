@@ -18,17 +18,9 @@ coverage:
 description: Dieser Metadatenkatalog stellt die Metadaten (nach ISO 19139) des Geschäftsbereichs
   des Bundesministerium für Ernährung und Landwirtschaft (BMEL) zur Verfügung.
 endpoints:
-- type: geonetwork:query
-  url: https://gdi-catalog.bmel.de/srv/eng/q
-- type: openapi
-  url: https://gdi-catalog.bmel.de/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://gdi-catalog.bmel.de/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://gdi-catalog.bmel.de/srv/eng/portal.opensearch
-  version: '1.0'
 - type: oaipmh20
   url: https://gdi-catalog.bmel.de/srv/eng/oaipmh?verb=Identify
   version: '2.0'
@@ -38,8 +30,6 @@ endpoints:
   url: https://gdi-catalog.bmel.de/srv/api/sitemap
 - type: sitemap
   url: https://gdi-catalog.bmel.de/srv/api/sitemap?format=rdf
-- type: opensearch
-  url: https://gdi-catalog.bmel.de/portal.opensearch
 - type: geonetwork:selections
   url: https://gdi-catalog.bmel.de/srv/api/selections
 id: gdicatalogbmelde

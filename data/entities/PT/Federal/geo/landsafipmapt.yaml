@@ -19,23 +19,7 @@ description: Land Surface Analysis Satellite Application Facility (LSA SAF) data
   providing access to satellite-based land surface monitoring variables (e.g., radiation,
   vegetation, evapotranspiration, wild fires) and associated products for agriculture,
   forestry, land use planning, and disaster management.
-endpoints:
-- type: geonetwork:query
-  url: https://landsaf.ipma.pt/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://landsaf.ipma.pt/geonetwork/srv/api/records
-- type: openapi
-  url: https://landsaf.ipma.pt/geonetwork/srv/v2/api-docs
-  version: '2'
-- type: csw202
-  url: https://landsaf.ipma.pt/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: opensearch
-  url: https://landsaf.ipma.pt/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://landsaf.ipma.pt/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
+endpoints: []
 id: landsafipmapt
 langs:
 - id: PT

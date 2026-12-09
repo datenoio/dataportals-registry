@@ -21,24 +21,11 @@ coverage:
 description: GeoNetwork data catalog of Câmara Municipal de Vale de Cambra (Vale de
   Cambra Municipality Council)
 endpoints:
-- type: geonetwork:query
-  url: https://sig.cm-valedecambra.pt/geonetwork/srv/eng/q
-- type: openapi
-  url: https://sig.cm-valedecambra.pt/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://sig.cm-valedecambra.pt/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://sig.cm-valedecambra.pt/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://sig.cm-valedecambra.pt/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:site
   url: https://sig.cm-valedecambra.pt/geonetwork/srv/api/site
-- type: opensearch
-  url: https://sig.cm-valedecambra.pt/portal.opensearch
 - type: geonetwork:selections
   url: https://sig.cm-valedecambra.pt/geonetwork/srv/api/selections
 id: sigcmvaledecambrapt

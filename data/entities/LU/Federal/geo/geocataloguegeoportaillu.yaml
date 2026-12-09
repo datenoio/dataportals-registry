@@ -19,17 +19,9 @@ description: Official GeoNetwork catalogue of Geoportail Luxembourg (geoportail.
   describing geographic products and INSPIRE-compliant datasets from ministries, administrations,
   and public-sector bodies.
 endpoints:
-- type: geonetwork:query
-  url: https://geocatalogue.geoportail.lu/geonetwork/srv/eng/q
 - type: csw202
   url: https://geocatalogue.geoportail.lu/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://geocatalogue.geoportail.lu/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://geocatalogue.geoportail.lu/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:selections
   url: https://geocatalogue.geoportail.lu/geonetwork/srv/api/selections
 - type: geonetwork:site

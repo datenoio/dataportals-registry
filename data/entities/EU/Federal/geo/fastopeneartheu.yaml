@@ -19,17 +19,9 @@ description: Catalog application to manage spatially referenced resources. Provi
   powerful metadata editing and search functions as well as an interactive web map
   viewer.
 endpoints:
-- type: geonetwork:query
-  url: https://fast.openearth.eu/geonetwork/srv/eng/q
-- type: openapi
-  url: https://fast.openearth.eu/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://fast.openearth.eu/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://fast.openearth.eu/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
 - type: oaipmh20
   url: https://fast.openearth.eu/geonetwork/srv/eng/oaipmh?verb=Identify
   version: '2.0'

@@ -19,16 +19,7 @@ coverage:
       id: IT-32
       name: Trentino-Alto Adige
 description: "Città Metropolitana di Firenze metadata catalogue is a geoportal published by Comune di Bolzano for Trentino-Alto Adige, using GeoNetwork. It is available at sit.comune.bolzano.it. Catalog id sitcomunebolzanoit."
-endpoints:
-- type: csw202
-  url: http://sit.comune.bolzano.it/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: opensearch
-  url: http://sit.comune.bolzano.it/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: http://sit.comune.bolzano.it/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
+endpoints: []
 id: sitcomunebolzanoit
 langs:
 - id: IT

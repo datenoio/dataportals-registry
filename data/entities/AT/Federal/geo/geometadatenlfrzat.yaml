@@ -16,20 +16,9 @@ coverage:
       id: '155'
       name: Western Europe
 endpoints:
-- type: geonetwork:query
-  url: https://geometadaten.lfrz.at/at.lfrz.discoveryservices/srv/eng/q
-- type: openapi
-  url: https://geometadaten.lfrz.at/at.lfrz.discoveryservices/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://geometadaten.lfrz.at/at.lfrz.discoveryservices/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://geometadaten.lfrz.at/at.lfrz.discoveryservices/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://geometadaten.lfrz.at/at.lfrz.discoveryservices/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:site
   url: https://geometadaten.lfrz.at/at.lfrz.discoveryservices/srv/api/site
 - type: geonetwork:selections

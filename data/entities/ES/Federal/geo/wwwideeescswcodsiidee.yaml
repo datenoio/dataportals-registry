@@ -20,17 +20,9 @@ description: Official Catalogue of INSPIRE Data and Services of Spain (CODSI). G
   harvesting. Distinct from the IDEE geoportal landing page and from the broader IDEE
   GeoNetwork catalog.
 endpoints:
-- type: geonetwork:query
-  url: https://www.idee.es/csw-codsi-idee/srv/eng/q
-- type: openapi
-  url: https://www.idee.es/csw-codsi-idee/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://www.idee.es/csw-codsi-idee/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://www.idee.es/csw-codsi-idee/srv/eng/portal.opensearch
-  version: '1.0'
 - type: oaipmh20
   url: https://www.idee.es/csw-codsi-idee/srv/eng/oaipmh?verb=Identify
   version: '2.0'

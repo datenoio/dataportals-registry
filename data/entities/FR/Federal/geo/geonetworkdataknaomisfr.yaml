@@ -17,19 +17,7 @@ coverage:
       name: Western Europe
 description: GeoNetwork metadata catalog for spatial datasets, services and maps hosted
   by DataK Naomis.
-endpoints:
-- type: csw202
-  url: https://geonetwork.datak.naomis.fr/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: oaipmh20
-  url: https://geonetwork.datak.naomis.fr/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
-- type: geonetwork:selections
-  url: https://geonetwork.datak.naomis.fr/geonetwork/srv/api/selections
-- type: geonetwork:site
-  url: https://geonetwork.datak.naomis.fr/geonetwork/srv/api/site
-- type: opensearch
-  url: https://geonetwork.datak.naomis.fr/geonetwork/api/collections/main?f=opensearch
+endpoints: []
 id: geonetworkdataknaomisfr
 langs:
 - id: FR

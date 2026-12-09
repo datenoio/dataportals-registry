@@ -19,24 +19,17 @@ description: GeoNetwork metadata catalog of CECOLDO (Centro Colombiano de Datos 
   at the Dirección General Marítima (DIMAR), publishing marine and oceanographic geospatial
   datasets for Colombia.
 endpoints:
-- type: geonetwork:query
-  url: https://cecoldo.dimar.mil.co/geonetwork/srv/eng/q
 - type: openapi
   url: https://cecoldo.dimar.mil.co/geonetwork/srv/v2/api-docs
   version: '2'
 - type: csw202
   url: https://cecoldo.dimar.mil.co/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://cecoldo.dimar.mil.co/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
 - type: oaipmh20
   url: https://cecoldo.dimar.mil.co/geonetwork/srv/eng/oaipmh?verb=Identify
   version: '2.0'
 - type: geonetwork:site
   url: https://cecoldo.dimar.mil.co/geonetwork/srv/api/site
-- type: opensearch
-  url: https://cecoldo.dimar.mil.co/portal.opensearch
 - type: geonetwork:selections
   url: https://cecoldo.dimar.mil.co/geonetwork/srv/api/selections
 id: cecoldodimarmilco

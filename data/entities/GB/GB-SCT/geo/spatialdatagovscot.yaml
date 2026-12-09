@@ -21,28 +21,13 @@ coverage:
 description: Scottish Spatial Data Infrastructure (SSDI) portal providing access to
   spatially referenced datasets.
 endpoints:
-- type: geonetwork:query
-  url: https://spatialdata.gov.scot/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://spatialdata.gov.scot/geonetwork/srv/api/records
-- type: openapi
-  url: https://spatialdata.gov.scot/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://spatialdata.gov.scot/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://spatialdata.gov.scot/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://spatialdata.gov.scot/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:selections
   url: https://spatialdata.gov.scot/geonetwork/srv/api/selections
 - type: geonetwork:site
   url: https://spatialdata.gov.scot/geonetwork/srv/api/site
-- type: opensearch
-  url: https://spatialdata.gov.scot/portal.opensearch
 id: spatialdatagovscot
 langs:
 - id: EN

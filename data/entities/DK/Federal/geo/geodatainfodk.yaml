@@ -18,20 +18,9 @@ coverage:
 description: Danish national INSPIRE/ISO 19115 metadata catalogue (GeoNetwork) for
   spatial datasets and services published by public authorities.
 endpoints:
-- type: geonetwork:query
-  url: https://geodata-info.dk/srv/eng/q
-- type: openapi
-  url: https://geodata-info.dk/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://geodata-info.dk/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://geodata-info.dk/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://geodata-info.dk/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:selections
   url: https://geodata-info.dk/srv/api/selections
 - type: geonetwork:site

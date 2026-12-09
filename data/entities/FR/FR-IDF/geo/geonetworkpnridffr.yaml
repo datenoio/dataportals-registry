@@ -19,8 +19,6 @@ coverage:
       id: FR-IDF
       name: Île-de-France
 endpoints:
-- type: geonetwork:query
-  url: https://geonetwork.pnr-idf.fr/geonetwork/srv/eng/q
 - type: openapi
   url: https://geonetwork.pnr-idf.fr/geonetwork/srv/v2/api-docs
   version: '2'
@@ -37,8 +35,6 @@ endpoints:
   url: https://geonetwork.pnr-idf.fr/geonetwork/srv/api/site
 - type: sitemap
   url: https://geonetwork.pnr-idf.fr/geonetwork/sitemap/index
-- type: opensearch
-  url: https://geonetwork.pnr-idf.fr/portal.opensearch
 description: GeoNetwork metadata catalog of the Île-de-France Regional Natural Park
   for regional geospatial data and map layers.
 id: geonetworkpnridffr

@@ -18,17 +18,9 @@ coverage:
 description: ITINERIS metaDATA HUB - GeoNetwork catalog for spatially referenced resources,
   datasets, services and maps from CNR (Consiglio Nazionale delle Ricerche).
 endpoints:
-- type: geonetwork:query
-  url: https://geonetwork.itineris.cnr.it/geonetwork/srv/eng/q
 - type: csw202
   url: https://geonetwork.itineris.cnr.it/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://geonetwork.itineris.cnr.it/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://geonetwork.itineris.cnr.it/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:selections
   url: https://geonetwork.itineris.cnr.it/geonetwork/srv/api/selections
 - type: geonetwork:site
