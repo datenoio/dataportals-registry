@@ -18,31 +18,18 @@ coverage:
 description: Data catalog for the Leibniz Institute for Baltic Sea Research Warnemünde
   (IOW) via GeoNetwork.
 endpoints:
-- type: geonetwork:query
-  url: https://iowmeta.io-warnemuende.de/geonetwork/srv/eng/q
-- type: openapi
-  url: https://iowmeta.io-warnemuende.de/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
-  url: https://iowmeta.io-warnemuende.de/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
+  url: https://iowmeta.iow.de/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://iowmeta.io-warnemuende.de/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://iowmeta.io-warnemuende.de/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:site
-  url: https://iowmeta.io-warnemuende.de/geonetwork/srv/api/site
-- type: opensearch
-  url: https://iowmeta.io-warnemuende.de/portal.opensearch
+  url: https://iowmeta.iow.de/geonetwork/srv/api/site
 id: iowmetaiowarnemuendede
 langs:
 - id: DE
   name: German
 - id: EN
   name: English
-link: https://iowmeta.io-warnemuende.de/geonetwork
+link: https://iowmeta.iow.de/geonetwork
 name: IOW Metadata Catalog
 owner:
   link: https://www.io-warnemuende.de
