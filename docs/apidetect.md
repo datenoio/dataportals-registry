@@ -16,6 +16,8 @@ Skip software IDs with no map. Do **not** guess dump paths by hand. `custom` cat
 
 Harvestable dumps (DCAT `/data.json`, `/catalog.xml`, `/catalog.rdf`, OAI-PMH, CSW, SPARQL) are written to `endpoints[]`. Do not use `catalog_export`.
 
+A probe that redirects to a sign-in page fails with `sign-in redirect`, and its URL is not written. This holds even when the sign-in page answers 200. Examples: GeoNetwork 4 `/geonetwork/signin`, geOrchestra `/?login` and `/cas/login`, OpenID Connect `/protocol/openid-connect/auth`. The match is `is_signin` in `scripts/dpr/urls.py`.
+
 ## Commands
 
 From the repository root:

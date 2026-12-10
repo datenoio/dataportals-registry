@@ -7,7 +7,7 @@ import pytest
 from dpr.jsonl import load_csv_dict, load_jsonl
 from dpr.re3data import get_re3data_identifier
 from dpr.software import load_software_definitions
-from dpr.urls import normalize_domain, normalize_url
+from dpr.urls import is_signin, normalize_domain, normalize_url
 
 
 @pytest.mark.unit
@@ -59,6 +59,28 @@ def test_normalize_url(url, expected):
 )
 def test_normalize_domain(url, expected):
     assert normalize_domain(url) == expected
+
+
+GEONETWORK = "https://geo.example.org/geonetwork"
+
+
+@pytest.mark.unit
+@pytest.mark.parametrize(
+    "url, expected",
+    [
+        (f"{GEONETWORK}/signin?node=@@nodeId@@", True),
+        ("https://localhost/geonetwork/signin?node=srv", True),
+        (f"{GEONETWORK}/srv/eng/catalog.signin?node=srv&failure=true", True),
+        ("https://sso.example.org/cas/login?service=x", True),
+        ("https://geo.example.org/geonetwork/?login", True),
+        ("https://auth.example.org/auth/realms/x/protocol/openid-connect/auth?client_id=gn", True),
+        (f"{GEONETWORK}/srv/api/records?hitsPerPage=10", False),
+        (f"{GEONETWORK}/srv/eng/catalog.search", False),
+        (None, False),
+    ],
+)
+def test_is_signin(url, expected):
+    assert is_signin(url) is expected
 
 
 @pytest.mark.unit

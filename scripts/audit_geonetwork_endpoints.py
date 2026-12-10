@@ -43,6 +43,7 @@ import typer
 import yaml
 
 from check_liveness import USER_AGENT, probe_records
+from dpr.urls import is_signin
 from dpr.yaml_io import Loader, iter_yaml_files
 
 logger = logging.getLogger(__name__)
@@ -55,12 +56,6 @@ DEFAULT_SUMMARY = REPO_ROOT / "dataquality" / "geonetwork_endpoints_audit.md"
 
 ACCEPT = "application/xml, application/json"
 MAX_HOPS = 5
-
-# A redirect to one of these paths asks the client to sign in.
-SIGNIN_RE = re.compile(
-    r"signin|login|logon|/cas/|/protocol/openid-connect/auth|/oauth2?/authorize|/saml",
-    re.IGNORECASE,
-)
 
 TLS_ERROR_TOKENS = ("sslerror", "certificate verify failed", "certificate_verify_failed")
 
@@ -112,20 +107,6 @@ def iter_geonetwork_endpoints(entities_dir: Path) -> Iterator[dict]:
 
 
 # --- probing -----------------------------------------------------------------
-
-
-def is_signin(url: Optional[str]) -> bool:
-    """True when a redirect target is a sign-in or login page.
-
-    Matches sign-in paths (GeoNetwork /signin, CAS /cas/login, ...) and the
-    ``?login`` query that geOrchestra's security proxy uses.
-    """
-    if not url:
-        return False
-    parsed = urlparse(url)
-    if SIGNIN_RE.search(parsed.path):
-        return True
-    return "login" in {part.split("=", 1)[0].lower() for part in parsed.query.split("&") if part}
 
 
 def is_tls_error(error: Optional[str]) -> bool:

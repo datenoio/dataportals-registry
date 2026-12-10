@@ -7,7 +7,6 @@ from audit_geonetwork_endpoints import (
     apply_to_file,
     classify,
     follow_chain,
-    is_signin,
     remove_endpoints,
 )
 from dpr.yaml_io import Loader
@@ -21,22 +20,6 @@ def _endpoint(etype, url):
 
 def _row(code, location=None, error=None, via="requests"):
     return {"http_code": code, "location": location, "error": error, "via": via}
-
-
-@pytest.mark.unit
-@pytest.mark.parametrize(
-    "url, expected",
-    [
-        (f"{BASE}/signin?node=@@nodeId@@", True),
-        ("https://localhost/geonetwork/signin?node=srv", True),
-        (f"{BASE}/srv/eng/catalog.signin", True),
-        ("https://sso.example.org/cas/login?service=x", True),
-        (f"{BASE}/srv/api/records?hitsPerPage=10", False),
-        (None, False),
-    ],
-)
-def test_is_signin(url, expected):
-    assert is_signin(url) is expected
 
 
 @pytest.mark.unit
