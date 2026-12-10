@@ -51,8 +51,8 @@ Integrity-track CRITICAL and IMPORTANT counts must not grow (`dataquality/baseli
 | `INVALID_CATALOG_TYPE` | Use values from `data/reference/catalog_types.yaml` |
 | `INVALID_STATUS` | Use `active`, `inactive`, `scheduled`, or `deprecated` |
 | `CATALOG_TYPE_DIRECTORY_MISMATCH` | Move the file into the type folder that matches `catalog_type` |
-| `DUPLICATE_LINK` | Keep one record for the exact same `link` |
-| `DUPLICATE_LINK_NORMALIZED` | Keep one record after URL canonicalization (https, no www, no trailing slash) |
+| `DUPLICATE_LINK` | Keep one record for the exact same `link` ([how to merge](agents/contribute.md#merging-duplicate-records-and-removing-records)) |
+| `DUPLICATE_LINK_NORMALIZED` | Keep one record after URL canonicalization (https, no www, no trailing slash; [how to merge](agents/contribute.md#merging-duplicate-records-and-removing-records)) |
 
 ## MEDIUM
 
