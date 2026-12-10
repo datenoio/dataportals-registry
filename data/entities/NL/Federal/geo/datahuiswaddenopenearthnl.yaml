@@ -19,26 +19,14 @@ description: GeoNetwork opensource allows to easily share geographically referen
   thematic information between different organizations. For more information please
   contact.
 endpoints:
-- type: geonetwork:query
-  url: https://datahuiswadden.openearth.nl/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://datahuiswadden.openearth.nl/geonetwork/srv/api/records
-- type: openapi
-  url: https://datahuiswadden.openearth.nl/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://datahuiswadden.openearth.nl/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://datahuiswadden.openearth.nl/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
 - type: oaipmh20
   url: https://datahuiswadden.openearth.nl/geonetwork/srv/eng/oaipmh?verb=Identify
   version: '2.0'
 - type: geonetwork:site
   url: https://datahuiswadden.openearth.nl/geonetwork/srv/api/site
-- type: opensearch
-  url: https://datahuiswadden.openearth.nl/portal.opensearch
 - type: geonetwork:selections
   url: https://datahuiswadden.openearth.nl/geonetwork/srv/api/selections
 id: datahuiswaddenopenearthnl

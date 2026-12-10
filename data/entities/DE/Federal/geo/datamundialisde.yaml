@@ -20,28 +20,11 @@ description: A catalog to manage and improve access to spatially referenced reso
   metadata, validation, and standards compliance for geospatial datasets, layers,
   services, and non-geographic resources.
 endpoints:
-- type: geonetwork:query
-  url: https://data.mundialis.de/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://data.mundialis.de/geonetwork/srv/api/records
-- type: openapi
-  url: https://data.mundialis.de/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://data.mundialis.de/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://data.mundialis.de/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://data.mundialis.de/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:site
   url: https://data.mundialis.de/geonetwork/srv/api/site
-- type: opensearch
-  url: https://data.mundialis.de/portal.opensearch
-- type: dcat:xml
-  url: https://data.mundialis.de/geonetwork/srv/api/records?accept=application/rdf+xml
 - type: geonetwork:selections
   url: https://data.mundialis.de/geonetwork/srv/api/selections
 id: datamundialisde

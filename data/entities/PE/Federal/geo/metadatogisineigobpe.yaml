@@ -18,8 +18,6 @@ coverage:
 description: Catálogo GeoNetwork de metadatos geográficos del INEI, listado en IDEP
   (503 al verificar).
 endpoints:
-- type: geonetwork:query
-  url: https://metadatogis.inei.gob.pe/geonetwork/srv/eng/q
 - type: geonetwork:records
   url: https://metadatogis.inei.gob.pe/geonetwork/srv/api/records
 - type: csw202

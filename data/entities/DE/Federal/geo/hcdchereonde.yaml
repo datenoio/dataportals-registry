@@ -19,13 +19,8 @@ endpoints:
 - type: csw202
   url: http://hcdc.hereon.de/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: oaipmh20
-  url: http://hcdc.hereon.de/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:site
   url: http://hcdc.hereon.de/geonetwork/srv/api/site
-- type: opensearch
-  url: http://hcdc.hereon.de/portal.opensearch
 id: hcdchereonde
 identifiers:
 - id: re3data

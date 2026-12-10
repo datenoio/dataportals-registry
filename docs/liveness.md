@@ -29,6 +29,19 @@ python scripts/check_liveness.py --apply-dead --write
 
 Do not turn this into an internet-wide scanner. It only reads `link` values already in `data/entities/`.
 
+## GeoNetwork endpoint audit
+
+`scripts/audit_geonetwork_endpoints.py` checks the `endpoints[]` of records with `software.id: geonetwork`, not the `link`. Many of these endpoints come from the apidetect template. On GeoNetwork 4, `openapi`, `opensearch` and `oaipmh20` often redirect anonymous users to `/signin`, and the GeoNetwork 3 search API `/srv/eng/q` answers 404 or 5xx.
+
+```bash
+python scripts/audit_geonetwork_endpoints.py probe
+python scripts/audit_geonetwork_endpoints.py report
+python scripts/audit_geonetwork_endpoints.py apply          # dry run
+python scripts/audit_geonetwork_endpoints.py apply --write
+```
+
+`probe` sends one GET per URL with `Accept: application/xml, application/json`, verifies TLS and does not follow redirects. It probes a redirect target as a separate hop unless the target is a sign-in page. A URL that fails TLS under certifi is probed again with curl, which uses the system trust store. `report` writes `dataquality/geonetwork_endpoints_audit.csv` (one row per endpoint) and `dataquality/geonetwork_endpoints_audit.md`. `apply --write` removes only the `drop` rows and leaves the rest of each YAML file as it was. The probe drops an endpoint when it redirects to sign-in, answers 401, 404 or 410, or when `geonetwork:query` answers 5xx. It also drops `/srv/api/records` with no id that answers 400, and `csw202` that points at `/srv/api`. It keeps 403, other 5xx answers, redirect loops and unreachable hosts.
+
 ## Status values
 
 | Status | Meaning |

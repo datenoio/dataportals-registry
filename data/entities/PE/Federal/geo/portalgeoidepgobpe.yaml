@@ -20,16 +20,12 @@ description: Catálogo GeoNetwork de metadatos de datos fundamentales del Instit
 endpoints:
 - type: geonetwork:query
   url: https://portalgeo.idep.gob.pe:8443/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://portalgeo.idep.gob.pe:8443/geonetwork/srv/api/records
 - type: csw202
   url: https://portalgeo.idep.gob.pe:8443/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
 - type: oaipmh20
   url: https://portalgeo.idep.gob.pe:8443/geonetwork/srv/eng/oaipmh?verb=Identify
   version: '2.0'
-- type: dcat:xml
-  url: https://portalgeo.idep.gob.pe:8443/geonetwork/srv/api/records?accept=application/rdf+xml
 - type: geonetwork:site
   url: https://portalgeo.idep.gob.pe:8443/geonetwork/srv/api/site
 - type: openapi

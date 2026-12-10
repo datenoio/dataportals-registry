@@ -20,7 +20,7 @@ from dataclasses import dataclass
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Annotated, Iterable, Iterator, Optional
-from urllib.parse import urlparse
+from urllib.parse import urljoin, urlparse
 
 import requests
 import typer
@@ -137,9 +137,15 @@ def probe_url(
     session: requests.Session,
     timeout: float = 10.0,
     retries: int = 2,
+    methods: tuple[str, ...] = ("HEAD", "GET"),
+    allow_redirects: bool = True,
 ) -> tuple[Optional[int], Optional[str], Optional[str]]:
     """
     Probe a URL with HEAD, GET fallback, retries on timeout/5xx.
+
+    `methods` lists the HTTP methods to try in order; pass ("GET",) for a plain
+    GET. With allow_redirects=False a 3xx answer is returned as is, and
+    final_url is the absolute URL of its Location header.
 
     Returns (http_code, error_message, final_url).
     """
@@ -149,16 +155,19 @@ def probe_url(
     attempts = retries + 1
 
     for attempt in range(attempts):
-        for method in ("HEAD", "GET"):
+        for method in methods:
             try:
                 response = session.request(
                     method,
                     url,
                     timeout=timeout,
-                    allow_redirects=True,
+                    allow_redirects=allow_redirects,
                 )
                 last_code = response.status_code
                 final_url = response.url
+                if not allow_redirects and 300 <= last_code < 400:
+                    location = response.headers.get("Location")
+                    final_url = urljoin(response.url, location) if location else None
                 if last_code in RETRYABLE_STATUS_CODES and attempt < attempts - 1:
                     break
                 # Some apps (GisOnline) answer HEAD with 404 and GET with 200.
@@ -194,8 +203,17 @@ def probe_record(
     session: requests.Session,
     timeout: float,
     retries: int,
+    methods: tuple[str, ...] = ("HEAD", "GET"),
+    allow_redirects: bool = True,
 ) -> ProbeResult:
-    http_code, error, final_url = probe_url(record["link"], session, timeout=timeout, retries=retries)
+    http_code, error, final_url = probe_url(
+        record["link"],
+        session,
+        timeout=timeout,
+        retries=retries,
+        methods=methods,
+        allow_redirects=allow_redirects,
+    )
     status = classify_liveness(http_code, error)
     return ProbeResult(
         uid=record["uid"],
@@ -243,6 +261,8 @@ def probe_records(
     delay: float = 0.0,
     progress_every: int = 1000,
     session_factory=_new_session,
+    methods: tuple[str, ...] = ("HEAD", "GET"),
+    allow_redirects: bool = True,
 ) -> list[ProbeResult]:
     """Probe records with a thread pool and append each result to output_path
     as soon as it is ready, so an interrupted run keeps a partial report.
@@ -266,7 +286,14 @@ def probe_records(
         if session is None:
             session = local.session = session_factory()
         with _host_lock(host_of(record["link"])):
-            result = probe_record(record, session, timeout=timeout, retries=retries)
+            result = probe_record(
+                record,
+                session,
+                timeout=timeout,
+                retries=retries,
+                methods=methods,
+                allow_redirects=allow_redirects,
+            )
             if delay:
                 time.sleep(delay)
         return result

@@ -24,15 +24,10 @@ endpoints:
 - type: csw202
   url: https://geoportail.lepuyenvelay.fr/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: oaipmh20
-  url: https://geoportail.lepuyenvelay.fr/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:selections
   url: https://geoportail.lepuyenvelay.fr/geonetwork/srv/api/selections
 - type: geonetwork:site
   url: https://geoportail.lepuyenvelay.fr/geonetwork/srv/api/site
-- type: opensearch
-  url: https://geoportail.lepuyenvelay.fr/portal.opensearch
 id: geoportaillepuyenvelayfr
 langs:
 - id: FR

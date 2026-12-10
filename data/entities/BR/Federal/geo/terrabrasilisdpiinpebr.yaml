@@ -19,20 +19,9 @@ description: Catalogue for metadata search, spatial data discovery, and download
   INPE's environmental monitoring programs, focusing on Brazil's biomes and forest
   cover changes.
 endpoints:
-- type: geonetwork:query
-  url: http://terrabrasilis.dpi.inpe.br/geonetwork/srv/eng/q
-- type: openapi
-  url: http://terrabrasilis.dpi.inpe.br/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: http://terrabrasilis.dpi.inpe.br/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: http://terrabrasilis.dpi.inpe.br/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: http://terrabrasilis.dpi.inpe.br/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 id: terrabrasilisdpiinpebr
 langs:
 - id: PT

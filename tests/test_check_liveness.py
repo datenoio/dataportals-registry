@@ -194,3 +194,25 @@ def test_probe_records_writes_every_row(tmp_path):
     by_uid = {row["uid"]: row["liveness_status"] for row in rows}
     assert by_uid["cdi00000004"] == "dead"
     assert by_uid["cdi00000001"] == "live"
+
+
+class _RedirectResponse(_FakeResponse):
+    def __init__(self, status_code: int, url: str, location: str):
+        super().__init__(status_code, url)
+        self.headers = {"Location": location}
+
+
+def test_probe_url_get_only_without_redirects_returns_location():
+    session = _FakeSession(
+        [_RedirectResponse(302, "https://geo.example/geonetwork/srv/v2/api-docs", "/geonetwork/signin")]
+    )
+    code, error, final_url = probe_url(
+        "https://geo.example/geonetwork/srv/v2/api-docs",
+        session,
+        methods=("GET",),
+        allow_redirects=False,
+    )
+    assert code == 302
+    assert error is None
+    assert final_url == "https://geo.example/geonetwork/signin"
+    assert session.calls == [("GET", "https://geo.example/geonetwork/srv/v2/api-docs")]

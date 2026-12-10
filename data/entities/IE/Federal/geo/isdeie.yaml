@@ -18,24 +18,11 @@ coverage:
 description: Irish Spatial Data Exchange (ISDE) GeoNetwork catalog for sharing geographically
   referenced Irish public-sector datasets, including INSPIRE metadata.
 endpoints:
-- type: geonetwork:query
-  url: https://isde.ie/geonetwork/srv/eng/q
-- type: openapi
-  url: https://isde.ie/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://isde.ie/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://isde.ie/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://isde.ie/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:site
   url: https://isde.ie/geonetwork/srv/api/site
-- type: opensearch
-  url: https://isde.ie/portal.opensearch
 - type: geonetwork:selections
   url: https://isde.ie/geonetwork/srv/api/selections
 id: isdeie

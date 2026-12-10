@@ -21,8 +21,6 @@ description: An open-source spatial metadata catalogue for the Australian Ocean 
 endpoints:
 - type: geonetwork:query
   url: https://catalogue.aodn.org.au/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://catalogue.aodn.org.au/geonetwork/srv/api/records
 - type: openapi
   url: https://catalogue.aodn.org.au/geonetwork/srv/v2/api-docs
   version: '2'
@@ -37,10 +35,6 @@ endpoints:
   version: '2.0'
 - type: geonetwork:site
   url: https://catalogue.aodn.org.au/geonetwork/srv/api/site
-- type: opensearch
-  url: https://catalogue.aodn.org.au/portal.opensearch
-- type: dcat:xml
-  url: https://catalogue.aodn.org.au/geonetwork/srv/api/records?accept=application/rdf+xml
 id: catalogueaodnorgau
 langs:
 - id: EN

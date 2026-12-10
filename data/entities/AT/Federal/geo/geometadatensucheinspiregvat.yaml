@@ -18,30 +18,15 @@ coverage:
 description: INSPIRE Geoportal Österreich (Austrian INSPIRE Geoportal) for searching
   metadata and geodata services according to INSPIRE standards.
 endpoints:
-- type: geonetwork:query
-  url: https://geometadatensuche.inspire.gv.at/metadatensuche/srv/eng/q
-- type: geonetwork:records
-  url: https://geometadatensuche.inspire.gv.at/metadatensuche/srv/api/records
-- type: openapi
-  url: https://geometadatensuche.inspire.gv.at/metadatensuche/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://geometadatensuche.inspire.gv.at/metadatensuche/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://geometadatensuche.inspire.gv.at/metadatensuche/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://geometadatensuche.inspire.gv.at/metadatensuche/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:site
   url: https://geometadatensuche.inspire.gv.at/metadatensuche/srv/api/site
 - type: sitemap
   url: https://geometadatensuche.inspire.gv.at/metadatensuche/srv/api/sitemap
 - type: sitemap
   url: https://geometadatensuche.inspire.gv.at/metadatensuche/srv/api/sitemap?format=rdf
-- type: opensearch
-  url: https://geometadatensuche.inspire.gv.at/portal.opensearch
 - type: geonetwork:selections
   url: https://geometadatensuche.inspire.gv.at/metadatensuche/srv/api/selections
 id: geometadatensucheinspiregvat

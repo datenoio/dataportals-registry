@@ -18,23 +18,7 @@ coverage:
 description: Geoportal for spatially referenced thematic information of Lyon Metropolis,
   managed by the local government. It aggregates various datasets (geospatial, administrative,
   etc.) for public, business, civil society, academic and international users.
-endpoints:
-- type: geonetwork:query
-  url: https://download.data.grandlyon.com/catalogue/srv/eng/q
-- type: geonetwork:records
-  url: https://download.data.grandlyon.com/catalogue/srv/api/records
-- type: openapi
-  url: https://download.data.grandlyon.com/catalogue/srv/v2/api-docs
-  version: '2'
-- type: csw202
-  url: https://download.data.grandlyon.com/catalogue/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: opensearch
-  url: https://download.data.grandlyon.com/catalogue/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://download.data.grandlyon.com/catalogue/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
+endpoints: []
 id: downloaddatagrandlyoncom
 langs:
 - id: FR

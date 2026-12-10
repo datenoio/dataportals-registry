@@ -19,19 +19,9 @@ description: To improve access to and integrated use of spatial data and informa
   to support decision making, and to promote multidisciplinary data sharing for drought
   risk.
 endpoints:
-- type: geonetwork:query
-  url: https://drought.openearth.eu/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://drought.openearth.eu/geonetwork/srv/api/records
-- type: openapi
-  url: https://drought.openearth.eu/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://drought.openearth.eu/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://drought.openearth.eu/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
 - type: oaipmh20
   url: https://drought.openearth.eu/geonetwork/srv/eng/oaipmh?verb=Identify
   version: '2.0'

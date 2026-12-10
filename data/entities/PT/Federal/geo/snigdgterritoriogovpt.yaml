@@ -20,20 +20,9 @@ description: Registo Nacional de Dados Geográficos (RNDG) is the metadata catal
   supporting the National Spatial Data Infrastructure (SNIG). It enables search, exploration,
   and access through OGC standards and supports INSPIRE Directive compliance.
 endpoints:
-- type: openapi
-  url: https://snig.dgterritorio.gov.pt/rndg/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://snig.dgterritorio.gov.pt/rndg/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://snig.dgterritorio.gov.pt/rndg/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://snig.dgterritorio.gov.pt/rndg/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
-- type: dcat:xml
-  url: https://snig.dgterritorio.gov.pt/rndg/srv/api/records?accept=application/rdf+xml
 - type: geonetwork:site
   url: https://snig.dgterritorio.gov.pt/rndg/srv/api/site
 id: snigdgterritoriogovpt

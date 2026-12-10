@@ -21,26 +21,14 @@ description: GeoNetwork opensource allows to easily share geographically referen
   approaches to sustainable development, and enhance understanding of the benefits
   of geographic information.
 endpoints:
-- type: geonetwork:query
-  url: https://ecat.ga.gov.au/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://ecat.ga.gov.au/geonetwork/srv/api/records
-- type: openapi
-  url: https://ecat.ga.gov.au/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://ecat.ga.gov.au/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://ecat.ga.gov.au/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
 - type: oaipmh20
   url: https://ecat.ga.gov.au/geonetwork/srv/eng/oaipmh?verb=Identify
   version: '2.0'
 - type: geonetwork:site
   url: https://ecat.ga.gov.au/geonetwork/srv/api/site
-- type: opensearch
-  url: https://ecat.ga.gov.au/portal.opensearch
 - type: geonetwork:selections
   url: https://ecat.ga.gov.au/geonetwork/srv/api/selections
 id: ecatgagovau

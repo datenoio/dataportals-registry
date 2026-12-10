@@ -18,24 +18,13 @@ coverage:
 description: Official geospatial data catalog of Germany, providing access to geodata,
   spatial services, and metadata.
 endpoints:
-- type: openapi
-  url: https://gdk.gdi-de.org/gdi-de/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://gdk.gdi-de.org/gdi-de/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://gdk.gdi-de.org/gdi-de/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://gdk.gdi-de.org/gdi-de/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:site
   url: https://gdk.gdi-de.org/gdi-de/srv/api/site
 - type: opensearch
   url: https://gdk.gdi-de.org/portal.opensearch
-- type: geonetwork:query
-  url: https://gdk.gdi-de.org/gdi-de/srv/eng/q
 id: gdkgdideorg
 langs:
 - id: DE

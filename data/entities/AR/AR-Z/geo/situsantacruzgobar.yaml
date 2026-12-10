@@ -22,20 +22,9 @@ description: Sistema de Información Territorial Unificado (SITU) de la Provinci
   Santa Cruz. Portal geoespacial para buscar y visualizar información territorial,
   con visor de mapas, geoservicios WMS/WFS y catálogo de metadatos GeoNetwork.
 endpoints:
-- type: geonetwork:query
-  url: https://situ.santacruz.gob.ar/geonetwork/srv/eng/q
-- type: openapi
-  url: https://situ.santacruz.gob.ar/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://situ.santacruz.gob.ar/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://situ.santacruz.gob.ar/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://situ.santacruz.gob.ar/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:site
   url: https://situ.santacruz.gob.ar/geonetwork/srv/api/site
 - type: wms111

@@ -20,20 +20,9 @@ description: The EMODnet central catalogue offers the ability to search collecti
   EMODnet thematics. The data catalogues offer a CSW endpoint to other client applications
   for querying metadata records.
 endpoints:
-- type: geonetwork:query
-  url: http://www.emodnet.eu/geonetwork/srv/eng/q
-- type: openapi
-  url: http://www.emodnet.eu/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: http://www.emodnet.eu/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: http://www.emodnet.eu/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: http://www.emodnet.eu/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 id: wwwemodneteu
 langs:
 - id: EN

@@ -21,19 +21,9 @@ description: Catalog of spatial data acquired during oceanographic cruises on bo
   metadata from more than 700 cruises carried out since 1979, with links to cruise
   documentation, navigation maps, and datasets.
 endpoints:
-- type: geonetwork:query
-  url: https://cndp.utm.csic.es/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://cndp.utm.csic.es/geonetwork/srv/api/records
-- type: openapi
-  url: https://cndp.utm.csic.es/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://cndp.utm.csic.es/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://cndp.utm.csic.es/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
 - type: oaipmh20
   url: https://cndp.utm.csic.es/geonetwork/srv/eng/oaipmh?verb=Identify
   version: '2.0'

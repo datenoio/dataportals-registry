@@ -18,16 +18,9 @@ coverage:
 description: GeoNetwork metadata catalog of the Geological Survey of Denmark and Greenland
   (GEUS), providing discovery of spatial and geological datasets for Denmark and Greenland.
 endpoints:
-- type: geonetwork:query
-  url: https://metadata.geus.dk/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://metadata.geus.dk/geonetwork/srv/api/records
 - type: csw202
   url: https://metadata.geus.dk/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: oaipmh20
-  url: https://metadata.geus.dk/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:selections
   url: https://metadata.geus.dk/geonetwork/srv/api/selections
 - type: geonetwork:site

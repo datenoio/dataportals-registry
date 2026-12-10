@@ -19,19 +19,9 @@ description: GeoNetwork-based geoportal of the U.S. Department of State for geos
   data, including Large-Scale International Boundaries (LSIB), world polygons, and
   maps from the Office of the Geographer and Global Issues.
 endpoints:
-- type: geonetwork:query
-  url: https://geodata.state.gov/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://geodata.state.gov/geonetwork/srv/api/records
 - type: csw202
   url: https://geodata.state.gov/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://geodata.state.gov/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://geodata.state.gov/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:selections
   url: https://geodata.state.gov/geonetwork/srv/api/selections
 - type: geonetwork:site

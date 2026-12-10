@@ -18,26 +18,13 @@ coverage:
 description: Catalog of spatial data and information managed by the ORE OMERE observatory,
   focused on hydrological and environmental monitoring in Mediterranean environments.
 endpoints:
-- type: geonetwork:query
-  url: https://www.obs-omere.org/geonetwork/srv/eng/q
 - type: geonetwork:records
   url: https://www.obs-omere.org/geonetwork/srv/api/records
-- type: openapi
-  url: https://www.obs-omere.org/geonetwork/srv/v2/api-docs
-  version: '2'
-- type: csw202
-  url: https://www.obs-omere.org/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
 - type: opensearch
   url: https://www.obs-omere.org/geonetwork/srv/eng/portal.opensearch
   version: '1.0'
-- type: oaipmh20
-  url: https://www.obs-omere.org/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: dcat:xml
   url: https://www.obs-omere.org/geonetwork/srv/api/records?accept=application/rdf+xml
-- type: geonetwork:site
-  url: https://www.obs-omere.org/geonetwork/srv/api/site
 id: wwwobsomereorg
 langs:
 - id: FR

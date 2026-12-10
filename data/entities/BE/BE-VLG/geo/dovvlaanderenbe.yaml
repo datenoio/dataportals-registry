@@ -22,22 +22,9 @@ description: Public data catalog aggregating data about soil, subsoil and ground
   of Flanders. Data is available as open data with reuse allowed under the 'gratis
   open data licentie Vlaanderen V1.2' license.
 endpoints:
-- type: geonetwork:query
-  url: https://dov.vlaanderen.be/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: https://dov.vlaanderen.be/geonetwork/srv/api/records
-- type: openapi
-  url: https://dov.vlaanderen.be/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://dov.vlaanderen.be/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://dov.vlaanderen.be/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://dov.vlaanderen.be/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:selections
   url: https://dov.vlaanderen.be/geonetwork/srv/api/selections
 - type: geonetwork:site

@@ -18,11 +18,6 @@ coverage:
 description: GeoNetwork catalogue of the Spanish National Oceanographic Data Centre
   (IEO-CSIC) for oceanographic datasets and metadata.
 endpoints:
-- type: geonetwork:query
-  url: https://nodc.ieo.es/geonetwork/srv/eng/q
-- type: openapi
-  url: https://nodc.ieo.es/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://nodc.ieo.es/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2

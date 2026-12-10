@@ -19,20 +19,9 @@ description: Data catalog for the Australian Government Department of Agricultur
   Fisheries and Forestry. Hosts spatial and non-spatial datasets related to agriculture,
   fisheries, and forestry.
 endpoints:
-- type: geonetwork:query
-  url: https://data.agriculture.gov.au/geonetwork/srv/eng/q
-- type: openapi
-  url: https://data.agriculture.gov.au/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://data.agriculture.gov.au/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://data.agriculture.gov.au/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://data.agriculture.gov.au/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:selections
   url: https://data.agriculture.gov.au/geonetwork/srv/api/selections
 - type: geonetwork:site

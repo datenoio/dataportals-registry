@@ -16,22 +16,9 @@ coverage:
       id: '053'
       name: Australia and New Zealand
 endpoints:
-- type: geonetwork:query
-  url: http://portal.auscope.org.au/geonetwork/srv/eng/q
-- type: geonetwork:records
-  url: http://portal.auscope.org.au/geonetwork/srv/api/records
-- type: openapi
-  url: http://portal.auscope.org.au/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: http://portal.auscope.org.au/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: http://portal.auscope.org.au/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: http://portal.auscope.org.au/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:site
   url: http://portal.auscope.org.au/geonetwork/srv/api/site
 - type: geonetwork:selections

@@ -24,30 +24,15 @@ description: GeoBretagne is a spatial data catalog providing access to and integ
   and an interactive web map viewer for discovering geospatial data, services, and
   maps.
 endpoints:
-- type: geonetwork:query
-  url: https://geobretagne.fr/geonetwork/srv/eng/q
-- type: openapi
-  url: https://geobretagne.fr/geonetwork/srv/v2/api-docs
-  version: '2'
 - type: csw202
   url: https://geobretagne.fr/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
-- type: opensearch
-  url: https://geobretagne.fr/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://geobretagne.fr/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
 - type: geonetwork:selections
   url: https://geobretagne.fr/geonetwork/srv/api/selections
 - type: geonetwork:site
   url: https://geobretagne.fr/geonetwork/srv/api/site
 - type: opensearch
   url: https://geobretagne.fr/portal.opensearch
-- type: ogcrecordsapi
-  url: https://geobretagne.fr/geonetwork/srv/ogc/records/collections?f=json
-- type: ogcrecordsapi
-  url: https://geobretagne.fr/geonetwork/ogc/records/collections?f=json
 id: geobretagnefr
 langs:
 - id: FR
