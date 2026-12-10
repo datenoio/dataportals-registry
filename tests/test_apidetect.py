@@ -4613,6 +4613,17 @@ def test_insecure_option_turns_tls_checks_off(restore_tls_verify):
     assert session.verify_flags == [False]
 
 
+@pytest.mark.parametrize("insecure", [False, True])
+def test_prefetch_probe_follows_the_tls_setting(restore_tls_verify, insecure):
+    apidetect.set_insecure_tls(insecure)
+    session = _RecordingSession()
+    item = {"id": "ckan", "url": "/api/3", "prefetch": True, "expected_mime": [], "is_json": True}
+
+    apidetect._probe_one(session, item, "https://example.org/api/3", "https://example.org", 5, False)
+
+    assert session.verify_flags == [not insecure]
+
+
 # --- sign-in redirects --------------------------------------------------------
 
 GN = "https://geo.example.org/geonetwork"

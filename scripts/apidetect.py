@@ -3933,6 +3933,7 @@ def _probe_one(session, item, request_url, base_url, timeout, verify_json):
             if "prefetch" in item and item["prefetch"]:
                 response = session.get(
                     request_url,
+                    verify=TLS_VERIFY,
                     headers={"User-Agent": USER_AGENT},
                     timeout=(timeout, timeout),
                 )
