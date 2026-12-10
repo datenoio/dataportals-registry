@@ -1,7 +1,7 @@
 access_mode:
 - open
-api: true
-api_status: active
+api: false
+api_status: inactive
 catalog_type: Geoportal
 content_types:
 - dataset
@@ -19,21 +19,7 @@ coverage:
       id: NL-GR
       name: Groningen
 description: Regional geospatial data catalog for Groningen, Netherlands.
-endpoints:
-- type: geonetwork:query
-  url: https://gegevensknooppuntgroningen.nl/geonetwork/srv/eng/q
-- type: openapi
-  url: https://gegevensknooppuntgroningen.nl/geonetwork/srv/v2/api-docs
-  version: '2'
-- type: csw202
-  url: https://gegevensknooppuntgroningen.nl/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: opensearch
-  url: https://gegevensknooppuntgroningen.nl/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://gegevensknooppuntgroningen.nl/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
+endpoints: []
 id: gegevensknooppuntgroningennl
 langs:
 - id: NL
@@ -64,7 +50,7 @@ rights:
 software:
   id: geonetwork
   name: GeoNetwork
-status: active
+status: inactive
 tags:
 - geospatial
 - regional

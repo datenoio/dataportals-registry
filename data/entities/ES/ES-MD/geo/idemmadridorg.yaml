@@ -22,12 +22,28 @@ description: Catálogo de la Infraestructura de Datos Espaciales (IDE) de la Com
   de Madrid que facilita el acceso, consulta y descarga de información geográfica
   temática y referenciada, promoviendo la interoperabilidad y el uso integrado de
   datos espaciales para la toma de decisiones y el desarrollo sostenible.
-endpoints: []
+endpoints:
+- type: geonetwork:query
+  url: https://idem.comunidad.madrid/catalogocartografia/srv/spa/q
+- type: openapi
+  url: https://idem.comunidad.madrid/catalogocartografia/srv/v2/api-docs
+  version: '2'
+- type: csw202
+  url: https://idem.comunidad.madrid/catalogocartografia/srv/spa/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
+  version: 2.0.2
+- type: opensearch
+  url: https://idem.comunidad.madrid/catalogocartografia/srv/spa/portal.opensearch
+  version: '1.0'
+- type: oaipmh20
+  url: https://idem.comunidad.madrid/catalogocartografia/srv/spa/oaipmh?verb=Identify
+  version: '2.0'
+- type: geonetwork:site
+  url: https://idem.comunidad.madrid/catalogocartografia/srv/api/site
 id: idemmadridorg
 langs:
 - id: ES
   name: Spanish
-link: https://idem.madrid.org/catalogocartografia
+link: https://idem.comunidad.madrid/catalogocartografia
 name: Catálogo de la IDE de la Comunidad de Madrid
 owner:
   link: https://www.madrid.org

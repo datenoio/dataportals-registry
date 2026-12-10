@@ -1,7 +1,7 @@
 access_mode:
 - open
-api: true
-api_status: active
+api: false
+api_status: inactive
 catalog_type: Geoportal
 content_types:
 - dataset
@@ -18,14 +18,14 @@ coverage:
     subregion:
       id: IT-32
       name: Trentino-Alto Adige
-description: "Città Metropolitana di Firenze metadata catalogue is a geoportal published by Comune di Bolzano for Trentino-Alto Adige, using GeoNetwork. It is available at sit.comune.bolzano.it. Catalog id sitcomunebolzanoit."
+description: "Comune di Bolzano metadata catalogue was the GeoNetwork catalogue of the municipal Sistema Informativo Territoriale (SIT) of Bolzano, in Trentino-Alto Adige. It was available at sit.comune.bolzano.it/geonetwork. Catalog id sitcomunebolzanoit."
 endpoints: []
 id: sitcomunebolzanoit
 langs:
 - id: IT
   name: Italian
 link: http://sit.comune.bolzano.it/geonetwork
-name: Città Metropolitana di Firenze metadata catalogue
+name: Comune di Bolzano metadata catalogue
 owner:
   link: https://www.comune.bolzano.it
   location:
@@ -51,7 +51,7 @@ rights:
 software:
   id: geonetwork
   name: GeoNetwork
-status: active
+status: inactive
 tags:
 - geospatial
 - government

@@ -1,7 +1,7 @@
 access_mode:
 - open
-api: true
-api_status: active
+api: false
+api_status: inactive
 catalog_type: Geoportal
 content_types:
 - dataset
@@ -18,25 +18,7 @@ coverage:
 description: Catalogue service of the Finnish Meteorological Institute, based on the
   GeoNetwork open-source application, containing metadata related to open meteorological
   and geographical data sets and services for Finland.
-endpoints:
-- type: geonetwork:query
-  url: http://catalog.fmi.fi/geonetwork/srv/eng/q
-- type: openapi
-  url: http://catalog.fmi.fi/geonetwork/srv/v2/api-docs
-  version: '2'
-- type: csw202
-  url: http://catalog.fmi.fi/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: opensearch
-  url: http://catalog.fmi.fi/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: http://catalog.fmi.fi/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
-- type: geonetwork:site
-  url: http://catalog.fmi.fi/geonetwork/srv/api/site
-- type: opensearch
-  url: http://catalog.fmi.fi/portal.opensearch
+endpoints: []
 id: catalogfmifi
 langs:
 - id: FI
@@ -65,7 +47,7 @@ rights:
 software:
   id: geonetwork
   name: GeoNetwork
-status: active
+status: inactive
 tags:
 - geospatial
 - government

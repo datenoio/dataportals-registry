@@ -17,12 +17,15 @@ coverage:
       name: Western Europe
 description: GeoSource EauFrance is a data catalog for geospatial data related to
   water and related themes in France.
-endpoints: []
+endpoints:
+- type: csw202
+  url: https://data.ofb.fr/catalogue/data-eaufrance/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
+  version: 2.0.2
 id: dataeaufrancefr
 langs:
 - id: FR
   name: French
-link: https://data.eaufrance.fr/geosource
+link: https://data.ofb.fr/catalogue/data-eaufrance
 name: GeoSource EauFrance
 owner:
   link: https://www.eaufrance.fr/
