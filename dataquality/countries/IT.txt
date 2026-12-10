@@ -1,9 +1,9 @@
 DATA QUALITY REPORT - COUNTRY: IT
 ================================================================================
-Generated: 2026-10-15 13:36:04
+Generated: 2026-12-10 21:03:37
 Country Code: IT
-Total Records with Issues: 12
-Total Issues Found: 20
+Total Records with Issues: 14
+Total Issues Found: 22
 
 === ISSUES BY TYPE ===
 
@@ -158,8 +158,22 @@ Current Value: {'software_id': 'drupal', 'has_api': 'Yes', 'endpoints_count': 0}
 Suggested Action: Add at least one endpoint because software.id='drupal' is marked as API-capable in software definitions
 
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK]
-Count: 1
+Count: 3
 Priority: MEDIUM
+
+File: IT/IT-52/geo/datiprovinciapistoiaitgeo.yaml
+Record ID: datiprovinciapistoiaitgeo
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {'software_id': 'geonetwork', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
+
+File: IT/IT-72/geo/sitregionecampaniait.yaml
+Record ID: sitregionecampaniait
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {'software_id': 'geonetwork', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
 
 File: IT/Federal/geo/iadccnrit.yaml
 Record ID: iadccnrit
@@ -188,5 +202,5 @@ MISSING_TAGS: 7 issues
 MISSING_TOPICS: 7 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_CKAN: 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL: 1 issue
-SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK: 1 issue
+SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK: 3 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_SUPERSET: 1 issue

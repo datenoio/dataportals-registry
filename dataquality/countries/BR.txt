@@ -1,9 +1,9 @@
 DATA QUALITY REPORT - COUNTRY: BR
 ================================================================================
-Generated: 2026-10-15 13:36:04
+Generated: 2026-12-10 21:03:37
 Country Code: BR
-Total Records with Issues: 2
-Total Issues Found: 4
+Total Records with Issues: 4
+Total Issues Found: 6
 
 === ISSUES BY TYPE ===
 
@@ -40,6 +40,24 @@ Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
+[SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK]
+Count: 2
+Priority: MEDIUM
+
+File: BR/BR-BA/geo/metadadoszeebagovbr.yaml
+Record ID: metadadoszeebagovbr
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {'software_id': 'geonetwork', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
+
+File: BR/Federal/geo/metadadossnirhgovbr.yaml
+Record ID: metadadossnirhgovbr
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {'software_id': 'geonetwork', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
+
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_WORDPRESS]
 Count: 1
 Priority: MEDIUM
@@ -57,6 +75,7 @@ Suggested Action: Add at least one endpoint because software.id='wordpress' is m
 MISSING_OWNER_LINK: 1 issue
 MISSING_TAGS: 1 issue
 MISSING_TOPICS: 1 issue
+SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK: 2 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_WORDPRESS: 1 issue
 
 === RECORDS WITH MULTIPLE ISSUES (3+) ===

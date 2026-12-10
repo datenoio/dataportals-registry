@@ -20,7 +20,7 @@ Each record describes one data catalog or repository: name, URL, owner, geograph
 
 ### How many instances?
 
-Working tree (15 October 2026): **43,614** verified entity YAML records plus **0** scheduled YAML records and **790** software definitions. Last published snapshot is v1.27.0 (43,614 catalogs, 0 scheduled, 15 October 2026). Export counts are listed in [README.md](README.md#data-exports).
+Working tree (10 December 2026): **43,607** verified entity YAML records plus **0** scheduled YAML records and **790** software definitions. Last published snapshot is v1.28.0 (43,607 catalogs, 0 scheduled, 10 December 2026). Export counts are listed in [README.md](README.md#data-exports).
 
 ### What data does each instance consist of?
 

@@ -1,23 +1,56 @@
 DATA QUALITY REPORT - RULE: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
 ================================================================================
-Generated: 2026-10-15 13:36:04
+Generated: 2026-12-10 21:03:37
 Issue Type: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
 Priority: MEDIUM
-Total Issues Found: 2
+Total Issues Found: 8
 
 Rule: Identifies records using software.id='geonetwork' (API-capable per software definitions) that have no endpoints listed. Add at least one API endpoint for discovery and integration.
 
 === SUMMARY BY COUNTRY ===
 
-IT: 1 issue
+BR: 2 issues
+IN: 1 issue
+IT: 3 issues
 RS: 1 issue
+RU: 1 issue
 
 === SUMMARY BY RECORD ===
 
+bhuvannrscgovin: 1 issue
+datiprovinciapistoiaitgeo: 1 issue
+sitregionecampaniait: 1 issue
 iadccnrit: 1 issue
+geoportalkscnetru: 1 issue
 metakataloggeosrbijars: 1 issue
+metadadoszeebagovbr: 1 issue
+metadadossnirhgovbr: 1 issue
 
 === ISSUES ===
+
+File: IN/Federal/geo/bhuvannrscgovin.yaml
+Record ID: bhuvannrscgovin
+Country: IN
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {"software_id": "geonetwork", "has_api": "Yes", "endpoints_count": 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
+
+File: IT/IT-52/geo/datiprovinciapistoiaitgeo.yaml
+Record ID: datiprovinciapistoiaitgeo
+Country: IT
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {"software_id": "geonetwork", "has_api": "Yes", "endpoints_count": 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
+
+File: IT/IT-72/geo/sitregionecampaniait.yaml
+Record ID: sitregionecampaniait
+Country: IT
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {"software_id": "geonetwork", "has_api": "Yes", "endpoints_count": 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
 
 File: IT/Federal/geo/iadccnrit.yaml
 Record ID: iadccnrit
@@ -27,9 +60,33 @@ Field: endpoints
 Current Value: {"software_id": "geonetwork", "has_api": "Yes", "endpoints_count": 0}
 Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
 
+File: RU/RU-PRI/geo/geoportalkscnetru.yaml
+Record ID: geoportalkscnetru
+Country: RU
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {"software_id": "geonetwork", "has_api": "Yes", "endpoints_count": 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
+
 File: RS/Federal/geo/metakataloggeosrbijars.yaml
 Record ID: metakataloggeosrbijars
 Country: RS
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {"software_id": "geonetwork", "has_api": "Yes", "endpoints_count": 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
+
+File: BR/BR-BA/geo/metadadoszeebagovbr.yaml
+Record ID: metadadoszeebagovbr
+Country: BR
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {"software_id": "geonetwork", "has_api": "Yes", "endpoints_count": 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
+
+File: BR/Federal/geo/metadadossnirhgovbr.yaml
+Record ID: metadadossnirhgovbr
+Country: BR
 Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
 Field: endpoints
 Current Value: {"software_id": "geonetwork", "has_api": "Yes", "endpoints_count": 0}

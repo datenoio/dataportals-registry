@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.28.0] - 2026-12-10
+
+**GitHub Release**: [v1.28.0](https://github.com/datenoio/dataportals-registry/releases/tag/v1.28.0) - Published December 10, 2026
+
+This release changes 541 records but adds only one. The registry now has **43,607** entities, 7 fewer than v1.27.0: 1 record added and 8 removed. Most of the work is data quality and script safety.
+
+**If you join exports on `uid`:** 208 records have a new `uid` in this release (see *Duplicate UIDs* under Fixed). 154 uids also name different catalogs in different earlier releases (see *UIDs reused in published releases*). Join on `uid` and `id` together.
+
 ### Security
 
 - **Safe YAML loading**: scripts parsed registry YAML with `yaml.CLoader`, which runs code from `!!python/*` tags. `validate-yaml` runs on every pull request, so a crafted catalog file could run commands. All scripts now take `Loader` and `Dumper` from `scripts/dpr/yaml_io.py` (`CSafeLoader` / `CSafeDumper`). On all 44,405 entity and software files the safe classes load and dump the same result as before. `tests/test_yaml_safety.py` fails if a script imports an unsafe loader.
@@ -35,6 +43,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Repeated `uid` lines**: `wisdomdhhsnhgov.yaml` had a stray `uid: cdi00022605` line above its own `uid: cdi00022607`. PyYAML keeps the last value, so every export lists the record as `cdi00022607`. The `uid:`-line scans in `assign` and `validate-yaml` read the first line, so to them the record looked like `cdi00022605`, which was `researchrepositorywvuedu` up to v1.16.0. The stray line is removed, and `cdi00022605` stays retired. `travelbiturismodeportugalpt.yaml` had its `uid: cdi99994796` line twice, and `wwwstatcangcca.yaml` had its `api_status: active` line twice. Both copies are removed. No published value changes.
 - **`validate-yaml` exit code**: schema errors now exit with code 1. Before, the command returned 1 but Typer ignored the return value, so the CI step always passed.
 - **CI on `main`**: `website/static/llms.txt` and `website/static/.well-known/llms.txt` are synced with the root `llms.txt` again. `promote_scheduled.py --id` now exits with code 1 when `data/scheduled/` does not exist.
+- **`apidetect.py` and sign-in pages**: GeoNetwork 4 answers anonymous requests for `/srv/v2/api-docs`, `portal.opensearch` and `oaipmh` with a redirect to a sign-in page, and that page answers 200. `apidetect.py` followed the redirect and could record the sign-in page as an endpoint. A probe now fails with error `sign-in redirect` when any hop goes to a sign-in page. `is_signin` moves to `dpr/urls.py`, so `apidetect.py` and the GeoNetwork audit share it.
+- `apidetect.py` prefetch probes ignored `--insecure`. They now use the same TLS setting as the other probes.
 
 ### Added
 
@@ -42,8 +52,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Test and lint dependencies (`pytest`, `pytest-cov`, `pytest-mock`, `jsonschema`, `ruff`) move to `requirements-dev.txt`. CI installs the pinned set in `requirements.lock`.
 - `validate-yaml` checks that every `uid` is unique across `data/entities/` and `data/scheduled/`, in every mode (`--file`, `--id`, `--changed` and a full run), and `tests/test_uid_uniqueness.py` checks the same for the registry data. Every mode also fails on a file that repeats a top-level key, such as two `uid:` lines. A full run checks every file under `data/entities/` and `data/scheduled/`, and the test checks the registry data.
 - OpenSpec proposal `update-committed-dataset-exports`: stop tracking `full.jsonl`, `full.jsonl.zst` and `datasets.duckdb` in git, and keep them as release assets. Proposal only; nothing changes until it is approved.
+- **NetAPI** (`netapicom`, CY, Data marketplace).
+- `scripts/audit_geonetwork_endpoints.py` probes the `endpoints[]` of every `software.id: geonetwork` record. It verifies TLS, does not follow redirects, and treats a redirect to a sign-in page as a failure. `report` writes `dataquality/geonetwork_endpoints_audit.csv` and `.md`. `apply` deletes the dropped endpoint lines and keeps the rest of each file's formatting. `check_liveness.probe_url` and `probe_records` take `methods` and `allow_redirects`, so the audit reuses them.
 
 ### Changed
+
+- **Registry counts**: **43,607** entities (**0** scheduled) across **225** country/territory folders, 7 fewer than v1.27.0: 1 record added and 8 removed. Software stays **790** platforms.
+- **GeoNetwork endpoint audit** (2026-12-09): a probe of 3,982 endpoints in 714 GeoNetwork records removed 833 endpoints from 317 records.
+  - Removed: 417 answered 404, 322 redirected to a sign-in page, 37 answered 5xx, 34 `csw202` entries pointed at `/srv/api` and not at a CSW GetCapabilities URL, and 23 `/srv/api/records` URLs without an id answered 400.
+  - Kept: endpoints that answer 403 or other 5xx codes, redirect loops and unreachable hosts.
+  - Review of the records the audit left broken (2026-12-10): 5 catalogs that moved get their new link and endpoints, 4 get endpoints that answer 200, and 9 lose an endpoint that redirects to a web page. 24 catalogs that are gone or merged into a registered catalog are now `status: inactive`.
+  - 31 records with `api: true` and no endpoints now have `api: false`. For the 6 of them that are still active (maintenance, geo-block or unreachable), `api_status` is `uncertain`.
+- Rapid7 Open Data is now **Rapid7 Sonar Data** (`opendatarapid7com`): link `https://sonardata.rapid7.com`, Data marketplace, coverage World. Access is commercial only.
+- `sitcomunebolzanoit` was named after the Città Metropolitana di Firenze catalogue. It is now the Comune di Bolzano metadata catalogue.
+- Rebuild dataset exports to match source YAML: **43,607** catalogs, **0** scheduled, **790** software (`full.jsonl`, `full.parquet`, and the DuckDB `catalogs` table: **43,607** rows).
+- Quality gate: **0** CRITICAL and **0** IMPORTANT across **43,607** records; **279** MEDIUM and **448** LOW findings. MEDIUM is up by 6 from v1.27.0: `SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK` goes from 2 to 8 for the 6 active GeoNetwork records that have no working endpoint now.
 
 - **Shared script library (`scripts/dpr/`)**, first part of the OpenSpec change `refactor-shared-script-library`:
   - `scripts/yaml_io.py` moves to `scripts/dpr/yaml_io.py`, and `scripts/url_utils.py` moves to `scripts/dpr/urls.py`. Import them as `dpr.yaml_io` and `dpr.urls`.
@@ -75,6 +98,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Removed
 
+- **6 records that duplicate another record.** Endpoints, rights and metadata of each one move to the record that stays:
+  - `cartesiusafricamuseumbe` → `geocatalogueafricamuseumbe`;
+  - `wwwgeoportalbwde` → `metadatengeoportalbwde`;
+  - `iowmetaiowdegeonetwork` → `iowmetaiowarnemuendede`;
+  - `wwwgeostorarkansasgov` → `geostorarkansasgov`;
+  - `cswnerc1cedaacuk` → `datasearchnercacuk`;
+  - `ckanprodalmaucaredu` → `dataucaredu`.
+- **2 records that are not data catalogs**, both filed as GeoNetwork geoportals: `trackingpostjapanpostjp` (Japan Post parcel tracking) and `busconraees` (Real Academia Española dictionary).
 - `scripts/fix_all_issues.py`, an older copy of `python scripts/builder.py fix`. Use `builder.py fix` instead; it runs the same `cursor-agent` loop and reports errors in more detail.
 - Two helpers that nothing called: `load_jsonl_dict` (in `enrich.py` and `enrich_ai.py`) and the `builder.py` copy of `is_enrichment_issue_type`.
 - `builder.py validate-typing`, the pydantic models in `scripts/cdiapi/` and `tests/test_datacatalog.py`. The models had drifted from the schema: they reported 43 errors on records that pass `validate-yaml`. The command also exited 0 on every error, and CI did not run it. `validate-yaml` (Cerberus) and `data/schemes/catalog.schema.json` remain the schema checks. `pydantic` is no longer a direct dependency; typer still installs it.

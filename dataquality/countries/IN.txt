@@ -1,9 +1,9 @@
 DATA QUALITY REPORT - COUNTRY: IN
 ================================================================================
-Generated: 2026-10-15 13:36:04
+Generated: 2026-12-10 21:03:37
 Country Code: IN
-Total Records with Issues: 13
-Total Issues Found: 25
+Total Records with Issues: 14
+Total Issues Found: 26
 
 === ISSUES BY TYPE ===
 
@@ -195,6 +195,17 @@ Field: endpoints
 Current Value: {'software_id': 'dkan', 'has_api': 'Yes', 'endpoints_count': 0}
 Suggested Action: Add at least one endpoint because software.id='dkan' is marked as API-capable in software definitions
 
+[SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK]
+Count: 1
+Priority: MEDIUM
+
+File: IN/Federal/geo/bhuvannrscgovin.yaml
+Record ID: bhuvannrscgovin
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {'software_id': 'geonetwork', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
+
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_WORDPRESS]
 Count: 1
 Priority: MEDIUM
@@ -214,6 +225,7 @@ MISSING_TAGS: 10 issues
 MISSING_TOPICS: 10 issues
 PLACEHOLDER_TITLE: 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DKAN: 2 issues
+SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK: 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_WORDPRESS: 1 issue
 
 === RECORDS WITH MULTIPLE ISSUES (3+) ===

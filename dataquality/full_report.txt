@@ -1,9 +1,9 @@
 DATA QUALITY ANALYSIS REPORT
 ================================================================================
-Generated: 2026-10-15 13:36:04
-Total Records Analyzed: 43614
-Total Issues Found: 721
-Records with Issues: 442
+Generated: 2026-12-10 21:03:37
+Total Records Analyzed: 43607
+Total Issues Found: 727
+Records with Issues: 448
 
 === ISSUES BY TYPE ===
 
@@ -2656,8 +2656,32 @@ Current Value: {'software_id': 'geocortex', 'has_api': 'Yes', 'endpoints_count':
 Suggested Action: Add at least one endpoint because software.id='geocortex' is marked as API-capable in software definitions
 
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK]
-Count: 2
+Count: 8
 Priority: MEDIUM
+
+File: IN/Federal/geo/bhuvannrscgovin.yaml
+Record ID: bhuvannrscgovin
+Country: IN
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {'software_id': 'geonetwork', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
+
+File: IT/IT-52/geo/datiprovinciapistoiaitgeo.yaml
+Record ID: datiprovinciapistoiaitgeo
+Country: IT
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {'software_id': 'geonetwork', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
+
+File: IT/IT-72/geo/sitregionecampaniait.yaml
+Record ID: sitregionecampaniait
+Country: IT
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {'software_id': 'geonetwork', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
 
 File: IT/Federal/geo/iadccnrit.yaml
 Record ID: iadccnrit
@@ -2667,9 +2691,33 @@ Field: endpoints
 Current Value: {'software_id': 'geonetwork', 'has_api': 'Yes', 'endpoints_count': 0}
 Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
 
+File: RU/RU-PRI/geo/geoportalkscnetru.yaml
+Record ID: geoportalkscnetru
+Country: RU
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {'software_id': 'geonetwork', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
+
 File: RS/Federal/geo/metakataloggeosrbijars.yaml
 Record ID: metakataloggeosrbijars
 Country: RS
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {'software_id': 'geonetwork', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
+
+File: BR/BR-BA/geo/metadadoszeebagovbr.yaml
+Record ID: metadadoszeebagovbr
+Country: BR
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {'software_id': 'geonetwork', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
+
+File: BR/Federal/geo/metadadossnirhgovbr.yaml
+Record ID: metadadossnirhgovbr
+Country: BR
 Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
 Field: endpoints
 Current Value: {'software_id': 'geonetwork', 'has_api': 'Yes', 'endpoints_count': 0}
@@ -3538,7 +3586,7 @@ SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ESGF (MEDIUM): 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_FIGSHARE (MEDIUM): 4 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GBIFPLATFORM (MEDIUM): 2 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEOCORTEX (MEDIUM): 1 issue
-SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK (MEDIUM): 2 issues
+SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK (MEDIUM): 8 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GRAVITEE (MEDIUM): 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_INVENIO (MEDIUM): 2 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ISLANDORA (MEDIUM): 1 issue
@@ -3565,7 +3613,7 @@ TAG_HYGIENE (MEDIUM): 1 issue
 
 === SUMMARY BY PRIORITY ===
 
-MEDIUM: 273 issues
+MEDIUM: 279 issues
 LOW: 448 issues
 
 === RECORDS WITH MULTIPLE ISSUES (3+) ===
