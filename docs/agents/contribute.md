@@ -69,6 +69,21 @@ Prefer the CLI over hand-edits and throwaway scripts:
 
 Both refuse `uid`/`id` changes and re-validate the record against the schema before saving; invalid updates leave files unchanged.
 
+## Merging duplicate records and removing records
+
+Two records are duplicates when they describe one catalog instance, for example one server under two hostnames. Keep one record:
+
+1. If one host redirects to the other, keep the redirect target and set `link` to it.
+2. Otherwise keep the record whose host works, then the one with the older `uid`.
+
+Before removing the other record:
+
+- Compare the two files field by field and carry over what only the removed one has: rights URLs, sitemap and other endpoints, `owner`, `topics`, `tags`. Keep a public name of the removed record in `description`.
+- Keep one `endpoints[]` set per instance, without hostname aliases, so a harvester does not read the same data twice. List only endpoints that answer, with a `type` that matches the URL (a REST root is not `csw202`).
+- Search the whole repository for the removed `uid` and `id`. Delete the orphaned `data/enriched/records/{uid}.json`. Do not hand-edit generated files (`data/datasets/`, `data/enriched/_merged.*`, `devdocs/registry_domains.json`).
+
+A `uid` is never reused: a new record always gets a new one from `assign`, even if a record was removed as a duplicate or for any other reason. Do not copy the `uid` of a removed record and do not lower `data/reference/uid_high_water.yaml` ([cli.md](../cli.md)).
+
 ## Do not
 
 - Commit generated `data/datasets/` dumps unless the change is an intentional rebuild
