@@ -11,7 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 **GitHub Release**: [v1.28.0](https://github.com/datenoio/dataportals-registry/releases/tag/v1.28.0) - Published December 10, 2026
 
-This release changes 541 records but adds only one. The registry now has **43,607** entities, 7 fewer than v1.27.0: 1 record added and 8 removed. Most of the work is data quality and script safety.
+This release changes 543 records but adds only one. The registry now has **43,606** entities, 8 fewer than v1.27.0: 1 record added and 9 removed. Most of the work is data quality and script safety.
 
 **If you join exports on `uid`:** 208 records have a new `uid` in this release (see *Duplicate UIDs* under Fixed). 154 uids also name different catalogs in different earlier releases (see *UIDs reused in published releases*). Join on `uid` and `id` together.
 
@@ -54,10 +54,11 @@ This release changes 541 records but adds only one. The registry now has **43,60
 - OpenSpec proposal `update-committed-dataset-exports`: stop tracking `full.jsonl`, `full.jsonl.zst` and `datasets.duckdb` in git, and keep them as release assets. Proposal only; nothing changes until it is approved.
 - **NetAPI** (`netapicom`, CY, Data marketplace).
 - `scripts/audit_geonetwork_endpoints.py` probes the `endpoints[]` of every `software.id: geonetwork` record. It verifies TLS, does not follow redirects, and treats a redirect to a sign-in page as a failure. `report` writes `dataquality/geonetwork_endpoints_audit.csv` and `.md`. `apply` deletes the dropped endpoint lines and keeps the rest of each file's formatting. `check_liveness.probe_url` and `probe_records` take `methods` and `allow_redirects`, so the audit reuses them.
+- `docs/agents/contribute.md` explains how to merge duplicate records and remove records: which record stays, what to carry over, and that a removed record's `uid` is never reused. `DUPLICATE_LINK` and `DUPLICATE_LINK_NORMALIZED` in `docs/quality-rules.md` link to it.
 
 ### Changed
 
-- **Registry counts**: **43,607** entities (**0** scheduled) across **225** country/territory folders, 7 fewer than v1.27.0: 1 record added and 8 removed. Software stays **790** platforms.
+- **Registry counts**: **43,606** entities (**0** scheduled) across **225** country/territory folders, 8 fewer than v1.27.0: 1 record added and 9 removed. Software stays **790** platforms.
 - **GeoNetwork endpoint audit** (2026-12-09): a probe of 3,982 endpoints in 714 GeoNetwork records removed 833 endpoints from 317 records.
   - Removed: 417 answered 404, 322 redirected to a sign-in page, 37 answered 5xx, 34 `csw202` entries pointed at `/srv/api` and not at a CSW GetCapabilities URL, and 23 `/srv/api/records` URLs without an id answered 400.
   - Kept: endpoints that answer 403 or other 5xx codes, redirect loops and unreachable hosts.
@@ -65,9 +66,9 @@ This release changes 541 records but adds only one. The registry now has **43,60
   - 31 records with `api: true` and no endpoints now have `api: false`. For the 6 of them that are still active (maintenance, geo-block or unreachable), `api_status` is `uncertain`.
 - Rapid7 Open Data is now **Rapid7 Sonar Data** (`opendatarapid7com`): link `https://sonardata.rapid7.com`, Data marketplace, coverage World. Access is commercial only.
 - `sitcomunebolzanoit` was named after the Città Metropolitana di Firenze catalogue. It is now the Comune di Bolzano metadata catalogue.
-- Rebuild dataset exports to match source YAML: **43,607** catalogs, **0** scheduled, **790** software (`full.jsonl`, `full.parquet`, and the DuckDB `catalogs` table: **43,607** rows).
-- Quality gate: **0** CRITICAL and **0** IMPORTANT across **43,607** records; **279** MEDIUM and **448** LOW findings. MEDIUM is up by 6 from v1.27.0: `SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK` goes from 2 to 8 for the 6 active GeoNetwork records that have no working endpoint now.
-
+- BIS Data Portal (`databisorg`) had no rights. It now has `license_id: bis-terms` (Terms of permitted use of BIS statistics, `https://data.bis.org/help/legal`), `rights_type: global` and a terms-of-service URL. Reuse is free with the BIS cited as the source; there is no named open license.
+- Rebuild dataset exports to match source YAML: **43,606** catalogs, **0** scheduled, **790** software (`full.jsonl`, `full.parquet`, and the DuckDB `catalogs` table: **43,606** rows).
+- Quality gate: **0** CRITICAL and **0** IMPORTANT across **43,606** records; **279** MEDIUM and **448** LOW findings. MEDIUM is up by 6 from v1.27.0: `SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK` goes from 2 to 8 for the 6 active GeoNetwork records that have no working endpoint now.
 - **Shared script library (`scripts/dpr/`)**, first part of the OpenSpec change `refactor-shared-script-library`:
   - `scripts/yaml_io.py` moves to `scripts/dpr/yaml_io.py`, and `scripts/url_utils.py` moves to `scripts/dpr/urls.py`. Import them as `dpr.yaml_io` and `dpr.urls`.
   - Helpers that several scripts copied now have one definition in `dpr`: `load_jsonl` and `load_csv_dict` in `dpr.jsonl`, `normalize_url` and `normalize_domain` in `dpr.urls`, `load_software_definitions` in `dpr.software`, and `get_re3data_identifier` in `dpr.re3data`.
@@ -98,13 +99,14 @@ This release changes 541 records but adds only one. The registry now has **43,60
 
 ### Removed
 
-- **6 records that duplicate another record.** Endpoints, rights and metadata of each one move to the record that stays:
+- **7 records that duplicate another record.** Endpoints, rights and metadata of each one move to the record that stays:
   - `cartesiusafricamuseumbe` → `geocatalogueafricamuseumbe`;
   - `wwwgeoportalbwde` → `metadatengeoportalbwde`;
   - `iowmetaiowdegeonetwork` → `iowmetaiowarnemuendede`;
   - `wwwgeostorarkansasgov` → `geostorarkansasgov`;
   - `cswnerc1cedaacuk` → `datasearchnercacuk`;
-  - `ckanprodalmaucaredu` → `dataucaredu`.
+  - `ckanprodalmaucaredu` → `dataucaredu`;
+  - `offenedatenduesseldorfde` → `opendataduesseldorfde` (one DKAN instance under two hostnames).
 - **2 records that are not data catalogs**, both filed as GeoNetwork geoportals: `trackingpostjapanpostjp` (Japan Post parcel tracking) and `busconraees` (Real Academia Española dictionary).
 - `scripts/fix_all_issues.py`, an older copy of `python scripts/builder.py fix`. Use `builder.py fix` instead; it runs the same `cursor-agent` loop and reports errors in more detail.
 - Two helpers that nothing called: `load_jsonl_dict` (in `enrich.py` and `enrich_ai.py`) and the `builder.py` copy of `is_enrichment_issue_type`.
