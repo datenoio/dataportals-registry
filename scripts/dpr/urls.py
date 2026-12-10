@@ -1,7 +1,14 @@
 """URL helpers shared by builder quality checks, the hunt toolkit and tests."""
 
 import re
+from typing import Optional
 from urllib.parse import urlparse
+
+# A redirect to one of these paths asks the client to sign in.
+SIGNIN_RE = re.compile(
+    r"signin|login|logon|/cas/|/protocol/openid-connect/auth|/oauth2?/authorize|/saml",
+    re.IGNORECASE,
+)
 
 
 def canonicalize_url(url):
@@ -98,3 +105,17 @@ def normalize_domain(url: str) -> str:
     if not normalized:
         return ""
     return normalized.split("/")[0].split(":")[0]
+
+
+def is_signin(url: Optional[str]) -> bool:
+    """True when a redirect target is a sign-in or login page.
+
+    Matches sign-in paths (GeoNetwork /signin, CAS /cas/login, ...) and the
+    ``?login`` query that geOrchestra's security proxy uses.
+    """
+    if not url:
+        return False
+    parsed = urlparse(url)
+    if SIGNIN_RE.search(parsed.path):
+        return True
+    return "login" in {part.split("=", 1)[0].lower() for part in parsed.query.split("&") if part}

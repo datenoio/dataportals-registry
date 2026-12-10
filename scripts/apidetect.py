@@ -34,6 +34,7 @@ from requests.exceptions import (
 )
 import urllib3
 from urllib3.exceptions import InsecureRequestWarning  # , ConnectionError
+from dpr.urls import is_signin
 from dpr.yaml_io import iter_yaml_files as _iter_yaml_files
 
 # Probes check TLS certificates unless the caller opts out with --insecure
@@ -3887,8 +3888,32 @@ def _collect_probe_jobs(base_urls, umap, original_url):
     return jobs
 
 
+def _signin_redirect(response):
+    """Return (status, sign-in URL) when a redirect of ``response`` went to a sign-in page.
+
+    GeoNetwork 4 answers anonymous requests for its OpenAPI, OpenSearch and
+    OAI-PMH URLs with 302 to /geonetwork/signin (geOrchestra: /geonetwork/?login,
+    then /cas/login). requests follows the redirects, and the sign-in page
+    answers 200. Returns None when the response was not redirected to sign-in.
+    """
+    history = list(getattr(response, "history", None) or [])
+    if not history:
+        return None
+    # history[i] redirected to history[i + 1].url; the last hop to response.url.
+    targets = [getattr(hop, "url", None) for hop in history[1:]]
+    targets.append(getattr(response, "url", None))
+    for hop, target in zip(history, targets):
+        if is_signin(target):
+            return getattr(hop, "status_code", None) or 302, target
+    return None
+
+
 def _probe_one(session, item, request_url, base_url, timeout, verify_json):
-    """GET/POST one URL-map item. Returns (endpoint_or_none, failure_or_none)."""
+    """GET/POST one URL-map item. Returns (endpoint_or_none, failure_or_none).
+
+    A request that is redirected to a sign-in page fails with error
+    "sign-in redirect": the endpoint does not work for an anonymous client.
+    """
     logger = logging.getLogger(__name__)
     logger.info("Requesting %s", request_url)
     try:
@@ -3908,6 +3933,7 @@ def _probe_one(session, item, request_url, base_url, timeout, verify_json):
             if "prefetch" in item and item["prefetch"]:
                 response = session.get(
                     request_url,
+                    verify=TLS_VERIFY,
                     headers={"User-Agent": USER_AGENT},
                     timeout=(timeout, timeout),
                 )
@@ -3925,6 +3951,15 @@ def _probe_one(session, item, request_url, base_url, timeout, verify_json):
                     headers={"User-Agent": USER_AGENT},
                     timeout=(timeout, timeout),
                 )
+        signin = _signin_redirect(response)
+        if signin is not None:
+            status, location = signin
+            return None, {
+                "url": request_url,
+                "status": status,
+                "location": location,
+                "error": "sign-in redirect",
+            }
         if response.status_code != 200:
             return None, {
                 "url": request_url,

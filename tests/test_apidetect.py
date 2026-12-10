@@ -4611,3 +4611,186 @@ def test_insecure_option_turns_tls_checks_off(restore_tls_verify):
     item = {"id": "ckan", "url": "/api/3", "expected_mime": [], "is_json": True}
     apidetect._probe_one(session, item, "https://example.org/api/3", "https://example.org", 5, False)
     assert session.verify_flags == [False]
+
+
+@pytest.mark.parametrize("insecure", [False, True])
+def test_prefetch_probe_follows_the_tls_setting(restore_tls_verify, insecure):
+    apidetect.set_insecure_tls(insecure)
+    session = _RecordingSession()
+    item = {"id": "ckan", "url": "/api/3", "prefetch": True, "expected_mime": [], "is_json": True}
+
+    apidetect._probe_one(session, item, "https://example.org/api/3", "https://example.org", 5, False)
+
+    assert session.verify_flags == [not insecure]
+
+
+# --- sign-in redirects --------------------------------------------------------
+
+GN = "https://geo.example.org/geonetwork"
+
+
+class _RedirectingSession:
+    """Session stub that follows redirects the way requests does.
+
+    ``routes`` maps a URL to ``(status, headers, body)``. A 3xx route needs a
+    ``Location`` header; the returned response carries the earlier hops in
+    ``history`` and the last URL in ``url``. Unknown URLs answer 404.
+    """
+
+    def __init__(self, routes):
+        self.routes = routes
+        self.requested = []
+
+    def _response(self, url):
+        status, headers, body = self.routes.get(url, (404, {"Content-Type": "text/html"}, b""))
+        return types.SimpleNamespace(
+            url=url,
+            status_code=status,
+            headers=dict(headers),
+            content=body,
+            text=body.decode("utf8", errors="ignore"),
+            history=[],
+        )
+
+    def get(self, url, **kwargs):
+        self.requested.append(url)
+        history = []
+        response = self._response(url)
+        while 300 <= response.status_code < 400:
+            history.append(response)
+            response = self._response(response.headers["Location"])
+        response.history = history
+        return response
+
+    post = get
+
+
+SIGNIN_PAGE = (200, {"Content-Type": "text/html;charset=UTF-8"}, b"<html>Sign in</html>")
+
+
+def _gn_item(item_id, url):
+    return next(i for i in apidetect.GEONETWORK_URLMAP if i["id"] == item_id and i["url"] == url)
+
+
+@pytest.mark.unit
+def test_geonetwork4_signin_redirect_is_a_failure():
+    item = _gn_item("openapi", "/srv/v2/api-docs")
+    url = GN + item["url"]
+    session = _RedirectingSession(
+        {
+            url: (302, {"Location": f"{GN}/signin?node=@@nodeId@@"}, b""),
+            f"{GN}/signin?node=@@nodeId@@": (302, {"Location": f"{GN}/srv/eng/catalog.signin?node=srv"}, b""),
+            f"{GN}/srv/eng/catalog.signin?node=srv": SIGNIN_PAGE,
+        }
+    )
+
+    api, fail = apidetect._probe_one(session, item, url, GN, 5, False)
+
+    assert api is None
+    assert fail == {
+        "url": url,
+        "status": 302,
+        "location": f"{GN}/signin?node=@@nodeId@@",
+        "error": "sign-in redirect",
+    }
+
+
+@pytest.mark.unit
+def test_georchestra_login_then_cas_is_a_failure():
+    item = _gn_item("oaipmh20", "/srv/eng/oaipmh?verb=Identify")
+    url = GN + item["url"]
+    session = _RedirectingSession(
+        {
+            url: (302, {"Location": f"{GN}/?login"}, b""),
+            f"{GN}/?login": (302, {"Location": "https://geo.example.org/cas/login?service=x"}, b""),
+            "https://geo.example.org/cas/login?service=x": SIGNIN_PAGE,
+        }
+    )
+
+    api, fail = apidetect._probe_one(session, item, url, GN, 5, False)
+
+    assert api is None
+    assert fail["error"] == "sign-in redirect"
+    assert fail["status"] == 302
+    assert fail["location"] == f"{GN}/?login"
+
+
+@pytest.mark.unit
+@pytest.mark.parametrize(
+    "headers",
+    [
+        {},  # no Content-Type: the MIME check is skipped
+        {"Content-Type": "application/opensearchdescription+xml"},
+    ],
+)
+def test_signin_page_that_passes_the_mime_check_is_still_a_failure(headers):
+    item = _gn_item("opensearch", "/srv/eng/portal.opensearch")
+    url = GN + item["url"]
+    session = _RedirectingSession(
+        {
+            url: (302, {"Location": f"{GN}/srv/eng/catalog.signin"}, b""),
+            f"{GN}/srv/eng/catalog.signin": (200, headers, b"<OpenSearchDescription/>"),
+        }
+    )
+
+    api, fail = apidetect._probe_one(session, item, url, GN, 5, False)
+
+    assert api is None
+    assert fail["error"] == "sign-in redirect"
+
+
+@pytest.mark.unit
+def test_redirect_to_a_non_signin_page_still_counts():
+    item = _gn_item("csw202", "/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities")
+    http_url = "http://geo.example.org/geonetwork" + item["url"]
+    https_url = GN + item["url"]
+    session = _RedirectingSession(
+        {
+            http_url: (301, {"Location": https_url}, b""),
+            https_url: (200, {"Content-Type": "application/xml"}, b"<Capabilities/>"),
+        }
+    )
+
+    api, fail = apidetect._probe_one(
+        session, item, http_url, "http://geo.example.org/geonetwork", 5, False
+    )
+
+    assert fail is None
+    assert api == {"type": "csw202", "url": http_url, "version": "2.0.2"}
+
+
+@pytest.mark.unit
+def test_probe_url_that_itself_says_login_is_not_a_redirect():
+    item = {"id": "custom", "url": "/login/api", "expected_mime": ["application/json"], "is_json": False, "version": None}
+    url = "https://example.org/login/api"
+    session = _RedirectingSession({url: (200, {"Content-Type": "application/json"}, b"{}")})
+
+    api, fail = apidetect._probe_one(session, item, url, "https://example.org", 5, False)
+
+    assert fail is None
+    assert api == {"type": "custom", "url": url}
+
+
+@pytest.mark.unit
+def test_geonetwork4_api_identifier_drops_signin_endpoints(monkeypatch):
+    signin = f"{GN}/signin?node=@@nodeId@@"
+    routes = {
+        f"{GN}/srv/v2/api-docs": (302, {"Location": signin}, b""),
+        f"{GN}/srv/eng/portal.opensearch": (302, {"Location": signin}, b""),
+        f"{GN}/srv/eng/oaipmh?verb=Identify": (302, {"Location": signin}, b""),
+        signin: SIGNIN_PAGE,
+        f"{GN}/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities": (
+            200,
+            {"Content-Type": "application/xml"},
+            b"<Capabilities/>",
+        ),
+    }
+    session = _RedirectingSession(routes)
+    monkeypatch.setattr(apidetect.requests, "Session", lambda: session)
+
+    found = apidetect.api_identifier(GN, "geonetwork")
+
+    assert {(e["type"], e["url"]) for e in found} == {
+        ("csw202", f"{GN}/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities"),
+    }
+    assert f"{GN}/srv/v2/api-docs" in session.requested
