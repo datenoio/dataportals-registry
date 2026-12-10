@@ -1,7 +1,7 @@
 access_mode:
 - open
 api: true
-api_status: active
+api_status: inactive
 catalog_type: Geoportal
 content_types:
 - dataset
@@ -22,22 +22,7 @@ description: 'Schéma pour l’extraction d’informations depuis un catalogue d
   en texte brut). Cependant, voici le schéma attendu si extraction possible, et l’exemple
   vide à remplir par l’utilisateur ou via API. Pour extraire concrètement, il faudrait
   accéder à des APIs ou métadonnées du catalogue.'
-endpoints:
-- type: geonetwork:query
-  url: http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/eng/q
-- type: openapi
-  url: http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/v2/api-docs
-  version: '2'
-- type: opensearch
-  url: http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
-- type: geonetwork:site
-  url: http://catalogue.geo-ide.developpement-durable.gouv.fr/catalogue/srv/api/site
-- type: opensearch
-  url: http://catalogue.geo-ide.developpement-durable.gouv.fr/portal.opensearch
+endpoints: []
 id: cataloguegeoidedeveloppementdurablegouvfr
 langs:
 - id: FR
@@ -65,7 +50,7 @@ rights:
 software:
   id: geonetwork
   name: GeoNetwork
-status: active
+status: inactive
 tags:
 - geospatial
 - government

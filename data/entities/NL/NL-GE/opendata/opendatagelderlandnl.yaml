@@ -94,5 +94,10 @@ topics:
   name: Transportation
   type: iso19115
 uid: cdi00001178
-endpoints: []
+endpoints:
+- type: csw202
+  url: https://opendata.gelderland.nl/catalogue/srv/dut/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
+  version: 2.0.2
+- type: geonetwork:site
+  url: https://opendata.gelderland.nl/catalogue/srv/api/site
 api: true

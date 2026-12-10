@@ -1,7 +1,7 @@
 access_mode:
 - open
 api: true
-api_status: active
+api_status: inactive
 catalog_type: Geoportal
 content_types:
 - dataset
@@ -17,9 +17,7 @@ coverage:
       name: World
 description: Catalog of geospatial data and metadata as part of the GEOSS Clearinghouse
   based on the GeoNetwork opensource platform.
-endpoints:
-- type: geonetwork:catalog
-  url: http://geossregistries.info/geonetwork
+endpoints: []
 id: geossregistriesinfo
 langs:
 - id: EN
@@ -47,7 +45,7 @@ rights:
 software:
   id: geonetwork
   name: GeoNetwork
-status: active
+status: inactive
 tags:
 - GEOSS
 - geospatial

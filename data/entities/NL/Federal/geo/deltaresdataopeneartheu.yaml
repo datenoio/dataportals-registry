@@ -1,7 +1,7 @@
 access_mode:
 - open
 api: true
-api_status: active
+api_status: inactive
 catalog_type: Geoportal
 content_types:
 - dataset
@@ -18,21 +18,7 @@ coverage:
 description: A catalog for archiving, hosting, and disseminating high-quality data,
   state-of-the-art model systems, and well-tested tools for practical analysis in
   earth science & engineering, especially marine & coastal domains.
-endpoints:
-- type: geonetwork:query
-  url: https://deltaresdata.openearth.eu/geonetwork/srv/eng/q
-- type: openapi
-  url: https://deltaresdata.openearth.eu/geonetwork/srv/v2/api-docs
-  version: '2'
-- type: csw202
-  url: https://deltaresdata.openearth.eu/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: opensearch
-  url: https://deltaresdata.openearth.eu/geonetwork/srv/eng/portal.opensearch
-  version: '1.0'
-- type: oaipmh20
-  url: https://deltaresdata.openearth.eu/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
+endpoints: []
 id: deltaresdataopeneartheu
 langs:
 - id: EN
@@ -60,7 +46,7 @@ rights:
 software:
   id: geonetwork
   name: GeoNetwork
-status: active
+status: inactive
 tags:
 - European Union
 - coastal

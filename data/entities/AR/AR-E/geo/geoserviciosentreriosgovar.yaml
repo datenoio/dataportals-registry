@@ -18,14 +18,34 @@ coverage:
     subregion:
       id: AR-E
       name: Entre Ríos
-description: GeoNetwork is a catalog application to manage spatially referenced resources,
-  providing metadata editing and search functions.
-endpoints: []
+description: IDE Entre Ríos, the spatial data catalogue of the Government of Entre Ríos
+  province. It lists datasets, maps and documents and publishes them through WMS, WFS
+  and CSW services.
+endpoints:
+- type: geonode:datasets
+  url: https://geoservicios.entrerios.gov.ar/api/v2/datasets/
+- type: geonode:documents
+  url: https://geoservicios.entrerios.gov.ar/api/v2/documents/
+- type: csw202
+  url: https://geoservicios.entrerios.gov.ar/catalogue/csw?service=CSW&version=2.0.2&request=GetCapabilities
+  version: 2.0.2
+- type: oaipmh20
+  url: https://geoservicios.entrerios.gov.ar/catalogue/csw?mode=oaipmh&verb=Identify
+  version: '2.0'
+- type: opensearch
+  url: https://geoservicios.entrerios.gov.ar/catalogue/csw?mode=opensearch&service=CSW&version=2.0.2&request=GetCapabilities
+  version: '1.0'
+- type: wms130
+  url: https://geoservicios.entrerios.gov.ar/geoserver/ows?service=WMS&version=1.3.0&request=GetCapabilities
+  version: 1.3.0
+- type: wfs200
+  url: https://geoservicios.entrerios.gov.ar/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities
+  version: 2.0.0
 id: geoserviciosentreriosgovar
 langs:
 - id: ES
   name: Spanish
-link: https://geoservicios.entrerios.gov.ar/geonetwork
+link: https://geoservicios.entrerios.gov.ar/catalogue/
 name: Geoservicios Gobierno de la Provincia de Entre Ríos
 owner:
   link: https://entrerios.gov.ar
@@ -49,15 +69,15 @@ rights:
   license_name: null
   license_url: null
 software:
-  id: geonetwork
-  name: GeoNetwork
+  id: geonode
+  name: GeoNode
 status: active
 tags:
 - spatial data
 - GIS
 - metadata
 - Argentina
-- GeoNetwork
+- GeoNode
 - geospatial
 - provincial government
 topics:

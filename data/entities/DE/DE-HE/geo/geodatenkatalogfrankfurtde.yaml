@@ -20,7 +20,15 @@ coverage:
       name: Hessen
 description: GeoNetwork opensource allows to easily share geographically referenced
   resources. The catalog focuses on metadata and geospatial datasets.
-endpoints: []
+endpoints:
+- type: csw202
+  url: https://geodatenkatalog.frankfurt.de/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
+  version: 2.0.2
+- type: oaipmh20
+  url: https://geodatenkatalog.frankfurt.de/geonetwork/srv/eng/oaipmh?verb=Identify
+  version: '2.0'
+- type: geonetwork:site
+  url: https://geodatenkatalog.frankfurt.de/geonetwork/srv/api/site
 id: geodatenkatalogfrankfurtde
 langs:
 - id: DE

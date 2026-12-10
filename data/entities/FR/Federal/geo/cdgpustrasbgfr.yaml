@@ -1,7 +1,7 @@
 access_mode:
 - open
 api: true
-api_status: active
+api_status: inactive
 catalog_type: Geoportal
 content_types:
 - dataset
@@ -18,21 +18,7 @@ coverage:
 description: Data center for deep geothermal data in Alsace offering downloadable
   multi-disciplinary data, including industrial hydraulic information, seismic records,
   and catalogs.
-endpoints:
-- type: geonetwork:query
-  url: https://cdgp.u-strasbg.fr/geonetwork/srv/eng/q
-- type: csw202
-  url: https://cdgp.u-strasbg.fr/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
-  version: 2.0.2
-- type: oaipmh20
-  url: https://cdgp.u-strasbg.fr/geonetwork/srv/eng/oaipmh?verb=Identify
-  version: '2.0'
-- type: geonetwork:selections
-  url: https://cdgp.u-strasbg.fr/geonetwork/srv/api/selections
-- type: geonetwork:site
-  url: https://cdgp.u-strasbg.fr/geonetwork/srv/api/site
-- type: opensearch
-  url: https://cdgp.u-strasbg.fr/portal.opensearch
+endpoints: []
 id: cdgpustrasbgfr
 langs:
 - id: FR
@@ -60,7 +46,7 @@ rights:
 software:
   id: geonetwork
   name: GeoNetwork
-status: active
+status: inactive
 tags:
 - geospatial
 - government

@@ -26,8 +26,14 @@ description: Der Geodaten-Katalog ist als Metadateninformationssystem ein Teil d
   multidisciplinary approaches to sustainable development, and to enhance understanding
   of the benefits of geographic information
 endpoints:
-- type: sitemap
-  url: http://www.freiburg.de/
+- type: csw202
+  url: https://geodaten.freiburg.de/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
+  version: 2.0.2
+- type: oaipmh20
+  url: https://geodaten.freiburg.de/geonetwork/srv/eng/oaipmh?verb=Identify
+  version: '2.0'
+- type: geonetwork:site
+  url: https://geodaten.freiburg.de/geonetwork/srv/api/site
 id: geodatenfreiburgde
 langs:
 - id: DE

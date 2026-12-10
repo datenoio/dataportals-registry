@@ -21,16 +21,16 @@ description: GeoNetwork Data Catalog for Spatial Data Infrastructures. Provides 
   publish, and manage spatial resources, including OGC services (WMS, WMTS, KML).
 endpoints:
 - type: csw202
-  url: https://geo.driihm.fr/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
+  url: https://cat.indores.fr/geonetwork/driihm/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
   version: 2.0.2
 - type: oaipmh20
-  url: https://geo.driihm.fr/geonetwork/srv/eng/oaipmh?verb=Identify
+  url: https://cat.indores.fr/geonetwork/driihm/eng/oaipmh?verb=Identify
   version: '2.0'
 id: geodriihmfr
 langs:
 - id: FR
   name: French
-link: https://geo.driihm.fr/geonetwork
+link: https://cat.indores.fr/geonetwork/driihm/eng/catalog.search
 name: LabEx DRIIHM Geoportal
 owner:
   link: https://www.driihm.fr

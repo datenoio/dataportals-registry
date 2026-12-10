@@ -19,12 +19,28 @@ coverage:
       id: AR-B
       name: Buenos Aires
 description: Argentinian provincial environmental and geographic data catalog.
-endpoints: []
+endpoints:
+- type: geonetwork:query
+  url: https://app.arba.gov.ar/geonetwork/srv/eng/q
+- type: openapi
+  url: https://app.arba.gov.ar/geonetwork/srv/v2/api-docs
+  version: '2'
+- type: csw202
+  url: https://app.arba.gov.ar/geonetwork/srv/eng/csw?SERVICE=CSW&VERSION=2.0.2&REQUEST=GetCapabilities
+  version: 2.0.2
+- type: opensearch
+  url: https://app.arba.gov.ar/geonetwork/srv/eng/portal.opensearch
+  version: '1.0'
+- type: oaipmh20
+  url: https://app.arba.gov.ar/geonetwork/srv/eng/oaipmh?verb=Identify
+  version: '2.0'
+- type: geonetwork:site
+  url: https://app.arba.gov.ar/geonetwork/srv/api/site
 id: geoarbagovar
 langs:
 - id: ES
   name: Spanish
-link: https://geo.arba.gov.ar/geonetwork
+link: https://app.arba.gov.ar/geonetwork
 name: ARBA Geonetwork Data Catalog
 owner:
   link: https://www.arba.gov.ar
