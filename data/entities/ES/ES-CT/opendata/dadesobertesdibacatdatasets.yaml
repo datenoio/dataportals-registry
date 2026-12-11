@@ -17,20 +17,22 @@ coverage:
     subregion:
       id: ES-CT
       name: Catalunya [Cataluña]
-description: Què són les dades obertes? Com pots utilitzar les nostres dades?
+description: Catàleg de datasets de la Diputació de Barcelona (Dades obertes Diba).
 endpoints:
-- type: ckan
+- type: ckan:package-list
   url: https://dadesobertes.diba.cat/api/3/action/package_list
-- type: dcat
-  url: https://dadesobertes.diba.cat/catalog.xml
-- type: ckan
-  url: https://dadesobertes.diba.cat/api/3
   version: '3'
+- type: dcatus11
+  url: https://dadesobertes.diba.cat/data.json
+- type: dcat:xml
+  url: https://dadesobertes.diba.cat/catalog.xml
 id: dadesobertesdibacatdatasets
 langs:
 - id: CA
   name: Catalan
-link: https://dadesobertes.diba.cat/datasets
+- id: ES
+  name: Spanish
+link: https://dadesobertes.diba.cat/
 name: Dades obertes Diputació de Barcelona
 owner:
   location:
@@ -39,9 +41,18 @@ owner:
     subregion:
       id: ES-CT
       name: Catalunya [Cataluña]
-  name: Dades obertes Diputació de Barcelona
+  name: Diputació de Barcelona
   type: Local government
-  link: https://diba.cat
+  link: https://www.diba.cat/
+properties:
+  has_doi: false
+rights:
+  license_id: null
+  license_name: null
+  license_url: null
+  privacy_policy_url: null
+  rights_type: granular
+  tos_url: null
 software:
   id: dkan
   name: DKAN
@@ -51,8 +62,32 @@ tags:
 - government
 - has_api
 - open data
+- Diputació de Barcelona
+- barcelona
+- catalunya
+- dades obertes
+- datasets
+- opendata
 topics:
 - id: GOVE
   name: Government and public sector
   type: eudatatheme
+- id: JUST
+  name: Justice, legal system and public safety
+  type: eudatatheme
+- id: EDUC
+  name: Education, culture and sport
+  type: eudatatheme
+- id: TRAN
+  name: Transport
+  type: eudatatheme
+- id: Boundaries
+  name: Boundaries
+  type: iso19115
+- id: Society
+  name: Society
+  type: iso19115
+- id: Transportation
+  name: Transportation
+  type: iso19115
 uid: cdi00010821
