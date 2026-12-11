@@ -11,7 +11,7 @@ coverage:
       name: Greece
     level: 30
     macroregion:
-      id: '039'
+      id: 039
       name: Southern Europe
     subregion:
       id: GR-B
@@ -22,9 +22,14 @@ description: Centralized GIS and open data portal of the Municipality of Thessal
   The portal is compliant with the EU INSPIRE Directive and provides geospatial and
   other municipal datasets.
 endpoints:
-- type: ckan:package-list
-  url: https://opendata.thessaloniki.gr/api/3/action/package_list
-  version: '3'
+- type: dcatus11
+  url: https://opendata.thessaloniki.gr/data.json
+- type: dkan:search
+  url: https://opendata.thessaloniki.gr/api/1/search
+  version: '1'
+- type: dkan:metastore
+  url: https://opendata.thessaloniki.gr/api/1/metastore
+  version: '1'
 id: opendatathessalonikigr
 identifiers:
 - id: wikidata

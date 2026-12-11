@@ -20,11 +20,8 @@ coverage:
 description: Public dataset catalog of the Western Australian Museum, including museum
   collection, biodiversity, and research datasets.
 endpoints:
-- type: ckan:package-list
-  url: https://data.museum.wa.gov.au/api/3/action/package_list
-  version: '3'
-- type: dcatus11
-  url: https://data.museum.wa.gov.au/data.json
+- type: dcat:xml
+  url: https://data.museum.wa.gov.au/catalog/index.xml
 id: datamuseumwagovau
 langs:
 - id: EN
