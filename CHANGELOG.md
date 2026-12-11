@@ -7,9 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.28.0] - 2026-12-10
+## [1.28.0] - 2026-12-11
 
-**GitHub Release**: [v1.28.0](https://github.com/datenoio/dataportals-registry/releases/tag/v1.28.0) - Published December 10, 2026
+**GitHub Release**: [v1.28.0](https://github.com/datenoio/dataportals-registry/releases/tag/v1.28.0) - Published December 11, 2026
 
 This release changes 543 records but adds only one. The registry now has **43,606** entities, 8 fewer than v1.27.0: 1 record added and 9 removed. Most of the work is data quality and script safety.
 
