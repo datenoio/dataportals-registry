@@ -1,7 +1,7 @@
 access_mode:
 - open
-api: true
-api_status: active
+api: false
+api_status: inactive
 catalog_type: Open data portal
 content_types:
 - dataset
@@ -19,10 +19,6 @@ description: This Repository is funded under the Data Repository for Power syste
   Realistic Information for the Development of Distribution and Transmission Algorithms
   (GRID DATA) Program to establish, curate, and evolve open-access power grid models
   and scenarios, collectively referred to as datasets.
-endpoints:
-- type: ckan:package-list
-  url: https://egriddata.org/api/3/action/package_list
-  version: '3'
 id: egriddataorg
 langs:
 - id: EN

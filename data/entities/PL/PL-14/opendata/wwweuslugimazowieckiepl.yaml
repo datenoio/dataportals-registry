@@ -60,6 +60,8 @@ topics:
   type: eudatatheme
 uid: cdi00004822
 endpoints:
-- type: ckan:api
-  url: https://www.e-uslugi.mazowieckie.pl/api/3/action/package_list
-  version: '3.0'
+- type: ckan:package-list
+  url: https://www.e-uslugi.mazowieckie.pl/otwartedane/?q=api/3/action/package_list
+  version: '3'
+- type: dcatus11
+  url: https://www.e-uslugi.mazowieckie.pl/otwartedane/?q=pl/data.json
