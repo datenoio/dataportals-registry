@@ -1,9 +1,9 @@
 DATA QUALITY REPORT - COUNTRY: RU
 ================================================================================
-Generated: 2026-10-15 13:36:04
+Generated: 2026-12-10 23:08:28
 Country Code: RU
-Total Records with Issues: 55
-Total Issues Found: 81
+Total Records with Issues: 56
+Total Issues Found: 82
 
 === ISSUES BY TYPE ===
 
@@ -521,6 +521,17 @@ Field: endpoints
 Current Value: {'software_id': 'drupal', 'has_api': 'Yes', 'endpoints_count': 0}
 Suggested Action: Add at least one endpoint because software.id='drupal' is marked as API-capable in software definitions
 
+[SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK]
+Count: 1
+Priority: MEDIUM
+
+File: RU/RU-PRI/geo/geoportalkscnetru.yaml
+Record ID: geoportalkscnetru
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK
+Field: endpoints
+Current Value: {'software_id': 'geonetwork', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='geonetwork' is marked as API-capable in software definitions
+
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_NEXTGISWEB]
 Count: 1
 Priority: MEDIUM
@@ -615,6 +626,7 @@ MISSING_TAGS: 14 issues
 MISSING_TOPICS: 14 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_BITRIX: 18 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL: 11 issues
+SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK: 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_NEXTGISWEB: 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_WORDPRESS: 10 issues
 
