@@ -1,7 +1,7 @@
 access_mode:
 - open
-api: true
-api_status: active
+api: false
+api_status: uncertain
 catalog_type: Open data portal
 content_types:
 - dataset
@@ -14,22 +14,15 @@ coverage:
     macroregion:
       id: '145'
       name: Western Asia
-description: National CKAN open data portal of the United Arab Emirates (Bayanat),
+description: National open data portal of the United Arab Emirates (Bayanat),
   publishing datasets from federal and local government entities.
-endpoints:
-- type: ckan:package-search
-  url: https://data.bayanat.ae/api/3/action/package_search
-  version: '3'
-- type: ckan:package-list
-  url: https://data.bayanat.ae/api/3/action/package_list
-  version: '3'
 id: databayanatae
 langs:
 - id: AR
   name: Arabic
 - id: EN
   name: English
-link: https://data.bayanat.ae
+link: https://bayanat.ae/
 name: UAE Open Data Portal
 owner:
   link: https://www.gov.ae
@@ -50,12 +43,11 @@ rights:
   rights_type: granular
   tos_url: null
 software:
-  id: ckan
-  name: CKAN
+  id: custom
+  name: Custom software
 status: active
 tags:
 - government
-- has_api
 - open data
 - UAE
 topics:
