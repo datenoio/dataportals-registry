@@ -19,12 +19,8 @@ description: NASA's publicly available metadata repository, hosting diverse data
   publicly accessible, in compliance with the OPEN Government Data Act, fosters transparency,
   collaboration, and scientific advancement.
 endpoints:
-- type: dcatus11
-  url: https://data.nasa.gov/data.json
-- type: socrata:views
-  url: https://data.nasa.gov/api/views
-- type: sitemap
-  url: https://s3.amazonaws.com/sa-socrata-sitemaps-us-east-1-fedramp-prod/sitemaps/sitemap-data.nasa.gov.xml
+- type: ckan
+  url: https://data.nasa.gov/api/3
 id: datanasagov
 identifiers:
 - id: re3data
@@ -51,12 +47,12 @@ rights:
   license_id: null
   license_name: null
   license_url: null
-  privacy_policy_url: https://www.tylertech.com/privacy
+  privacy_policy_url: https://www.nasa.gov/nasa-web-privacy-policy-and-important-notices/
   rights_type: granular
-  tos_url: https://www.tylertech.com/terms
+  tos_url: null
 software:
-  id: socrata
-  name: Socrata
+  id: ckan
+  name: CKAN
 status: active
 tags:
 - government

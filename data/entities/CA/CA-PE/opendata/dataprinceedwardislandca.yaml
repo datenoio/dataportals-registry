@@ -18,15 +18,13 @@ coverage:
       id: CA-PE
       name: Prince Edward Island
 description: Discover, analyze and download data from Prince Edward Island Open Data.
-  Data is available in CSV, KML, Zip, GeoJSON, GeoTIFF or PNG. Find API links for
-  GeoServices.
+  Download in CSV, KML, Zip, GeoJSON, GeoTIFF or PNG. Find API links for GeoServices,
+  WMS, and WFS. Analyze with charts and thematic maps.
 endpoints:
 - type: dcatus11
-  url: https://data.princeedwardisland.ca/data.json
-- type: socrata:views
-  url: https://data.princeedwardisland.ca/api/views
-- type: sitemap
-  url: https://data.princeedwardisland.ca/sitemap.xml
+  url: https://data.princeedwardisland.ca/api/feed/dcat-us/1.1.json
+- type: ogcrecordsapi
+  url: https://data.princeedwardisland.ca/api/search/v1
 id: dataprinceedwardislandca
 identifiers:
 - id: re3data
@@ -56,12 +54,12 @@ rights:
   license_id: null
   license_name: null
   license_url: null
-  privacy_policy_url: https://www.tylertech.com/privacy
+  privacy_policy_url: https://www.esri.com/en-us/privacy/overview
   rights_type: granular
-  tos_url: https://www.tylertech.com/terms
+  tos_url: https://www.esri.com/en-us/legal/terms/full-master-agreement
 software:
-  id: socrata
-  name: Socrata
+  id: arcgishub
+  name: ArcGIS Hub
 status: active
 tags:
 - government
