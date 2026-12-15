@@ -16,13 +16,11 @@ coverage:
     subregion:
       id: US-VA
       name: Virginia
-description: Virginia Open Data Portal. open data portal. managed by State of Virginia.
-  powered by Socrata. accessible at data.virginia.gov.
+description: 'Virginia Open Data Portal: open data published by the State of Virginia,
+  accessible at data.virginia.gov.'
 endpoints:
-- type: dcatus11
-  url: https://data.virginia.gov/data.json
-- type: socrata:views
-  url: https://data.virginia.gov/api/views
+- type: ckan
+  url: https://data.virginia.gov/api/3
 id: datavirginiagov
 identifiers:
 - id: wikidata
@@ -51,12 +49,12 @@ rights:
   license_id: null
   license_name: null
   license_url: null
-  privacy_policy_url: https://www.tylertech.com/privacy
+  privacy_policy_url: null
   rights_type: granular
-  tos_url: https://www.tylertech.com/terms
+  tos_url: null
 software:
-  id: socrata
-  name: Socrata
+  id: ckan
+  name: CKAN
 status: active
 tags:
 - government
