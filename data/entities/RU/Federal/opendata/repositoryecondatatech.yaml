@@ -15,23 +15,23 @@ coverage:
       id: '151'
       name: 'Eastern Europe '
 description: Репозиторий данных НЦСЭД. open data portal. managed by IEP. powered by
-  CKAN. accessible at repository.nsedc.ru.
+  CKAN. accessible at repository.dataera.ru.
 endpoints:
 - type: ckan
-  url: https://repository.nsedc.ru/api/3
+  url: https://repository.dataera.ru/api/3
   version: '3'
 - type: ckan:package-search
-  url: https://repository.nsedc.ru/api/3/action/package_search
+  url: https://repository.dataera.ru/api/3/action/package_search
   version: '3'
 - type: ckan:package-list
-  url: https://repository.nsedc.ru/api/3/action/package_list
+  url: https://repository.dataera.ru/api/3/action/package_list
   version: '3'
 id: repositoryecondatatech
 langs:
 - id: RU
   name: Russian
-link: https://repository.nsedc.ru
-name: Репозиторий НЦСЭД
+link: https://repository.dataera.ru
+name: ЭПОХА Данных. Каталог данных
 owner:
   link: https://www.iep.ru
   location:
