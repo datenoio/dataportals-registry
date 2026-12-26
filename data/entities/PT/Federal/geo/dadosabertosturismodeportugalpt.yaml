@@ -18,18 +18,10 @@ coverage:
 description: Esta plataforma disponibiliza dados sobre informação turística em vários
   formatos. O acesso aos dados é livre, pretendendo-se com isso potenciar a sua reutilização.
 endpoints:
-- type: dcatap201
-  url: https://dadosabertos.turismodeportugal.pt/api/feed/dcat-ap/2.0.1.json
-- type: dcatus11
-  url: https://dadosabertos.turismodeportugal.pt/api/feed/dcat-us/1.1.json
-- type: rss
-  url: https://dadosabertos.turismodeportugal.pt/api/feed/rss/2.0
 - type: ogcrecordsapi
   url: https://dadosabertos.turismodeportugal.pt/api/search/v1
 - type: sitemap
   url: https://dadosabertos.turismodeportugal.pt/sitemap.xml
-- type: dcatus11
-  url: https://dadosabertos.turismodeportugal.pt/data.json
 id: dadosabertosturismodeportugalpt
 langs:
 - id: PT

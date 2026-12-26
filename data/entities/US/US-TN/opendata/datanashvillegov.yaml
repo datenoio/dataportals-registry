@@ -24,11 +24,9 @@ description: Metro Nashville is pleased to offer access to open data through thi
   services, and new civic apps for the community.
 endpoints:
 - type: dcatus11
-  url: https://data.nashville.gov/data.json
-- type: socrata:views
-  url: https://data.nashville.gov/api/views
-- type: sitemap
-  url: https://data.nashville.gov/sitemap.xml
+  url: https://data.nashville.gov/api/feed/dcat-us/1.1.json
+- type: ogcrecordsapi
+  url: https://data.nashville.gov/api/search/v1
 id: datanashvillegov
 identifiers:
 - id: dataportals.org
@@ -60,12 +58,12 @@ rights:
   license_id: null
   license_name: null
   license_url: null
-  privacy_policy_url: https://www.tylertech.com/privacy
+  privacy_policy_url: https://www.esri.com/en-us/privacy/overview
   rights_type: granular
-  tos_url: https://www.tylertech.com/terms
+  tos_url: https://www.esri.com/en-us/legal/terms/full-master-agreement
 software:
-  id: socrata
-  name: Socrata
+  id: arcgishub
+  name: ArcGIS Hub
 status: active
 tags:
 - government
