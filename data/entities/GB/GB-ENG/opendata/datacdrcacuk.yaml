@@ -1,7 +1,7 @@
 access_mode:
 - open
 api: true
-api_status: active
+api_status: inactive
 catalog_type: Open data portal
 content_types:
 - dataset
@@ -18,7 +18,9 @@ description: 'The Consumer Data Research Centre is the UK''s leading source of c
   data, a Phase 1 ESRC Smart Data Research UK (SDRUK) data service. Offers data under
   three tiers: Open, Safeguarded and Secure. Access to Safeguarded/Secure data is
   through a reviewed application process. Secure data is accessed through our labs
-  at UCL''s central London campus, or remotely through UCL''s Data Safe Haven.'
+  at UCL''s central London campus, or remotely through UCL''s Data Safe Haven. The
+  CDRC data service closed in April 2025; its data moved to the Geographic Data Service
+  (https://data.geods.ac.uk) and Healthy and Sustainable Places (https://data.hasp.ac.uk).'
 endpoints:
 - type: ckan:package-list
   url: https://data.cdrc.ac.uk/api/3/action/package_list
@@ -55,7 +57,7 @@ rights:
 software:
   id: dkan
   name: DKAN
-status: active
+status: inactive
 tags:
 - government
 - has_api

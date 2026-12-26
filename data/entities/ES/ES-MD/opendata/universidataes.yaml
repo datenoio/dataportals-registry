@@ -20,15 +20,17 @@ description: Open Data collaborative portal specialized in the higher education 
   a laboratory section for example analyses.
 endpoints:
 - type: ckan:package-list
-  url: https://universidata.es/api/3/action/package_list
+  url: https://www.universidata.es/api/3/action/package_list
   version: '3'
 - type: dcatus11
-  url: https://universidata.es/data.json
+  url: https://www.universidata.es/data.json
+- type: dcat:xml
+  url: https://www.universidata.es/catalog.xml
 id: universidataes
 langs:
 - id: ES
   name: Spanish
-link: https://universidata.es
+link: https://www.universidata.es
 name: UniversiDATA
 owner:
   link: https://universidata.es

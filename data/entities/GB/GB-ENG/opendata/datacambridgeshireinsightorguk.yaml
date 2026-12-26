@@ -23,9 +23,12 @@ description: Comprehensive repository of validated and curated small molecule or
   Crystallographic Data Centre (CCDC). Fully discoverable and accessible, essential
   for big-data insights in molecular analysis.
 endpoints:
-- type: ckan:package-list
-  url: https://data.cambridgeshireinsight.org.uk/api/3/action/package_list
-  version: '3'
+- type: dkan:search
+  url: https://data.cambridgeshireinsight.org.uk/api/1/search
+  version: '1'
+- type: dkan:metastore
+  url: https://data.cambridgeshireinsight.org.uk/api/1/metastore
+  version: '1'
 id: datacambridgeshireinsightorguk
 identifiers:
 - id: wikidata
@@ -35,7 +38,7 @@ langs:
 - id: EN
   name: English
 link: https://data.cambridgeshireinsight.org.uk
-name: Cambridge Structural Database - CCDC
+name: Cambridgeshire and Peterborough Insight Open Data Portal
 owner:
   link: https://cambridgeshireinsight.org.uk
   location:

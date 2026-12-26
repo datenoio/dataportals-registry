@@ -1,7 +1,7 @@
 access_mode:
 - open
-api: true
-api_status: active
+api: false
+api_status: inactive
 catalog_type: Open data portal
 content_types:
 - dataset
@@ -48,12 +48,11 @@ rights:
   rights_type: granular
   tos_url: null
 software:
-  id: dkan
-  name: DKAN
+  id: custom
+  name: Custom software
 status: active
 tags:
 - government
-- has_api
 - open data
 - city of kyoto
 - japan
@@ -136,6 +135,3 @@ topics:
   name: Transportation
   type: iso19115
 uid: cdi00000990
-endpoints:
-- type: sitemap
-  url: https://data.city.kyoto.lg.jp/sitemap.xml
