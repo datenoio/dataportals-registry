@@ -1,7 +1,7 @@
 access_mode:
 - open
 api: true
-api_status: active
+api_status: inactive
 catalog_type: Open data portal
 content_types:
 - dataset
@@ -16,7 +16,8 @@ coverage:
       name: Northern Europe
 description: Public endpoint for CDRC data catalog, providing access to consumer data
   tailored for UK academic and research needs, including geodata, retail, and socio-economic
-  datasets.
+  datasets. The host now serves the DataShine blog; CDRC data moved to the Geographic
+  Data Service (https://data.geods.ac.uk).
 endpoints:
 - type: ckan:package-list
   url: https://public.cdrc.ac.uk/api/3/action/package_list
@@ -50,7 +51,7 @@ rights:
 software:
   id: dkan
   name: DKAN
-status: active
+status: inactive
 tags:
 - UK data
 - United Kingdom

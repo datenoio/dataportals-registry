@@ -17,9 +17,6 @@ coverage:
 description: Data catalog of the City of Cologne providing open datasets for public
   use, including Baustellen, Radverkehrsnetz, Geschwindigkeitsüberwachung, and more.
 endpoints:
-- type: ckan:package-list
-  url: https://offenedaten-koeln.de/api/3/action/package_list
-  version: '3'
 - type: dcatus11
   url: https://offenedaten-koeln.de/data.json
 - type: dkan:search

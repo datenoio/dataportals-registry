@@ -1,6 +1,6 @@
 access_mode:
 - open
-api_status: active
+api_status: inactive
 catalog_type: Open data portal
 content_types:
 - dataset
@@ -16,7 +16,8 @@ coverage:
 description: Catalog and repository for public access to data produced during research
   funded or co-funded by the United States Department of Agriculture. Enables compliance
   with public access and open data requirements, making federally funded research
-  data open, accessible, and machine-readable.
+  data open, accessible, and machine-readable. The host now redirects to an Ag Data
+  Commons user guide; the catalog is https://agdatacommons.nal.usda.gov.
 endpoints:
 - type: dcatus11
   url: https://data.nal.usda.gov/data.json
@@ -62,7 +63,7 @@ rights:
 software:
   id: dkan
   name: DKAN
-status: active
+status: inactive
 tags:
 - government
 - agriculture

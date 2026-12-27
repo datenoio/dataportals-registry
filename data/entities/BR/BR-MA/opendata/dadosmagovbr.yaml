@@ -20,8 +20,11 @@ coverage:
 description: State open data portal of Maranhão, maintained by the Secretariat of
   Transparency and Control under State Decree 39.070/2024.
 endpoints:
-- type: dkan:catalog
-  url: https://dados.ma.gov.br/
+- type: ckan:package-list
+  url: https://dados.ma.gov.br/?q=api/3/action/package_list
+  version: '3'
+- type: dcatus11
+  url: https://dados.ma.gov.br/?q=data.json
 id: dadosmagovbr
 langs:
 - id: PT

@@ -14,13 +14,10 @@ coverage:
     macroregion:
       id: 029
       name: Caribbean
-description: Official DKAN open data portal of the Government of Jamaica. Publishes datasets from ministries
-  and agencies covering agriculture, economy, education, environment, finance, health, infrastructure,
-  society, technology, and transport.
+description: Official DKAN open data portal of the Government of Jamaica. Publishes
+  datasets from ministries and agencies covering agriculture, economy, education,
+  environment, finance, health, infrastructure, society, technology, and transport.
 endpoints:
-- type: ckan:package-list
-  url: https://data.gov.jm/api/3/action/package_list
-  version: '3'
 - type: dcatus11
   url: https://data.gov.jm/data.json
 - type: dcat:xml
