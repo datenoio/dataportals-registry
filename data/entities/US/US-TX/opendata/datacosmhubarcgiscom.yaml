@@ -17,13 +17,13 @@ coverage:
     macroregion:
       id: '021'
       name: Northern America
-description: A data catalog portal provided by the ArcGIS platform, aggregating geospatial
-  datasets for discovery, visualization, and access.
+description: This app provides access to data and interactive maps that the Geographic
+  Information Systems department has created for the City of San Marcos, TX.
 endpoints:
 - type: dcatus11
-  url: https://data-cosm.hub.arcgis.com/data.json
-- type: sitemap
-  url: https://data-cosm.hub.arcgis.com/sitemap.xml
+  url: https://data-cosm.hub.arcgis.com/api/feed/dcat-us/1.1.json
+- type: ogcrecordsapi
+  url: https://data-cosm.hub.arcgis.com/api/search/v1
 id: datacosmhubarcgiscom
 langs:
 - id: EN
@@ -48,12 +48,12 @@ rights:
   license_id: null
   license_name: null
   license_url: null
-  privacy_policy_url: https://www.tylertech.com/privacy
+  privacy_policy_url: https://www.esri.com/en-us/privacy/overview
   rights_type: granular
-  tos_url: https://www.tylertech.com/terms
+  tos_url: https://www.esri.com/en-us/legal/terms/full-master-agreement
 software:
-  id: socrata
-  name: Socrata
+  id: arcgishub
+  name: ArcGIS Hub
 status: active
 tags:
 - GIS

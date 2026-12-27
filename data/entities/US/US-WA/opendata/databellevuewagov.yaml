@@ -17,13 +17,13 @@ coverage:
     subregion:
       id: US-WA
       name: Washington
-description: City of Bellevue Open Data is categorized by the City Council's Strategic
-  Target Areas. We invite you to explore the data that advances the Council Vision.
+description: Explore the data that supports Bellevue's seven strategic outcomes in
+  our delivery of efficient, effective and improved customer services.
 endpoints:
 - type: dcatus11
-  url: https://data.bellevuewa.gov/data.json
-- type: sitemap
-  url: https://data.bellevuewa.gov/sitemap.xml
+  url: https://data.bellevuewa.gov/api/feed/dcat-us/1.1.json
+- type: ogcrecordsapi
+  url: https://data.bellevuewa.gov/api/search/v1
 id: databellevuewagov
 langs:
 - id: EN
@@ -48,12 +48,12 @@ rights:
   license_id: null
   license_name: null
   license_url: null
-  privacy_policy_url: https://www.tylertech.com/privacy
+  privacy_policy_url: https://www.esri.com/en-us/privacy/overview
   rights_type: granular
-  tos_url: https://www.tylertech.com/terms
+  tos_url: https://www.esri.com/en-us/legal/terms/full-master-agreement
 software:
-  id: socrata
-  name: Socrata
+  id: arcgishub
+  name: ArcGIS Hub
 status: active
 tags:
 - Open Data

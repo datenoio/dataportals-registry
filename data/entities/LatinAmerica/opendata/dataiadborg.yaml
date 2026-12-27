@@ -14,28 +14,26 @@ coverage:
     macroregion:
       id: '419'
       name: Latin America and the Caribbean
-description: Open data catalog providing research and development data for Latin America
-  and the Caribbean, covering demographics, migration, housing, poverty, inequality,
-  education, employment, social security, health, among others.
+description: The IDB Open Data Catalog shares authoritative data on economic and social
+  development in Latin America and the Caribbean to inform research, policy, and decision-making
+  across the region. Explore and download free open datasets, replication data linked
+  to IDB research, development indicators, and specialized data portals powered by
+  IDB data.
 endpoints:
-- type: dcatus11
-  url: https://mydata.iadb.org/data.json
-- type: socrata:views
-  url: https://mydata.iadb.org/api/views
-- type: sitemap
-  url: https://s3.amazonaws.com/sa-socrata-sitemaps-us-east-1-fedramp-prod/sitemaps/sitemap-mydata.iadb.org.xml
-- type: opensearch
-  url: https://mydata.iadb.org/opensearch.xml
-id: mydataiadborg
+- type: ckan
+  url: https://data.iadb.org/api/3
+id: dataiadborg
+identifiers:
+- id: openaire
+  url: https://explore.openaire.eu/search/dataprovider?datasourceId=fairsharing_::4cc05b35c2f937c5bd9e7d41d3686fff
+  value: fairsharing_::4cc05b35c2f937c5bd9e7d41d3686fff
 langs:
 - id: EN
   name: English
-- id: EN
-  name: English
-link: https://mydata.iadb.org
+link: https://data.iadb.org
 name: IDB Open Data Catalog
 owner:
-  link: https://mydata.iadb.org
+  link: https://www.iadb.org
   location:
     country:
       id: LatinAmerica
@@ -49,12 +47,12 @@ rights:
   license_id: null
   license_name: null
   license_url: null
-  privacy_policy_url: https://www.tylertech.com/privacy
+  privacy_policy_url: https://www.iadb.org/en/home/terms-conditions-and-notices
   rights_type: granular
-  tos_url: https://www.tylertech.com/terms
+  tos_url: https://www.iadb.org/en/home/terms-conditions-and-notices
 software:
-  id: socrata
-  name: Socrata
+  id: ckan
+  name: CKAN
 status: active
 tags:
 - caribbean
@@ -94,4 +92,4 @@ topics:
 - id: Society
   name: Society
   type: iso19115
-uid: cdi00037361
+uid: cdi00034496

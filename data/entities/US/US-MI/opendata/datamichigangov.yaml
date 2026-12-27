@@ -18,19 +18,13 @@ coverage:
       id: US-MI
       name: Michigan
 description: Official open data portal for the State of Michigan, providing datasets
-  across various government agencies in Michigan.
+  across various government agencies in Michigan. Formerly also published as Open
+  Michigan at future.michigan.gov.
 endpoints:
 - type: dcatus11
-  url: https://data.michigan.gov/data.json
-- type: socrata:views
-  url: https://data.michigan.gov/api/views
-- type: sitemap
-  url: https://s3.amazonaws.com/sa-socrata-sitemaps-us-east-1-fedramp-prod/sitemaps/sitemap-data.michigan.gov.xml
-- type: opensearch
-  url: https://data.michigan.gov/opensearch.xml
-- type: socrata:catalog
-  url: https://data.michigan.gov/api/catalog/v1?only=datasets&limit=1
-  version: '1'
+  url: https://data.michigan.gov/api/feed/dcat-us/1.1.json
+- type: ogcrecordsapi
+  url: https://data.michigan.gov/api/search/v1
 id: datamichigangov
 identifiers:
 - id: wikidata
@@ -59,12 +53,12 @@ rights:
   license_id: null
   license_name: null
   license_url: null
-  privacy_policy_url: https://www.tylertech.com/privacy
+  privacy_policy_url: https://www.esri.com/en-us/privacy/overview
   rights_type: granular
-  tos_url: https://www.tylertech.com/terms
+  tos_url: https://www.esri.com/en-us/legal/terms/full-master-agreement
 software:
-  id: socrata
-  name: Socrata
+  id: arcgishub
+  name: ArcGIS Hub
 status: active
 tags:
 - government

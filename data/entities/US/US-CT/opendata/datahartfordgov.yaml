@@ -17,16 +17,14 @@ coverage:
     subregion:
       id: US-CT
       name: Connecticut
-description: GIS Data is available for download through the City's Open Data website.
-  Currently there are over 60 different datasets available. The data is refreshed
-  continuously to reflect updates made to the data layers.
+description: Discover, analyze and download data from Open Data Hartford. Download
+  in CSV, KML, Zip, GeoJSON, GeoTIFF or PNG. Find API links for GeoServices, WMS,
+  and WFS. Analyze with charts and thematic maps.
 endpoints:
 - type: dcatus11
-  url: https://data.hartford.gov/data.json
-- type: socrata:views
-  url: https://data.hartford.gov/api/views
-- type: sitemap
-  url: https://data.hartford.gov/sitemap.xml
+  url: https://data.hartford.gov/api/feed/dcat-us/1.1.json
+- type: ogcrecordsapi
+  url: https://data.hartford.gov/api/search/v1
 id: datahartfordgov
 identifiers:
 - id: dataportals.org
@@ -58,12 +56,12 @@ rights:
   license_id: null
   license_name: null
   license_url: null
-  privacy_policy_url: https://www.tylertech.com/privacy
+  privacy_policy_url: https://www.esri.com/en-us/privacy/overview
   rights_type: granular
-  tos_url: https://www.tylertech.com/terms
+  tos_url: https://www.esri.com/en-us/legal/terms/full-master-agreement
 software:
-  id: socrata
-  name: Socrata
+  id: arcgishub
+  name: ArcGIS Hub
 status: active
 tags:
 - government
