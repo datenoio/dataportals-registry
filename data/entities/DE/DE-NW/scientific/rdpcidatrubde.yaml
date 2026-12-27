@@ -1,5 +1,7 @@
 access_mode:
 - open
+api: true
+api_status: active
 catalog_type: Scientific data repository
 content_types:
 - dataset
@@ -8,18 +10,25 @@ coverage:
     country:
       id: DE
       name: Germany
-    level: 20
+    level: 30
     macroregion:
       id: '155'
       name: Western Europe
-description: Research data repository of the Ruhr-University Bochum Research Department
-  Plasmas with Complex Interactions, providing access to datasets associated with
-  scientific publications.
-id: rdpcidatruhrunibochumde
+    subregion:
+      id: DE-NW
+      name: Nordrhein-Westfalen
+description: Research data repository of the Ruhr-Universität Bochum Research Department
+  Plasmas with Complex Interactions (Science Hub Plasma), providing access to datasets
+  associated with scientific publications. Also served at rdpcidat.ruhr-uni-bochum.de.
+endpoints:
+- type: ckan:package-list
+  url: https://rdpcidat.rub.de/api/3/action/package_list
+  version: '3'
+id: rdpcidatrubde
 langs:
 - id: EN
   name: English
-link: https://rdpcidat.ruhr-uni-bochum.de
+link: https://rdpcidat.rub.de
 name: Research Data Repository - Ruhr-University Bochum (Plasmas with Complex Interactions)
 owner:
   link: https://www.ruhr-uni-bochum.de
@@ -31,7 +40,7 @@ owner:
     subregion:
       id: DE-NW
       name: Nordrhein-Westfalen
-  name: Ruhr-University Bochum
+  name: Ruhr-Universität Bochum
   type: Academy
 properties:
   transferable_topics: true
@@ -47,6 +56,7 @@ software:
   name: DKAN
 status: active
 tags:
+- has_api
 - scientific
 - research data
 - plasma
@@ -55,10 +65,4 @@ topics:
 - id: TECH
   name: Science and technology
   type: eudatatheme
-uid: cdi00020328
-api_status: active
-endpoints:
-- type: ckan:package-list
-  url: https://rdpcidat.ruhr-uni-bochum.de/api/3/action/package_list
-  version: '3'
-api: true
+uid: cdi00007557

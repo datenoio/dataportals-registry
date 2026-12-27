@@ -1,7 +1,7 @@
 access_mode:
 - open
-api: true
-api_status: active
+api: false
+api_status: inactive
 catalog_type: Open data portal
 content_types:
 - dataset
@@ -21,18 +21,12 @@ description: Espacio de Datos Abiertos de Castilla-La Mancha sumándose al movim
   universal Open Data, poniendo a disposición de la sociedad los datos e información
   que posee esta Administración de forma accesible, gratuita y abierta para que sean
   reutilizados y compartidos.
-endpoints:
-- type: ckan:package-list
-  url: https://datosabiertos.castillalamancha.es/api/3/action/package_list
-  version: '3'
-- type: dcatus11
-  url: https://datosabiertos.castillalamancha.es/data.json
 id: datosabiertoscastillalamanchaes
 langs:
 - id: ES
   name: Spanish
 link: https://datosabiertos.castillalamancha.es
-name: Portal de Transparencia de Castilla-La Mancha
+name: Datos Abiertos de Castilla-La Mancha
 owner:
   link: https://castillalamancha.es
   location:
@@ -56,16 +50,14 @@ rights:
   rights_type: granular
   tos_url: null
 software:
-  id: dkan
-  name: DKAN
+  id: drupal
+  name: Drupal
 status: active
 tags:
 - Open Data
 - Public Administration
 - Regional Government
-- dkan
 - government
-- has_api
 topics:
 - id: REGI
   name: Regions and cities
