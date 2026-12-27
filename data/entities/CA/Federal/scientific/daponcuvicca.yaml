@@ -14,30 +14,35 @@ coverage:
     macroregion:
       id: '021'
       name: Northern America
-description: Environmental data repository operated by UVic ONC
+description: ERDDAP data server (Data Access Program) of Ocean Networks Canada,
+  companion to the Oceans 3.0 data portal. Provides standardized access to
+  oceanographic datasets from ONC cabled observatories, mobile platforms and
+  autonomous instruments via tabledap and griddap in common scientific file formats.
+  Formerly listed as ERDDAP Data Catalog (DAP UVic) at dap.onc.uvic.ca, which now
+  redirects to dap.oceannetworks.ca.
 endpoints:
 - type: erddap:index
-  url: http://dap.onc.uvic.ca:8080/erddap/index.json
+  url: https://dap.oceannetworks.ca/erddap/index.json
 - type: erddap:datasets
-  url: http://dap.onc.uvic.ca:8080/erddap/info/index.json
+  url: https://dap.oceannetworks.ca/erddap/info/index.json
 - type: opensearch
-  url: http://dap.onc.uvic.ca:8080/erddap/opensearch1.1/description.xml
+  url: https://dap.oceannetworks.ca/erddap/opensearch1.1/description.xml
 - type: sitemap
-  url: http://dap.onc.uvic.ca:8080/erddap/sitemap.xml
+  url: https://dap.oceannetworks.ca/erddap/sitemap.xml
 id: daponcuvicca
 langs:
 - id: EN
   name: English
-link: http://dap.onc.uvic.ca:8080/erddap/index.html
-name: ERDDAP Data Catalog (DAP UVic)
+link: https://dap.oceannetworks.ca/erddap/index.html
+name: Ocean Networks Canada ERDDAP Server
 owner:
-  link: https://www.uvic.ca
+  link: https://www.oceannetworks.ca
   location:
     country:
       id: CA
       name: Canada
     level: 20
-  name: University of Victoria
+  name: Ocean Networks Canada
   type: Academy
 properties:
   has_doi: false
@@ -58,6 +63,10 @@ tags:
 - Environmental data
 - Oceanography
 - Marine science
+- ERDDAP
+- marine data
+- real-time data
+- scientific data
 topics:
 - id: TECH
   name: Science and technology

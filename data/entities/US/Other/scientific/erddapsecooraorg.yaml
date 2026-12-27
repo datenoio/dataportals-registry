@@ -19,18 +19,18 @@ description: ERDDAP-based catalog serving as a primary access point for SECOORA 
   observation data.
 endpoints:
 - type: erddap:index
-  url: http://erddap.secoora.org/erddap/index.json
+  url: https://erddap.secoora.org/erddap/index.json
 - type: erddap:datasets
-  url: http://erddap.secoora.org/erddap/info/index.json
+  url: https://erddap.secoora.org/erddap/info/index.json
 - type: opensearch
-  url: http://erddap.secoora.org/erddap/opensearch1.1/description.xml
+  url: https://erddap.secoora.org/erddap/opensearch1.1/description.xml
 - type: sitemap
-  url: http://erddap.secoora.org/erddap/sitemap.xml
+  url: https://erddap.secoora.org/erddap/sitemap.xml
 id: erddapsecooraorg
 langs:
 - id: EN
   name: English
-link: http://erddap.secoora.org/erddap/index.html
+link: https://erddap.secoora.org/erddap/index.html
 name: SECOORA ERDDAP Data Catalog
 owner:
   link: https://secoora.org
