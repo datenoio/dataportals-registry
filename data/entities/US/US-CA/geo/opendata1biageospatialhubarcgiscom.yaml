@@ -17,12 +17,8 @@ coverage:
       name: Northern America
 description: "City of Arc GIS Portal is a geoportal published by City of Arc for United States, using ArcGIS Server. It is available at opendata-1-bia-geospatial.hub.arcgis.com. Catalog id opendata1biageospatialhubarcgiscom."
 endpoints:
-- type: arcgis:rest:info
-  url: https://opendata-1-bia-geospatial.hub.arcgis.com/info?f=pjson
-- type: arcgis:rest:services
-  url: https://opendata-1-bia-geospatial.hub.arcgis.com?f=pjson
-- type: arcgis:soap
-  url: https://opendata-1-bia-geospatial.hub.arcgis.com/arcgis/services?wsdl
+- type: dcatus11
+  url: https://opendata-1-bia-geospatial.hub.arcgis.com/api/feed/dcat-us/1.1.json
 id: opendata1biageospatialhubarcgiscom
 langs:
 - id: EN
@@ -51,8 +47,8 @@ rights:
   rights_type: inapplicable
   tos_url: null
 software:
-  id: arcgisserver
-  name: ArcGIS Server
+  id: arcgishub
+  name: ArcGIS Hub
 status: active
 tags:
 - ArcGIS

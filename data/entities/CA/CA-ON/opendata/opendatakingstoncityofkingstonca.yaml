@@ -20,12 +20,10 @@ coverage:
 description: Our updated catalogue includes custom dashboards, digital maps, and reports,
   offering tailored insights to make data exploration easier than ever.
 endpoints:
-- type: opendatasoftapi
-  url: https://opendatakingston.cityofkingston.ca/api
-- type: sitemap
-  url: https://opendatakingston.cityofkingston.ca/sitemap.xml
 - type: dcatus11
-  url: https://opendatakingston.cityofkingston.ca/data.json
+  url: https://opendatakingston.cityofkingston.ca/api/feed/dcat-us/1.1.json
+- type: ogcrecordsapi
+  url: https://opendatakingston.cityofkingston.ca/api/search/v1
 id: opendatakingstoncityofkingstonca
 identifiers:
 - id: re3data
@@ -59,8 +57,8 @@ rights:
   rights_type: granular
   tos_url: https://opendatakingston.cityofkingston.ca/terms/terms-and-conditions/
 software:
-  id: opendatasoft
-  name: OpenDataSoft
+  id: arcgishub
+  name: ArcGIS Hub
 status: active
 tags:
 - government

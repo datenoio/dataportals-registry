@@ -17,12 +17,10 @@ coverage:
       name: Northern America
 description: "City of Arc GIS Portal is a geoportal published by City of Arc for United States, using ArcGIS Server. It is available at geo-orgig.hub.arcgis.com. Catalog id geoorgighubarcgiscom."
 endpoints:
-- type: arcgis:rest:info
-  url: https://geo-orgig.hub.arcgis.com/pages/b5f3f78124194eb6b0568c9e139a0eb0/info?f=pjson
-- type: arcgis:rest:services
-  url: https://geo-orgig.hub.arcgis.com/pages/b5f3f78124194eb6b0568c9e139a0eb0?f=pjson
-- type: arcgis:soap
-  url: https://geo-orgig.hub.arcgis.com/arcgis/services?wsdl
+- type: dcatus11
+  url: https://geo-orgig.hub.arcgis.com/api/feed/dcat-us/1.1.json
+- type: ogcrecordsapi
+  url: https://geo-orgig.hub.arcgis.com/api/search/v1
 id: geoorgighubarcgiscom
 langs:
 - id: EN
@@ -51,8 +49,8 @@ rights:
   rights_type: inapplicable
   tos_url: null
 software:
-  id: arcgisserver
-  name: ArcGIS Server
+  id: arcgishub
+  name: ArcGIS Hub
 status: active
 tags:
 - ArcGIS
