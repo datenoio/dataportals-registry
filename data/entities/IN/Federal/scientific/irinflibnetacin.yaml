@@ -17,6 +17,9 @@ coverage:
 description: IR@INFLIBNET is a scientific data repository operated by INFLIBNET Centre
   running on DSpace.
 endpoints:
+- type: oaipmh20
+  url: https://ir.inflibnet.ac.in/server/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace
   url: https://ir.inflibnet.ac.in/server/api
   version: '7'

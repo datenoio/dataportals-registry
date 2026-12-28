@@ -22,6 +22,9 @@ description: riUAL is the institutional repository of the University of Almería
   production of the university in open access.
 endpoints:
 - type: oaipmh20
+  url: https://repositorio.ual.es/server/oai/request?verb=Identify
+  version: '2.0'
+- type: oaipmh20
   url: https://repositorio.ual.es/oai/request?verb=Identify
   version: '2.0'
 - type: rss

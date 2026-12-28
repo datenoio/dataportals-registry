@@ -19,6 +19,9 @@ description: DSpace 9.2 institutional repository of the Libyan International
   University (LIMU) in Benghazi. Open-access journals, theses, clinical-skills
   materials, and other scholarly outputs, with a public REST API at /server/api.
 endpoints:
+- type: oaipmh20
+  url: https://repository.limu.edu.ly/server/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace
   url: https://repository.limu.edu.ly/server/api
   version: '9'

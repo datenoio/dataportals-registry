@@ -19,6 +19,9 @@ description: BIUSTRE, the Botswana International University of Science and Techn
   DSpace institutional repository for staff publications, theses, and conference outputs.
   OAI-PMH and REST are not exposed; a sitemap is available.
 endpoints:
+- type: oaipmh20
+  url: https://repository.biust.ac.bw/server/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace:catalog
   url: https://repository.biust.ac.bw/
 - type: sitemap

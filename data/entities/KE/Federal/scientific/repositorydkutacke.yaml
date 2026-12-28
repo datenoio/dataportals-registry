@@ -18,6 +18,9 @@ coverage:
 description: Dedan Kimathi University of Technology Digital Repository is a scientific
   data repository operated by Dedan Kimathi University of Technology running on DSpace.
 endpoints:
+- type: oaipmh20
+  url: https://repository.dkut.ac.ke:8080/oai/request?verb=Identify
+  version: '2.0'
 - type: rss
   url: https://repository.dkut.ac.ke:8080/xmlui/feed/rss_2.0/site
   version: '2.0'

@@ -23,6 +23,9 @@ description: KEEP is Arizona State University's institutional repository for ope
   ASU faculty, staff, and students.
 endpoints:
 - type: oaipmh20
+  url: https://keep.lib.asu.edu/oai/request?verb=Identify
+  version: '2.0'
+- type: oaipmh20
   url: https://keep.lib.asu.edu/server/oai/request?verb=Identify
   version: '2.0'
 - type: sitemap

@@ -18,6 +18,9 @@ coverage:
 description: Institutional DSpace repository of the NAS of Belarus Central Scientific
   Library. Public catalog of academy publications.
 endpoints:
+- type: oaipmh20
+  url: https://library.basnet.by/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace:catalog
   url: http://library.basnet.by/
 id: librarybasnetty

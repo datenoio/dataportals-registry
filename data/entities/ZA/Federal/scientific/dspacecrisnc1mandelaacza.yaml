@@ -18,6 +18,9 @@ coverage:
 description: Nelson Mandela University DSpace-CRIS research repository for publications,
   theses, researcher profiles, and datasets.
 endpoints:
+- type: oaipmh20
+  url: https://dspacecris-nc1.mandela.ac.za/server/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace
   url: https://dspacecris-nc1.mandela.ac.za/server/api
   version: '8'

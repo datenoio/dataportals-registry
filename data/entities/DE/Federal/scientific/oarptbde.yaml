@@ -23,6 +23,9 @@ langs:
 - id: EN
   name: English
 endpoints:
+- type: oaipmh20
+  url: https://oar.ptb.de/oai?verb=Identify
+  version: '2.0'
 - type: sitemap
   url: https://oar.ptb.de/sitemap.xml
 link: https://oar.ptb.de

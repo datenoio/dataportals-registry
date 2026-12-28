@@ -19,6 +19,9 @@ coverage:
       name: Castilla y León
 description: UVaDOC is a DSpace repository listed in re3data as a research data provider.
 endpoints:
+- type: oaipmh20
+  url: https://uvadoc.uva.es/server/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace:catalog
   url: https://uvadoc.uva.es
 id: uvadocuvaes
