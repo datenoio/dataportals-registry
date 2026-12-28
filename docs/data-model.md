@@ -51,6 +51,8 @@ Do not invent `uid`; each `uid` must be unique across the registry (`validate-ya
 |-----|------|---------|
 | `has_doi` | boolean | Catalog or datasets routinely expose DOIs |
 | `is_national` | boolean | Official national catalog of that type (see below). **Not** “owned by a federal/central agency” |
+| `duplicate_of` | string | `uid` of the record to use instead; this record stays with `status: deprecated` so the catalog is not added again |
+| `storefront_of` | string | `uid` of the catalog whose datasets this site shows through that catalog's API |
 | `transferable_topics` | boolean | Topics may be copied onto related records |
 | `transferable_location` | boolean | Location may be copied onto related records |
 | `unfinished` | boolean | Record is known incomplete; do not treat as fully curated |

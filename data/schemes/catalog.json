@@ -248,6 +248,16 @@
     "empty" : false,
     "required": false,
     "schema" : {
+      "duplicate_of": {
+        "type": "string",
+        "regex": "^cdi[0-9]{8}$",
+        "required": false
+      },
+      "storefront_of": {
+        "type": "string",
+        "regex": "^cdi[0-9]{8}$",
+        "required": false
+      },
       "invenio-filters": {
         "type": "string",
         "empty" : false,
