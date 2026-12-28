@@ -21,6 +21,8 @@ coverage:
 description: ArcGIS Enterprise portal of Unione dei Comuni Valle del Savio for municipal and
   intermunicipal cartography covering Cesena and the union territory.
 endpoints:
+- type: arcgis:rest:services
+  url: https://gis.unionevallesavio.it/server/rest/services?f=pjson
 - type: arcgis:portals:self
   url: https://gis.unionevallesavio.it/portal/sharing/rest/portals/self?f=pjson
 id: gisunionevallesavioit
@@ -45,8 +47,8 @@ properties:
   has_doi: false
   is_national: false
 software:
-  id: arcgishub
-  name: ArcGIS Hub
+  id: arcgisserver
+  name: ArcGIS Server
 status: active
 tags:
 - geospatial
