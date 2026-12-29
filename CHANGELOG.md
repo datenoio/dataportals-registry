@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `status: uncertain` for catalogs without recorded endpoints: 14,315 records. A filter on `status: active` no longer returns them.
+- `properties.duplicate_of` (71 records) and `properties.storefront_of` (8 records).
+
+### Changed
+
+- Unreachable and removed catalogs are `inactive`; 13 duplicate pairs keep the official domain as the active record.
+- Rebuild dataset exports to match source YAML: **43,601** catalogs, **0** scheduled, **790** software.
+
 ## [1.28.0] - 2026-12-11
 
 **GitHub Release**: [v1.28.0](https://github.com/datenoio/dataportals-registry/releases/tag/v1.28.0) - Published December 11, 2026
