@@ -18,10 +18,10 @@ coverage:
 description: Geoportal of LVNL (Luchtverkeersleiding Nederland), the Dutch air traffic
   control organization, providing geospatial data on aviation, runways, and airspace.
 endpoints:
-- type: arcgis:rest:info
-  url: https://geoportaal.lvnl.nl/arcgis/rest/info?f=pjson
-- type: arcgis:rest:services
-  url: https://geoportaal.lvnl.nl/arcgis/rest/services?f=pjson
+- type: dcatus11
+  url: https://geoportaal.lvnl.nl/api/feed/dcat-us/1.1.json
+- type: ogcrecordsapi
+  url: https://geoportaal.lvnl.nl/api/search/v1
 id: geoportaallvnlnl
 langs:
 - id: NL
@@ -47,8 +47,8 @@ rights:
   rights_type: global
   tos_url: null
 software:
-  id: arcgisserver
-  name: ArcGIS Server
+  id: arcgishub
+  name: ArcGIS Hub
 status: active
 tags:
 - aviation

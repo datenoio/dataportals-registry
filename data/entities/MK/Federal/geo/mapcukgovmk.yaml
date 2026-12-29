@@ -1,7 +1,7 @@
 access_mode:
 - open
 api: false
-api_status: inactive
+api_status: active
 catalog_type: Geoportal
 content_types:
 - dataset
@@ -18,11 +18,24 @@ coverage:
 description: Former GeoServer instance of the Crisis Management Center (CUK) of North
   Macedonia at map.cuk.gov.mk:8080. TCP connection to port 8080 was refused during
   review on 25 August 2026; the organization site remains at cuk.gov.mk.
+endpoints:
+- type: wms111
+  url: https://map.cuk.gov.mk/geoserver/ows?service=WMS&version=1.1.1&request=GetCapabilities
+  version: 1.1.1
+- type: wms130
+  url: https://map.cuk.gov.mk/geoserver/ows?service=WMS&version=1.3.0&request=GetCapabilities
+  version: 1.3.0
+- type: wfs110
+  url: https://map.cuk.gov.mk/geoserver/ows?service=WFS&version=1.1.0&request=GetCapabilities
+  version: 1.1.0
+- type: wfs200
+  url: https://map.cuk.gov.mk/geoserver/ows?service=WFS&version=2.0.0&request=GetCapabilities
+  version: 2.0.0
 id: mapcukgovmk
 langs:
 - id: MK
   name: Makedonian
-link: http://map.cuk.gov.mk:8080/geoserver/web/
+link: https://map.cuk.gov.mk/geoserver
 name: Crisis Management Center GeoServer
 owner:
   link: https://cuk.gov.mk
@@ -45,7 +58,7 @@ rights:
 software:
   id: geoserver
   name: GeoServer
-status: inactive
+status: active
 tags:
 - geoserver
 - geospatial

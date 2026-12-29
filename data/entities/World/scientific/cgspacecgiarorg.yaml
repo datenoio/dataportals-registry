@@ -17,6 +17,9 @@ coverage:
 description: Identify, locate and download research and other outputs produced across
   CGIAR and its partners.
 endpoints:
+- type: oaipmh20
+  url: https://cgspace.cgiar.org/server/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace:items
   url: https://cgspace.cgiar.org/rest/items
   version: '6'

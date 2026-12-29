@@ -21,6 +21,9 @@ description: FILO:Digital is the DSpace institutional repository of the Facultad
   Filosofía y Letras, Universidad de Buenos Aires. It includes Dataset-typed records
   among theses and publications.
 endpoints:
+- type: oaipmh20
+  url: https://repositorio.filo.uba.ar/server/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace
   url: https://repositorio.filo.uba.ar/server/api
   version: '7'

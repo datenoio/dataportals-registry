@@ -22,6 +22,9 @@ description: NDSU Libraries DSpace repository collecting, preserving, and distri
   university scholarly output and research data, including experiment station, archives,
   and campus publications.
 endpoints:
+- type: oaipmh20
+  url: https://library.ndsu.edu/server/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace:catalog
   url: https://library.ndsu.edu/ir
 id: libraryndsuedu

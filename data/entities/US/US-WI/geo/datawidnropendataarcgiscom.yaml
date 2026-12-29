@@ -17,12 +17,10 @@ coverage:
       name: Northern America
 description: "Wisconsin DNR Open Data is a geoportal published by City of Arc for United States, using ArcGIS Server. It is available at data-wi-dnr.opendata.arcgis.com. Catalog id datawidnropendataarcgiscom."
 endpoints:
-- type: arcgis:rest:info
-  url: https://data-wi-dnr.opendata.arcgis.com/info?f=pjson
-- type: arcgis:rest:services
-  url: https://data-wi-dnr.opendata.arcgis.com?f=pjson
-- type: arcgis:soap
-  url: https://data-wi-dnr.opendata.arcgis.com/arcgis/services?wsdl
+- type: dcatus11
+  url: https://data-wi-dnr.opendata.arcgis.com/api/feed/dcat-us/1.1.json
+- type: ogcrecordsapi
+  url: https://data-wi-dnr.opendata.arcgis.com/api/search/v1
 id: datawidnropendataarcgiscom
 langs:
 - id: EN
@@ -51,8 +49,8 @@ rights:
   rights_type: inapplicable
   tos_url: null
 software:
-  id: arcgisserver
-  name: ArcGIS Server
+  id: arcgishub
+  name: ArcGIS Hub
 status: active
 tags:
 - ArcGIS

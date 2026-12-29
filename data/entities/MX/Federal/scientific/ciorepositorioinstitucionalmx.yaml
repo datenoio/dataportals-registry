@@ -17,6 +17,9 @@ coverage:
 description: Repositorio Institucional CIO. Institutional repository operated by Centro de
   Investigaciones en Óptica (CIO).
 endpoints:
+- type: oaipmh20
+  url: https://cio.repositorioinstitucional.mx/oai/request?verb=Identify
+  version: '2.0'
 - type: rss
   url: https://cio.repositorioinstitucional.mx/jspui/feed/rss_2.0/site
   version: '2.0'

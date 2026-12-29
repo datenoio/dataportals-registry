@@ -19,6 +19,9 @@ coverage:
       name: Valenciana, Comunidad
 description: RODERIC is a DSpace repository listed in re3data as a research data provider.
 endpoints:
+- type: oaipmh20
+  url: https://roderic.uv.es/server/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace
   url: https://roderic.uv.es/server/api
   version: '7'

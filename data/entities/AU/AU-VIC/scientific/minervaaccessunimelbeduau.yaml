@@ -18,6 +18,9 @@ description: Minerva Access is the University of Melbourne institutional reposit
   The DSpace 7 catalog includes Dataset-typed records in addition to publications
   and theses.
 endpoints:
+- type: oaipmh20
+  url: https://minerva-access.unimelb.edu.au/server/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace
   url: https://minerva-access.unimelb.edu.au/server/api
   version: '7'

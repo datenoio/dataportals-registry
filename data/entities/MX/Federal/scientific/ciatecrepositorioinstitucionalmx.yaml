@@ -16,6 +16,9 @@ coverage:
       name: Central America
 description: Repositorio Institucional CIATEC. Institutional repository operated by CIATEC.
 endpoints:
+- type: oaipmh20
+  url: https://ciatec.repositorioinstitucional.mx/oai/request?verb=Identify
+  version: '2.0'
 - type: rss
   url: https://ciatec.repositorioinstitucional.mx/jspui/feed/rss_2.0/site
   version: '2.0'

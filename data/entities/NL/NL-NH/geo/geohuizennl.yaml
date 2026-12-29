@@ -21,8 +21,10 @@ coverage:
 description: Geoportal of the municipality of Huizen providing geospatial data and
   map services for North Holland.
 endpoints:
-- type: arcgis:portals:self
-  url: https://geo.huizen.nl/portal/sharing/rest/portals/self?f=pjson
+- type: dcatus11
+  url: https://geo.huizen.nl/api/feed/dcat-us/1.1.json
+- type: ogcrecordsapi
+  url: https://geo.huizen.nl/api/search/v1
 id: geohuizennl
 langs:
 - id: NL
@@ -49,8 +51,8 @@ rights:
   rights_type: inapplicable
   tos_url: null
 software:
-  id: arcgisserver
-  name: ArcGIS Server
+  id: arcgishub
+  name: ArcGIS Hub
 status: active
 tags:
 - ArcGIS

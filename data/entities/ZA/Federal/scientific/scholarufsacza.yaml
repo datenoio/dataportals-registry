@@ -17,6 +17,9 @@ coverage:
 description: Institutional repository of the University of the Free State (DSpace
   9.1, 'University of the Free State - OpenAccess').
 endpoints:
+- type: oaipmh20
+  url: https://scholar.ufs.ac.za/server/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace
   url: https://scholar.ufs.ac.za/server/api
   version: '9'

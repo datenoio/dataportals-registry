@@ -1,7 +1,7 @@
 access_mode:
 - open
 api: false
-api_status: inactive
+api_status: active
 catalog_type: Geoportal
 content_types:
 - dataset
@@ -17,11 +17,14 @@ coverage:
       name: Southern Europe
 description: Former National Observatory of Athens ArcGIS REST catalog (GISNOA). The
   services path now returns HTTP 404.
+endpoints:
+- type: arcgis:rest:services
+  url: https://air.space.noa.gr/server/rest/services?f=pjson
 id: airspacenoagr
 langs:
 - id: EL
   name: Greek
-link: https://air.space.noa.gr/gisnoa/rest/services
+link: https://air.space.noa.gr/server/rest/services
 name: NOA GISNOA REST Services
 owner:
   link: https://www.noa.gr
@@ -44,7 +47,7 @@ rights:
 software:
   id: arcgisserver
   name: ArcGIS Server
-status: inactive
+status: active
 tags:
 - GIS
 - Greece

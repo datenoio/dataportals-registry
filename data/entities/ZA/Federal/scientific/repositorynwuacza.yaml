@@ -17,6 +17,9 @@ coverage:
 description: Institutional repository of North-West University (DSpace 9.1, 'NWU DSpace
   9').
 endpoints:
+- type: oaipmh20
+  url: https://repository.nwu.ac.za/server/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace
   url: https://repository.nwu.ac.za/server/api
   version: '9'

@@ -20,6 +20,9 @@ coverage:
 description: DSpace repository of Mohammed Bin Rashid University of Medicine and Health
   Sciences, including theses, dissertations, and library digital archives.
 endpoints:
+- type: oaipmh20
+  url: https://repository.mbru.ac.ae/server/oai/request?verb=Identify
+  version: '2.0'
 - type: sitemap
   url: https://repository.mbru.ac.ae/sitemap_index.xml
 id: repositorymbruacae

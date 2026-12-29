@@ -22,6 +22,9 @@ description: Bilkent University Institutional Repository (BUIR), a service of Bi
   technical reports, conference proceedings, and other research material. For assistance
   in depositing documents. For more information, please contact us.
 endpoints:
+- type: oaipmh20
+  url: https://repository.bilkent.edu.tr/server/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace
   url: https://repository.bilkent.edu.tr/server/api
   version: '7'

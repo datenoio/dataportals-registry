@@ -17,6 +17,9 @@ coverage:
 description: Institutional digital repository of the National Library of Technology,
   including publications and research data records.
 endpoints:
+- type: oaipmh20
+  url: https://repozitar.techlib.cz/server/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace
   url: https://repozitar.techlib.cz/server/api
   version: '7'

@@ -18,6 +18,9 @@ coverage:
 description: DSpace-CRIS open-access repository of the Italian National Institute
   for Astrophysics (INAF), including publications and datasets.
 endpoints:
+- type: oaipmh20
+  url: https://openaccess.inaf.it/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace
   url: https://openaccess.inaf.it/server/api
   version: '7'

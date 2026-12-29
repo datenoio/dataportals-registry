@@ -20,6 +20,9 @@ coverage:
 description: Georgia Tech institutional repository collecting, preserving, and providing
   open access to research, theses, dissertations, and datasets.
 endpoints:
+- type: oaipmh20
+  url: https://repository.gatech.edu/server/oai/request?verb=Identify
+  version: '2.0'
 - type: dspace:catalog
   url: https://repository.gatech.edu/
 id: smartechgatechedu

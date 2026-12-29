@@ -19,6 +19,9 @@ description: Institutional DSpace repository of VSTU (ISSN 2522-1647). Public ca
   OAI-PMH at /oai/request.
 endpoints:
 - type: oaipmh20
+  url: https://rep.vstu.by/server/oai/request?verb=Identify
+  version: '2.0'
+- type: oaipmh20
   url: https://rep.vstu.by/oai/request?verb=Identify
   version: '2.0'
 - type: rss
