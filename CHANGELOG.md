@@ -9,12 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
-- `status: uncertain` for catalogs without recorded endpoints: 14,315 records. A filter on `status: active` no longer returns them.
+- `status: uncertain` for catalogs without recorded endpoints: 14,316 records. A filter on `status: active` no longer returns them.
 - `properties.duplicate_of` (71 records) and `properties.storefront_of` (8 records).
 
 ### Changed
 
 - Unreachable and removed catalogs are `inactive`; 13 duplicate pairs keep the official domain as the active record.
+- OAI-PMH addresses of 49 DSpace catalogs list records; 4 dead DSpace portals are `inactive`.
+- Endpoints of GBIF hosted portals are limited to their own datasets.
 - Rebuild dataset exports to match source YAML: **43,601** catalogs, **0** scheduled, **790** software.
 
 ## [1.28.0] - 2026-12-11
