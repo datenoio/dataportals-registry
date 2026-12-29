@@ -21,6 +21,8 @@ coverage:
 description: Public ArcGIS Enterprise portal of Gauteng Province with an Integrated
   Geospatial Data Platform site; 223 items in the public catalog search.
 endpoints:
+- type: arcgis:rest:services
+  url: https://gisportal.gauteng.gov.za/server/rest/services?f=pjson
 - type: arcgis:portals:self
   url: https://gisportal.gauteng.gov.za/portal/sharing/rest/portals/self?f=pjson
 - type: arcgis:search
@@ -44,8 +46,8 @@ owner:
   name: Gauteng Provincial Government
   type: Regional government
 software:
-  id: arcgishub
-  name: ArcGIS Hub
+  id: arcgisserver
+  name: ArcGIS Server
 status: active
 tags:
 - geospatial

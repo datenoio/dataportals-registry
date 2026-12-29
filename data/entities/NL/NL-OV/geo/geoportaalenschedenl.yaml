@@ -21,6 +21,8 @@ coverage:
 description: ArcGIS Enterprise geoportal of Gemeente Enschede with public maps and
   geospatial content.
 endpoints:
+- type: arcgis:rest:services
+  url: https://geoportaal.enschede.nl/arcgis/rest/services?f=pjson
 - type: arcgis:portals:self
   url: https://geoportaal.enschede.nl/portal/sharing/rest/portals/self?f=pjson
 id: geoportaalenschedenl
