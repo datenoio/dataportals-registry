@@ -1,7 +1,7 @@
 access_mode:
 - open
 api: true
-api_status: active
+api_status: inactive
 catalog_type: Geoportal
 content_types:
 - dataset
@@ -76,6 +76,7 @@ owner:
   name: The Regional Council of Southwest Finland
   type: Regional government
 properties:
+  duplicate_of: cdi00004515
   has_doi: false
 rights:
   license_id: null
@@ -87,7 +88,7 @@ rights:
 software:
   id: geoserver
   name: GeoServer
-status: active
+status: deprecated
 tags:
 - Finland
 - environment

@@ -39,8 +39,8 @@ owner:
   name: Jönköpings kommun
   type: Local government
 software:
-  id: arcgishub
-  name: ArcGIS Hub
+  id: arcgisserver
+  name: ArcGIS Server
 status: active
 tags:
 - geospatial
@@ -51,6 +51,8 @@ topics:
   name: Location
   type: iso19115
 endpoints:
+- type: arcgis:rest:services
+  url: https://gisportal.jonkoping.se/server/rest/services?f=pjson
 - type: arcgis:rest:services
   url: "https://gisportal.jonkoping.se/arcgis/rest/services?f=pjson"
 uid: cdi00007795

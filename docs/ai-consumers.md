@@ -75,7 +75,7 @@ Column inventory: [exports.md](exports.md#duckdb-columns). Identifier types: [vo
 
 | Field | Values | Notes |
 |-------|--------|--------|
-| `status` | `active`, `inactive`, `scheduled`, `deprecated` | curated, not a live probe |
+| `status` | `active`, `inactive`, `uncertain`, `scheduled`, `deprecated` | curated, not a live probe |
 | `access_mode` | list; prefer `open` / `restricted` | schema also allows `limited`, `public`, `protected`, `closed`, `private` |
 | `api` | boolean | if `true`, `api_status` should be set |
 | `api_status` | `active`, `inactive`, `uncertain` | |

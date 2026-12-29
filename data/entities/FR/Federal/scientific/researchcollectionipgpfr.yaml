@@ -1,7 +1,7 @@
 access_mode:
 - open
 api: true
-api_status: active
+api_status: inactive
 catalog_type: Scientific data repository
 content_types:
 - dataset
@@ -35,10 +35,12 @@ owner:
       name: France
   name: Institut de Physique du Globe de Paris
   type: Academy
+properties:
+  duplicate_of: cdi00000744
 software:
   id: dataverse
   name: Dataverse
-status: active
+status: deprecated
 tags:
 - scientific
 - research data

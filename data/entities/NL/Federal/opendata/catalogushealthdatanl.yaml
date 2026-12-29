@@ -1,7 +1,7 @@
 access_mode:
 - open
 api: true
-api_status: active
+api_status: inactive
 catalog_type: Open data portal
 content_types:
 - dataset
@@ -51,12 +51,13 @@ owner:
   name: Health-RI
   type: Other
 properties:
+  duplicate_of: cdi00022247
   has_doi: false
   is_national: false
 software:
   id: ckan
   name: CKAN
-status: active
+status: deprecated
 tags:
 - health
 - research data

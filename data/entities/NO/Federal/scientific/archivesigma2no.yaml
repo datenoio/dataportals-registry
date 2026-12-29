@@ -1,7 +1,7 @@
 access_mode:
 - open
 api: true
-api_status: active
+api_status: inactive
 catalog_type: Scientific data repository
 content_types:
 - dataset
@@ -42,10 +42,12 @@ owner:
     level: 20
   name: Norwegian research infrastructure services (NRIS)
   type: Academy
+properties:
+  duplicate_of: cdi00020003
 software:
   id: ckan
   name: CKAN
-status: active
+status: deprecated
 tags:
 - scientific
 - research data

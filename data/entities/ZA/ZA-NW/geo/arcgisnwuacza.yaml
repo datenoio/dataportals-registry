@@ -21,6 +21,8 @@ coverage:
 description: Public ArcGIS Enterprise portal of North-West University; 82 items in
   the public catalog search.
 endpoints:
+- type: arcgis:rest:services
+  url: https://arcgis.nwu.ac.za/server/rest/services?f=pjson
 - type: arcgis:portals:self
   url: https://arcgis.nwu.ac.za/portal/sharing/rest/portals/self?f=pjson
 - type: arcgis:search
@@ -44,8 +46,8 @@ owner:
   name: North-West University
   type: Academy
 software:
-  id: arcgishub
-  name: ArcGIS Hub
+  id: arcgisserver
+  name: ArcGIS Server
 status: active
 tags:
 - geospatial

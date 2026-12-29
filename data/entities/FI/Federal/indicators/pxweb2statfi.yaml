@@ -1,7 +1,7 @@
 access_mode:
 - open
 api: true
-api_status: active
+api_status: inactive
 catalog_type: Indicators catalog
 content_types:
 - indicator
@@ -45,6 +45,7 @@ owner:
   name: Statistics Finland
   type: Central government
 properties:
+  duplicate_of: cdi00004499
   has_doi: false
 rights:
   license_id: null
@@ -56,7 +57,7 @@ rights:
 software:
   id: pxweb
   name: PxWeb
-status: active
+status: deprecated
 tags:
 - statistics
 - government

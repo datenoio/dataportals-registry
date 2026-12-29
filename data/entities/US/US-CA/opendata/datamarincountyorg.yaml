@@ -1,7 +1,7 @@
 access_mode:
 - open
 api: true
-api_status: active
+api_status: inactive
 catalog_type: Open data portal
 content_types:
 - dataset
@@ -49,6 +49,7 @@ owner:
   name: County of Marin, CA
   type: Local government
 properties:
+  duplicate_of: cdi00020462
   has_doi: false
 rights:
   license_id: null
@@ -60,7 +61,7 @@ rights:
 software:
   id: socrata
   name: Socrata
-status: active
+status: deprecated
 tags:
 - software
 - government

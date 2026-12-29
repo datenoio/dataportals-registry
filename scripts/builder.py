@@ -2931,7 +2931,7 @@ def check_placeholder_values(record):
             "issue_type": "PLACEHOLDER_STATUS",
             "field": "status",
             "current_value": status,
-            "suggested_action": "Set status to 'active', 'inactive', or 'scheduled'",
+            "suggested_action": "Set status to 'active', 'inactive', 'uncertain', 'scheduled', or 'deprecated'",
         })
     
     # Check software
@@ -6184,7 +6184,7 @@ RULE_DESCRIPTIONS = {
         "catalog_type must match one of the schema-allowed values (e.g. Open data portal, Geoportal, etc.)."
     ),
     "INVALID_STATUS": (
-        "status must be one of: active, inactive, scheduled, deprecated."
+        "status must be one of: active, inactive, uncertain, scheduled, deprecated."
     ),
     "INVALID_API_STATUS": (
         "api_status must be one of: active, inactive, uncertain."

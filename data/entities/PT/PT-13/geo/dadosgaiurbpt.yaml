@@ -21,6 +21,8 @@ coverage:
 description: gaiacity ArcGIS Hub / Enterprise Sites portal of Gaiurb for open geographic
   and geo-statistical data of Vila Nova de Gaia.
 endpoints:
+- type: arcgis:rest:services
+  url: https://dados.gaiurb.pt/server/rest/services?f=pjson
 - type: arcgis:rest:info
   url: https://dados.gaiurb.pt/portal/sharing/rest/portals/self?f=json
 id: dadosgaiurbpt
@@ -51,8 +53,8 @@ rights:
   rights_type: granular
   tos_url: https://www.esri.com/en-us/legal/terms/full-master-agreement
 software:
-  id: arcgishub
-  name: ArcGIS Hub
+  id: arcgisserver
+  name: ArcGIS Server
 status: active
 tags:
 - geoportal
