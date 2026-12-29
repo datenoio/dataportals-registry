@@ -12,7 +12,7 @@ Each catalog is one YAML document validated against `data/schemes/catalog.json` 
 | `link` | string | Catalog URL |
 | `catalog_type` | string | See [catalog-types.md](catalog-types.md) |
 | `access_mode` | list of string | Prefer `open` or `restricted` |
-| `status` | string | `active`, `inactive`, `scheduled`, or `deprecated` |
+| `status` | string | `active`, `inactive`, `uncertain` (no endpoints recorded, so availability is not known), `scheduled`, or `deprecated` |
 | `software` | object | `{id, name}` — `id` should exist under `data/software/` |
 | `owner` | object | `{name, type, location.country.{id,name}}` |
 | `coverage` | list | At least one `{location.country.{id,name}}` — enforced by the `MISSING_COVERAGE` quality rule (IMPORTANT), not by the Cerberus schema |

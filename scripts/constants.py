@@ -543,7 +543,7 @@ CATALOG_TYPE_ALLOWED = frozenset([
     "Datasets list",
     "General research repository",
 ])
-STATUS_ALLOWED = frozenset(["active", "inactive", "scheduled", "deprecated"])
+STATUS_ALLOWED = frozenset(["active", "inactive", "uncertain", "scheduled", "deprecated"])
 API_STATUS_ALLOWED = frozenset(["active", "inactive", "uncertain"])
 
 # Quality issue tracks: enrichment debt is reported but does not fail CI by default.

@@ -374,7 +374,7 @@ def apply_dead_from_report(
             continue
         text = path.read_text(encoding="utf-8")
         record = yaml.load(text, Loader=Loader) or {}
-        if record.get("status") != "active":
+        if record.get("status") not in {"active", "uncertain"}:
             applied.append({"uid": row["uid"], "action": "already_inactive", "path": str(path)})
             continue
         new_text = _set_yaml_scalar(text, "status", "inactive")
