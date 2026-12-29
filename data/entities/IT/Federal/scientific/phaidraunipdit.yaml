@@ -2,9 +2,10 @@ access_mode:
 - open
 api: true
 api_status: active
-catalog_type: Scientific data repository
+catalog_type: General research repository
 content_types:
-- dataset
+- document
+- publication
 coverage:
 - location:
     country:
@@ -33,10 +34,6 @@ endpoints:
   url: https://phaidra.unipd.it/api/search/select
 - type: openapi
   url: https://phaidra.unipd.it/api/openapi/json
-- type: rest
-  url: https://phaidra.unipd.it/api/search/select?q=cmodel:*Dataset*&wt=json&rows=25
-- type: rest
-  url: https://phaidra.unipd.it/api/search/select?q=dc_type:dataset&wt=json&rows=25
 id: phaidraunipdit
 identifiers:
 - id: openaire
@@ -61,7 +58,6 @@ software:
 status: active
 tags:
 - scientific
-- research data
 - academic
 topics:
 - id: TECH
