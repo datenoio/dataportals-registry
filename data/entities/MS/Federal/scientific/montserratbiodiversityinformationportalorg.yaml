@@ -16,8 +16,8 @@ coverage:
       name: Caribbean
 description: GBIF hosted portal for Montserrat biodiversity occurrence data.
 endpoints:
-- type: gbif:dataset
-  url: https://api.gbif.org/v1/dataset
+- type: gbif:occurrence
+  url: https://api.gbif.org/v1/occurrence/search?country=MS
   version: '1'
 id: montserratbiodiversityinformationportalorg
 langs:

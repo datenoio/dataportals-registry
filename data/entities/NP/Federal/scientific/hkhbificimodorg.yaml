@@ -1,7 +1,7 @@
 access_mode:
 - open
-api: true
-api_status: active
+api: false
+api_status: uncertain
 catalog_type: Scientific data repository
 content_types:
 - dataset
@@ -16,10 +16,7 @@ coverage:
       name: Southern Asia
 description: GBIF hosted portal operated by ICIMOD for the Hindu Kush Himalayan Biodiversity
   Information Facility.
-endpoints:
-- type: gbif:dataset
-  url: https://api.gbif.org/v1/dataset
-  version: '1'
+endpoints: []
 id: hkhbificimodorg
 langs:
 - id: EN
@@ -48,11 +45,10 @@ rights:
 software:
   id: gbifplatform
   name: GBIF Platform
-status: active
+status: uncertain
 tags:
 - biodiversity
 - GBIF
-- has_api
 - Himalaya
 - ICIMOD
 topics:

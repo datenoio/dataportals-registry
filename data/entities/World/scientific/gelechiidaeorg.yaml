@@ -16,8 +16,8 @@ coverage:
       name: World
 description: GBIF hosted portal for Gelechiidae (twirler moth) occurrence data.
 endpoints:
-- type: gbif:dataset
-  url: https://api.gbif.org/v1/dataset
+- type: gbif:occurrence
+  url: https://api.gbif.org/v1/occurrence/search?taxonKey=3553
   version: '1'
 id: gelechiidaeorg
 langs:

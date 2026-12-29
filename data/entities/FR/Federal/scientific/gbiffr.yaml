@@ -18,7 +18,7 @@ description: GBIF hosted portal for the French participant node. Provides occurr
   and dataset search for French biodiversity publishers.
 endpoints:
 - type: gbif:dataset
-  url: https://api.gbif.org/v1/dataset
+  url: https://api.gbif.org/v1/dataset/search?publishingCountry=FR
   version: '1'
 id: gbiffr
 langs:

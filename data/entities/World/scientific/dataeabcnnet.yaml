@@ -16,8 +16,8 @@ coverage:
       name: World
 description: GBIF hosted portal for the East Asia Biodiversity Conservation Network.
 endpoints:
-- type: gbif:dataset
-  url: https://api.gbif.org/v1/dataset
+- type: gbif:occurrence
+  url: https://api.gbif.org/v1/occurrence/search?taxonKey=6&gadmGid=CHN.10_1&gadmGid=CHN.11_1&gadmGid=CHN.15_1&gadmGid=CHN.17_1&gadmGid=CHN.18_1&gadmGid=CHN.19_1&gadmGid=CHN.23_1&gadmGid=CHN.24_1&gadmGid=CHN.31_1&gadmGid=JPN&gadmGid=KOR&gadmGid=PRK&gadmGid=RUS.12_1&gadmGid=RUS.24_1&gadmGid=RUS.28_1&gadmGid=RUS.3_1&gadmGid=RUS.40_1&gadmGid=RUS.56_1&gadmGid=RUS.60_1&gadmGid=RUS.61_1&gadmGid=RUS.83_1&gadmGid=MNG&gadmGid=TWN
   version: '1'
 id: dataeabcnnet
 langs:

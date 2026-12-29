@@ -17,8 +17,8 @@ coverage:
 description: GBIF hosted portal for Uruguay's national biodiversity information system
   (SIBUy). Provides occurrence, dataset, and collection search.
 endpoints:
-- type: gbif:dataset
-  url: https://api.gbif.org/v1/dataset
+- type: gbif:occurrence
+  url: https://api.gbif.org/v1/occurrence/search?country=UY
   version: '1'
 id: sibuyambientegubuy
 langs:

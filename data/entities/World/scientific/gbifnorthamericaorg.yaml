@@ -17,8 +17,8 @@ coverage:
 description: GBIF hosted portal for the GBIF North America regional participant. Provides
   occurrence, dataset, and collection search.
 endpoints:
-- type: gbif:dataset
-  url: https://api.gbif.org/v1/dataset
+- type: gbif:occurrence
+  url: https://api.gbif.org/v1/occurrence/search?country=US&country=CA&country=MX&country=UM&country=PR&country=VI&country=AS&country=GU&country=MP
   version: '1'
 id: gbifnorthamericaorg
 langs:

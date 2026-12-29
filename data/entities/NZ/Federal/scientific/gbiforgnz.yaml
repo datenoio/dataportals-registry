@@ -17,8 +17,8 @@ coverage:
 description: GBIF hosted portal for the New Zealand participant node. Provides dataset
   search for New Zealand biodiversity publishers.
 endpoints:
-- type: gbif:dataset
-  url: https://api.gbif.org/v1/dataset
+- type: gbif:occurrence
+  url: https://api.gbif.org/v1/occurrence/search?country=NZ
   version: '1'
 id: gbiforgnz
 langs:
