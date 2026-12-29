@@ -26,15 +26,15 @@ endpoints:
 - type: dspace:items
   url: https://repository.clarin.dk/repository/rest/items
   version: '6'
-- type: oaipmh20
-  url: https://repository.clarin.dk/repository/oai/request?verb=Identify
-  version: '2.0'
 - type: opensearch
   url: http://repository.clarin.dk:80/repository/xmlui/open-search/description.xml
 - type: sitemap
   url: https://repository.clarin.dk/repository/xmlui/sitemap
 - type: sitemap
   url: https://repository.clarin.dk/repository/xmlui/htmlmap
+- type: oaipmh20
+  url: https://repository.clarin.dk/server/oai/request?verb=Identify
+  version: '2.0'
 id: repositoryclarindk
 identifiers:
 - id: re3data

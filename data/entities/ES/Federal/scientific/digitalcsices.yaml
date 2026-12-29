@@ -31,6 +31,9 @@ endpoints:
   url: http://digital.csic.es/htmlmap
 - type: opensearch
   url: https://digital.csic.es/open-search/description.xml
+- type: oaipmh20
+  url: https://digital.csic.es/dspace-oai/request?verb=Identify
+  version: '2.0'
 id: digitalcsices
 langs:
 - id: ES

@@ -22,6 +22,9 @@ description: Open access repository of the University of Oulu for dissertations,
 endpoints:
 - type: dspace:catalog
   url: https://oulurepo.oulu.fi
+- type: oaipmh20
+  url: https://oulurepo.oulu.fi/server/oai/request?verb=Identify
+  version: '2.0'
 id: oulurepooulufi
 langs:
 - id: FI

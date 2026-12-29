@@ -19,6 +19,9 @@ description: National open repository of Finnish universities of applied science
 endpoints:
 - type: dspace:catalog
   url: https://www.theseus.fi
+- type: oaipmh20
+  url: https://www.theseus.fi/server/oai/request?verb=Identify
+  version: '2.0'
 id: theseusfi
 langs:
 - id: FI
