@@ -2,7 +2,7 @@
 
 A global registry of data portals, catalogs, data repositories, and related data infrastructure.
 
-**Working tree (11 December 2026):** **43,606** verified catalogs · **790** software platforms · **225** countries and territories · **0** scheduled YAML records.
+**Working tree (29 December 2026):** **43,601** verified catalogs · **790** software platforms · **225** countries and territories · **0** scheduled YAML records.
 
 Last published snapshot: [v1.28.0](https://github.com/datenoio/dataportals-registry/releases/tag/v1.28.0), 11 December 2026 (**43,606** catalogs · **790** software · **0** scheduled).
 
@@ -49,11 +49,11 @@ Last published snapshot (**v1.28.0**, 2026-12-11: 43,606 catalogs, 790 software,
 
 | File | Contents |
 |------|----------|
-| `data/datasets/catalogs.jsonl.zst` | **43,606** catalog records |
+| `data/datasets/catalogs.jsonl.zst` | **43,601** catalog records |
 | `data/datasets/software.jsonl` (+ `.zst`) | **790** software / platform definitions |
 | `data/datasets/scheduled.jsonl` (+ `.zst`) | **0** scheduled records |
-| `data/datasets/full.jsonl` (+ `.zst`) | Entities + scheduled (**43,606**) |
-| `data/datasets/full.parquet`, `data/datasets/datasets.duckdb` | Analytics-friendly copies of `full.jsonl` (**43,606** rows; DuckDB `software` table: **790**) |
+| `data/datasets/full.jsonl` (+ `.zst`) | Entities + scheduled (**43,601**) |
+| `data/datasets/full.parquet`, `data/datasets/datasets.duckdb` | Analytics-friendly copies of `full.jsonl` (**43,601** rows; DuckDB `software` table: **790**) |
 
 Rebuild from YAML (never hand-edit `data/datasets/`):
 
