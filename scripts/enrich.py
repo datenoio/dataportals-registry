@@ -360,6 +360,8 @@ def setstatus(
                                         == "application/json"
                                     ):
                                         report["api_status"] = "active"
+                                        if report.get("status") == "uncertain":
+                                            report["status"] = "active"
                 elif item["software"] == "NADA":
                     if "endpoints" in item.keys() and len(item["endpoints"]) > 0:
                         if item["endpoints"][0]["type"] == "nada:catalog-search":
@@ -383,6 +385,8 @@ def setstatus(
                                     == "application/json"
                                 ):
                                     report["api_status"] = "active"
+                                    if report.get("status") == "uncertain":
+                                        report["status"] = "active"
                 elif item["software"] == "Dataverse":
                     if "endpoints" in item.keys() and len(item["endpoints"]) > 0:
                         if item["endpoints"][0]["type"] == "dataverseapi":
@@ -406,6 +410,8 @@ def setstatus(
                                     == "application/json"
                                 ):
                                     report["api_status"] = "active"
+                                    if report.get("status") == "uncertain":
+                                        report["status"] = "active"
                 elif item["software"] == "ArcGIS Hub":
                     if "endpoints" in item.keys() and len(item["endpoints"]) > 0:
                         endpoints = {item["type"]: item for item in item["endpoints"]}
@@ -433,6 +439,8 @@ def setstatus(
                                     test_resp = json.loads(response.text)
                                     if "error" not in test_resp.keys():
                                         report["api_status"] = "active"
+                                        if report.get("status") == "uncertain":
+                                            report["status"] = "active"
                             report["status"] = report["api_status"]
                 elif item["software"] == "InvenioRDM":
                     if "endpoints" in item.keys() and len(item["endpoints"]) > 0:
@@ -459,6 +467,8 @@ def setstatus(
                                     == "application/json"
                                 ):
                                     report["api_status"] = "active"
+                                    if report.get("status") == "uncertain":
+                                        report["status"] = "active"
                 elif item["software"] == "uData":
                     search_endpoint = item["link"] + "/api/1/datasets/"
                     response = session.get(
@@ -477,6 +487,8 @@ def setstatus(
                             == "application/json"
                         ):
                             report["api_status"] = "active"
+                            if report.get("status") == "uncertain":
+                                report["status"] = "active"
             item["status"] = report["status"]
             item["api_status"] = report["api_status"]
             f = open(filepath, "w", encoding="utf8")

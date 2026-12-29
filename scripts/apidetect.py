@@ -4312,6 +4312,8 @@ def __detect_one(
     if added > 0:
         record["api"] = True
         record["api_status"] = "active"
+        if record.get("status") == "uncertain":
+            record["status"] = "active"
         if dryrun:
             logger.info("- dryrun enabled, profile not updated")
         else:

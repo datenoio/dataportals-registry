@@ -363,7 +363,8 @@ def promote_records(
         if is_staging_or_dev(data):
             data["status"] = "inactive"
         elif (data.get("status") or "").strip() == "scheduled":
-            data["status"] = "active"
+            # Without endpoints nothing confirms that the catalog is available.
+            data["status"] = "active" if data.get("endpoints") else "uncertain"
 
         target_dir = entities / country_id / admin_dir / target_subdir
         target_path = target_dir / yaml_path.name

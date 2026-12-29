@@ -37,7 +37,7 @@ Controlled values for key fields are maintained under **data/reference/**:
 
 - **catalog_types.yaml** – Allowed `catalog_type` values.
 - **software_ids.yaml** – Canonical `software.id` values (aligned with `data/software/`).
-- **status.yaml** – Allowed `status` values (`active`, `inactive`, `scheduled`).
+- **status.yaml** – Allowed `status` values (`active`, `uncertain`, `inactive`, `scheduled`, `deprecated`).
 - **access_modes.yaml** – Allowed `access_mode` list values (`open`, `restricted`, `limited`, `public`, `protected`, `closed`, `private`). Prefer `open` / `restricted` for new entries.
 - **owner_types.yaml** – Canonical `owner.type` values and synonym map (e.g. `University` → `Academy`).
 
