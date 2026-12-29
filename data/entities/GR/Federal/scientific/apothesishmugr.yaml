@@ -19,11 +19,11 @@ description: Apothesis is the institutional repository of the Hellenic Mediterra
   University Library. It collects, preserves, and provides access to bachelor’s, master’s,
   and doctoral theses produced at HMU.
 endpoints:
-- type: oaipmh20
-  url: https://apothesis.hmu.gr/oai/request?verb=Identify
-  version: '2.0'
 - type: sitemap
   url: https://apothesis.hmu.gr/sitemap_index.xml
+- type: oaipmh20
+  url: https://apothesis.hmu.gr/server/oai/request?verb=Identify
+  version: '2.0'
 id: apothesishmugr
 langs:
 - id: EL

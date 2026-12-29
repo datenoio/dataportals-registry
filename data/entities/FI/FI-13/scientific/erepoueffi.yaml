@@ -22,6 +22,9 @@ description: Open access repository of the University of Eastern Finland, includ
 endpoints:
 - type: dspace:catalog
   url: https://erepo.uef.fi
+- type: oaipmh20
+  url: https://erepo.uef.fi/server/oai/request?verb=Identify
+  version: '2.0'
 id: erepoueffi
 langs:
 - id: FI

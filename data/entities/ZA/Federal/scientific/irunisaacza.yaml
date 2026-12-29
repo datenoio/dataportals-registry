@@ -18,7 +18,7 @@ description: Unisa institutional repository (DSpace) with OAI-PMH endpoint at /o
   Replaces the deliberately shut down uir.unisa.ac.za service.
 endpoints:
 - type: oaipmh20
-  url: https://ir.unisa.ac.za/oai/request
+  url: https://ir.unisa.ac.za/server/oai/request?verb=Identify
   version: '2.0'
 id: irunisaacza
 langs:

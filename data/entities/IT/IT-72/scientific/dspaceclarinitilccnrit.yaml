@@ -20,11 +20,11 @@ endpoints:
 - type: dspace:items
   url: https://dspace-clarin-it.ilc.cnr.it/repository/rest/items
   version: '6'
-- type: oaipmh20
-  url: https://dspace-clarin-it.ilc.cnr.it/repository/oai/request?verb=Identify
-  version: '2.0'
 - type: opensearch
   url: https://dspace-clarin-it.ilc.cnr.it:443/repository/xmlui/open-search/description.xml
+- type: oaipmh20
+  url: https://dspace-clarin-it.ilc.cnr.it/server/oai/request?verb=Identify
+  version: '2.0'
 id: dspaceclarinitilccnrit
 langs:
 - id: IT

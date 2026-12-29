@@ -20,15 +20,15 @@ description: Botho University DSpace institutional repository (BUIR) of disserta
 endpoints:
 - type: dspace:catalog
   url: https://repository.bothouniversity.ac.bw/buir/
-- type: oaipmh20
-  url: https://repository.bothouniversity.ac.bw/oai/request?verb=Identify
-  version: '2.0'
 - type: rss
   url: https://repository.bothouniversity.ac.bw/buir/feed/rss_2.0/site
   version: '2.0'
 - type: atom
   url: https://repository.bothouniversity.ac.bw/buir/feed/atom_1.0/site
   version: '1.0'
+- type: oaipmh20
+  url: https://repository.bothouniversity.ac.bw/server/oai/request?verb=Identify
+  version: '2.0'
 id: repositorybothouniversityacbw
 langs:
 - id: EN

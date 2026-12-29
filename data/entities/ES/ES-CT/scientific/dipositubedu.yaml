@@ -34,6 +34,9 @@ endpoints:
   url: http://diposit.ub.edu/dspace/htmlmap
 - type: opensearch
   url: https://diposit.ub.edu/dspace/open-search/description.xml
+- type: oaipmh20
+  url: https://diposit.ub.edu/server/oai/request?verb=Identify
+  version: '2.0'
 id: dipositubedu
 identifiers:
 - id: re3data

@@ -23,6 +23,9 @@ endpoints:
 - type: atom
   url: http://lib.buet.ac.bd:8080/xmlui/feed/atom_1.0/site
   version: '1.0'
+- type: oaipmh20
+  url: http://lib.buet.ac.bd:8080/oai/request?verb=Identify
+  version: '2.0'
 id: libbuetacbd
 langs:
 - id: EN
