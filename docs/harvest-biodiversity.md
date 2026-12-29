@@ -100,7 +100,7 @@ GET https://api.birdmap.africa/sabap2/v2/
 GET https://api.gbif.org/v1/dataset?limit=100&offset=0
 ```
 
-Use this only when the registry record **is** GBIF (or a national GBIF portal whose API is GBIF). Filter with `publishingCountry` / `publishingOrg` when the catalog is a country node. Prefer harvesting member **IPTs** from this registry for publisher-level ids. Do not page `/v1/occurrence/search`.
+Use this only when the registry record **is** GBIF (or a national GBIF portal whose API is GBIF). For a hosted portal or a country node use `/v1/dataset/search` with `publishingCountry`, `publishingOrg`, `hostingOrg`, `networkKey` or `endpointType`: `/v1/dataset` ignores these filters and returns all of GBIF. The scope of a hosted portal is in its `/assets/theme/js/config.js`; a portal scoped by place or taxon has no dataset filter and gets a `gbif:occurrence` endpoint instead. Prefer harvesting member **IPTs** from this registry for publisher-level ids. Do not page `/v1/occurrence/search`.
 
 **Keep:** GBIF **datasets**. **Drop:** occurrence search and publisher orgs as datasets.
 

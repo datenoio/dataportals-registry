@@ -17,8 +17,8 @@ coverage:
 description: GBIF hosted portal for DiSSCo UK / UK scientific collections. Distinct
   from the DiSSCo UK IPT at ipt.dissco-uk.org.
 endpoints:
-- type: gbif:dataset
-  url: https://api.gbif.org/v1/dataset
+- type: gbif:occurrence
+  url: https://api.gbif.org/v1/occurrence/search?publishingCountry=GB&basisOfRecord=PRESERVED_SPECIMEN&basisOfRecord=FOSSIL_SPECIMEN&basisOfRecord=MATERIAL_SAMPLE&basisOfRecord=LIVING_SPECIMEN
   version: '1'
 id: disscoukorg
 langs:

@@ -17,8 +17,8 @@ coverage:
 description: GBIF hosted portal for the United States participant node. Provides occurrence
   and dataset search for US biodiversity publishers.
 endpoints:
-- type: gbif:dataset
-  url: https://api.gbif.org/v1/dataset
+- type: gbif:occurrence
+  url: https://api.gbif.org/v1/occurrence/search?country=US&country=UM&country=AS&country=FM&country=GU&country=MH&country=MP&country=PR&country=PW&country=VI
   version: '1'
 id: gbifus
 langs:

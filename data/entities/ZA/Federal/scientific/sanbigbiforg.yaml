@@ -18,7 +18,7 @@ description: GBIF hosted portal for the South African National Biodiversity Inst
   node. Provides occurrence and dataset search for South African publishers.
 endpoints:
 - type: gbif:dataset
-  url: https://api.gbif.org/v1/dataset
+  url: https://api.gbif.org/v1/dataset/search?publishingCountry=ZA
   version: '1'
 id: sanbigbiforg
 langs:

@@ -20,8 +20,8 @@ coverage:
 description: GBIF hosted portal for the Vermont Atlas of Life, a GBIF-mediated occurrence
   explorer distinct from vtatlasoflife.org.
 endpoints:
-- type: gbif:dataset
-  url: https://api.gbif.org/v1/dataset
+- type: gbif:occurrence
+  url: https://api.gbif.org/v1/occurrence/search?gadmGid=USA.46_1
   version: '1'
 id: hpvtatlasoflifegbiforg
 langs:

@@ -17,8 +17,8 @@ coverage:
 description: GBIF hosted portal for the Mesoamerican biodiversity network (Redbioma).
   Provides occurrence and dataset search for the region.
 endpoints:
-- type: gbif:dataset
-  url: https://api.gbif.org/v1/dataset
+- type: gbif:occurrence
+  url: https://api.gbif.org/v1/occurrence/search?country=CR&country=MX&country=GT&country=PA&country=SV&country=HN&country=NI&country=BZ
   version: '1'
 id: redbiomaorg
 langs:

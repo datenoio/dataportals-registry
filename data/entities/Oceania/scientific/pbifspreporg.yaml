@@ -18,11 +18,8 @@ description: GBIF hosted portal operated by SPREP for Pacific island biodiversit
   Provides occurrence search, dataset discovery, and invasive-species checklists for
   SPREP member countries including Tuvalu.
 endpoints:
-- type: gbif:dataset
-  url: https://api.gbif.org/v1/dataset
-  version: '1'
 - type: gbif:occurrence
-  url: https://api.gbif.org/v1/occurrence/search
+  url: https://api.gbif.org/v1/occurrence/search?country=AS&country=CK&country=TL&country=FM&country=FJ&country=PF&country=GU&country=KI&country=MH&country=NR&country=NC&country=NU&country=MP&country=PW&country=PG&country=WS&country=SB
   version: '1'
 id: pbifspreporg
 langs:

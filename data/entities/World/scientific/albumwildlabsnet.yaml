@@ -17,7 +17,7 @@ coverage:
 description: GBIF hosted portal for WILDLABS Wild Album camera-trap and wildlife data.
 endpoints:
 - type: gbif:dataset
-  url: https://api.gbif.org/v1/dataset
+  url: https://api.gbif.org/v1/dataset/search?endpointType=CAMTRAP_DP
   version: '1'
 id: albumwildlabsnet
 langs:
