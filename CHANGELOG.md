@@ -19,7 +19,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - The Erasmus University Rotterdam repository (`cdi00020286`) moved to `https://eur.figshare.com`; `cdi00035506`, created for the same site by mistake, is removed.
 - OAI-PMH addresses of 49 DSpace catalogs list records; 4 dead DSpace portals are `inactive`.
 - Endpoints of GBIF hosted portals are limited to their own datasets.
-- Rebuild dataset exports to match source YAML: **43,601** catalogs, **0** scheduled, **790** software.
+- Rebuild dataset exports to match source YAML: **43,600** catalogs, **0** scheduled, **790** software.
 
 ## [1.28.0] - 2026-12-11
 
