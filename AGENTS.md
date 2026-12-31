@@ -40,7 +40,7 @@ The registry collects and maintains structured metadata about:
 - General research repositories
 - Other data infrastructure
 
-As of 31 December 2026, source YAML contains **43,802** verified catalog entries across **225** country/territory folders, **0** scheduled records, and **789** software definitions. Dataset exports predate the last software edits: **43,600** catalogs, **0** scheduled JSONL, **790** software. Last published snapshot is v1.28.0 (43,606 catalogs, 0 scheduled, 790 software).
+As of 31 December 2026, source YAML contains **43,802** verified catalog entries across **225** country/territory folders, **0** scheduled records, and **789** software definitions. Dataset exports predate the last software edits: **43,802** catalogs, **0** scheduled JSONL, **790** software. Last published snapshot is v1.28.0 (43,606 catalogs, 0 scheduled, 790 software).
 
 ### Scope Boundary (Important)
 
