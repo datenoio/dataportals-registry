@@ -1,0 +1,66 @@
+access_mode:
+- open
+api: true
+api_status: active
+catalog_type: Indicators catalog
+content_types:
+- indicator
+- dataset
+coverage:
+- location:
+    country:
+      id: CO
+      name: Colombia
+    level: 30
+    macroregion:
+      id: '005'
+      name: South America
+    subregion:
+      id: CO-DC
+      name: Distrito Capital de Bogotá
+description: Citizen monitoring programme for quality of life in Bogotá (cámara de comercio, universities
+  and media). Bogotá en cifras data section with indicators on security, health, education, mobility and
+  poverty, plus a geovisor, annual quality-of-life reports and citizen perception surveys.
+endpoints:
+- type: wordpress:catalog
+  url: https://bogotacomovamos.org/wp-json/
+id: bogotacomovamosorg
+langs:
+- id: ES
+  name: Spanish
+link: https://bogotacomovamos.org
+name: Bogotá Cómo Vamos
+owner:
+  link: https://bogotacomovamos.org
+  location:
+    country:
+      id: CO
+      name: Colombia
+    level: 30
+    subregion:
+      id: CO-DC
+      name: Distrito Capital de Bogotá
+  name: Bogotá Cómo Vamos
+  type: Civil society
+software:
+  id: wordpress
+  name: WordPress
+status: active
+tags:
+- statistics
+- indicators
+- quality of life
+- civil society
+- Colombia
+- Bogota
+topics:
+- id: SOCI
+  name: Population and society
+  type: eudatatheme
+- id: REGI
+  name: Regions and cities
+  type: eudatatheme
+- id: Society
+  name: Society
+  type: iso19115
+uid: cdi00014281

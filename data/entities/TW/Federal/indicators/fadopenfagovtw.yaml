@@ -1,0 +1,55 @@
+access_mode:
+- open
+api: false
+api_status: uncertain
+catalog_type: Indicators catalog
+content_types:
+- indicator
+coverage:
+- location:
+    country:
+      id: TW
+      name: Taiwan
+    level: 20
+    macroregion:
+      id: '030'
+      name: Eastern Asia
+description: Fisheries Agency aquaculture stocking query. Species, county, and yearly
+  stocking, harvest, and price tables. Distinct from the yearbook file list on fa.gov.tw
+  and from agrstat.moa.gov.tw.
+id: fadopenfagovtw
+langs:
+- id: ZH
+  name: Chinese
+link: https://fadopen.fa.gov.tw/fadopen/service/qrySpeciesSummaryYearlyReport.htmx
+name: Fisheries Agency Aquaculture Stocking Query
+owner:
+  link: https://www.fa.gov.tw
+  location:
+    country:
+      id: TW
+      name: Taiwan
+    level: 20
+  name: Fisheries Agency, Ministry of Agriculture
+  type: Central government
+properties:
+  has_doi: false
+  is_national: false
+software:
+  id: custom
+  name: Custom software
+status: active
+tags:
+- statistics
+- indicators
+- government
+- Taiwan
+- fisheries
+topics:
+- id: AGRI
+  name: Agriculture, fisheries, forestry and food
+  type: eudatatheme
+- id: GOVE
+  name: Government and public sector
+  type: eudatatheme
+uid: cdi00014208

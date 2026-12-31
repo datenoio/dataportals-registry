@@ -1,11 +1,103 @@
 DATA QUALITY REPORT - COUNTRY: SE
 ================================================================================
-Generated: 2026-10-15 13:36:04
+Generated: 2026-11-20 11:49:35
 Country Code: SE
-Total Records with Issues: 4
-Total Issues Found: 4
+Total Records with Issues: 10
+Total Issues Found: 16
 
 === ISSUES BY TYPE ===
+
+[MISSING_TAGS]
+Count: 6
+Priority: LOW
+
+File: SE/SE-N/indicators/regionhallandshinyappsio.yaml
+Record ID: regionhallandshinyappsio
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: SE/SE-N/indicators/analysregionhallandgithubio.yaml
+Record ID: analysregionhallandgithubio
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: SE/SE-AB/indicators/wwwfolkhalsokollense.yaml
+Record ID: wwwfolkhalsokollense
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: SE/Federal/indicators/wwwmise.yaml
+Record ID: wwwmise
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: SE/Federal/indicators/appskemise.yaml
+Record ID: appskemise
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: SE/Federal/indicators/segregationsbarometernboverketse.yaml
+Record ID: segregationsbarometernboverketse
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+[MISSING_TOPICS]
+Count: 6
+Priority: LOW
+
+File: SE/SE-N/indicators/regionhallandshinyappsio.yaml
+Record ID: regionhallandshinyappsio
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: SE/SE-N/indicators/analysregionhallandgithubio.yaml
+Record ID: analysregionhallandgithubio
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: SE/SE-AB/indicators/wwwfolkhalsokollense.yaml
+Record ID: wwwfolkhalsokollense
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: SE/Federal/indicators/wwwmise.yaml
+Record ID: wwwmise
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: SE/Federal/indicators/appskemise.yaml
+Record ID: appskemise
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: SE/Federal/indicators/segregationsbarometernboverketse.yaml
+Record ID: segregationsbarometernboverketse
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
 
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISHUB]
 Count: 2
@@ -50,6 +142,8 @@ Suggested Action: Add at least one endpoint because software.id='wordpress' is m
 
 === SUMMARY BY ISSUE TYPE ===
 
+MISSING_TAGS: 6 issues
+MISSING_TOPICS: 6 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISHUB: 2 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL: 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_WORDPRESS: 1 issue

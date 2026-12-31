@@ -1,9 +1,9 @@
 DATA QUALITY REPORT - COUNTRY: CZ
 ================================================================================
-Generated: 2026-10-15 13:36:04
+Generated: 2026-11-20 11:49:35
 Country Code: CZ
-Total Records with Issues: 2
-Total Issues Found: 5
+Total Records with Issues: 6
+Total Issues Found: 13
 
 === ISSUES BY TYPE ===
 
@@ -19,8 +19,36 @@ Current Value: None
 Suggested Action: Add owner organization website URL
 
 [MISSING_TAGS]
-Count: 1
+Count: 5
 Priority: LOW
+
+File: CZ/CZ-80/indicators/dataostravacz.yaml
+Record ID: dataostravacz
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: CZ/CZ-51/indicators/dashboardlibereccz.yaml
+Record ID: dashboardlibereccz
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: CZ/Federal/indicators/tourdatacz.yaml
+Record ID: tourdatacz
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: CZ/Federal/indicators/cslavjusticecz.yaml
+Record ID: cslavjusticecz
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
 
 File: CZ/CZ-31/geo/hrbitovtstreboncz.yaml
 Record ID: hrbitovtstreboncz
@@ -30,8 +58,36 @@ Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
 [MISSING_TOPICS]
-Count: 1
+Count: 5
 Priority: LOW
+
+File: CZ/CZ-80/indicators/dataostravacz.yaml
+Record ID: dataostravacz
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: CZ/CZ-51/indicators/dashboardlibereccz.yaml
+Record ID: dashboardlibereccz
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: CZ/Federal/indicators/tourdatacz.yaml
+Record ID: tourdatacz
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: CZ/Federal/indicators/cslavjusticecz.yaml
+Record ID: cslavjusticecz
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
 
 File: CZ/CZ-31/geo/hrbitovtstreboncz.yaml
 Record ID: hrbitovtstreboncz
@@ -62,8 +118,8 @@ Suggested Action: Replace domain/path-based title with a descriptive portal name
 === SUMMARY BY ISSUE TYPE ===
 
 MISSING_OWNER_LINK: 1 issue
-MISSING_TAGS: 1 issue
-MISSING_TOPICS: 1 issue
+MISSING_TAGS: 5 issues
+MISSING_TOPICS: 5 issues
 PLACEHOLDER_TITLE: 2 issues
 
 === RECORDS WITH MULTIPLE ISSUES (3+) ===

@@ -1,0 +1,69 @@
+access_mode:
+- open
+api: true
+api_status: active
+catalog_type: Indicators catalog
+content_types:
+- indicator
+- dataset
+coverage:
+- location:
+    country:
+      id: CO
+      name: Colombia
+    level: 30
+    macroregion:
+      id: '005'
+      name: South America
+    subregion:
+      id: CO-ANT
+      name: Antioquia
+description: 'Health observatory of the Medellín health secretariat: public Power BI dashboards, situational
+  analysis and health situation rooms covering vital statistics, epidemiology, social inequalities in
+  health and public-policy monitoring for the municipality.'
+endpoints:
+- type: wordpress:catalog
+  url: https://www.medellin.gov.co/es/secretaria-de-salud/que-hacemos/observatorio-de-salud
+id: observatoriodesaludmedellingovco
+langs:
+- id: ES
+  name: Spanish
+link: https://www.medellin.gov.co/es/secretaria-de-salud/que-hacemos/observatorio-de-salud
+name: Observatorio de Salud de Medellín
+owner:
+  link: https://www.medellin.gov.co
+  location:
+    country:
+      id: CO
+      name: Colombia
+    level: 30
+    subregion:
+      id: CO-ANT
+      name: Antioquia
+  name: Secretaría de Salud de Medellín
+  type: Local government
+software:
+  id: wordpress
+  name: WordPress
+status: active
+tags:
+- statistics
+- indicators
+- health
+- government
+- Colombia
+- Medellin
+topics:
+- id: HEAL
+  name: Health
+  type: eudatatheme
+- id: SOCI
+  name: Population and society
+  type: eudatatheme
+- id: Health
+  name: Health
+  type: iso19115
+- id: Society
+  name: Society
+  type: iso19115
+uid: cdi00014277

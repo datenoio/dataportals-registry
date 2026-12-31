@@ -1,8 +1,8 @@
 DATA QUALITY REPORT - PRIORITY: MEDIUM
 ================================================================================
-Generated: 2026-10-15 13:36:04
+Generated: 2026-11-20 11:49:35
 Priority Level: MEDIUM
-Total Issues Found: 273
+Total Issues Found: 274
 
 === ISSUES BY TYPE ===
 
@@ -1749,7 +1749,15 @@ Current Value: {'software_id': 'phaidra', 'has_api': 'Yes', 'endpoints_count': 0
 Suggested Action: Add at least one endpoint because software.id='phaidra' is marked as API-capable in software definitions
 
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PXWEB]
-Count: 2
+Count: 3
+
+File: TW/TW-TPE/indicators/pxwebcagovtaipei.yaml
+Record ID: pxwebcagovtaipei
+Country: TW
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PXWEB
+Field: endpoints
+Current Value: {'software_id': 'pxweb', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='pxweb' is marked as API-capable in software definitions
 
 File: DK/DK-84/indicators/kkstatistikbankdk.yaml
 Record ID: kkstatistikbankdk
@@ -2353,7 +2361,7 @@ SOFTWARE_EXPECTED_ENDPOINTS_MISSING_OPENSCIENCESI: 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_OPUS: 3 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PALAPA: 3 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PHAIDRA: 1 issue
-SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PXWEB: 2 issues
+SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PXWEB: 3 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_SKOSMOS: 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_STRAPI: 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_SUPERSET: 1 issue
@@ -2425,6 +2433,7 @@ SV: 1 issue
 TJ: 1 issue
 TM: 1 issue
 TR: 1 issue
+TW: 1 issue
 TZ: 1 issue
 UG: 1 issue
 US: 46 issues

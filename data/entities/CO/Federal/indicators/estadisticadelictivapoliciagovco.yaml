@@ -1,0 +1,60 @@
+access_mode:
+- open
+api: true
+api_status: active
+catalog_type: Indicators catalog
+content_types:
+- indicator
+- dataset
+coverage:
+- location:
+    country:
+      id: CO
+      name: Colombia
+    level: 20
+    macroregion:
+      id: '005'
+      name: South America
+description: 'National Police crime statistics operation (SIEDCO, ICCS A.C. 2022): monthly output tables
+  for twelve crime categories broken down by department and municipality, record-level annual datasets
+  (2020-2026), methodology sheets and publication calendar.'
+endpoints:
+- type: drupal:jsonapi
+  url: https://www.policia.gov.co/jsonapi
+id: estadisticadelictivapoliciagovco
+langs:
+- id: ES
+  name: Spanish
+link: https://www.policia.gov.co/estadistica-delictiva
+name: Estadística Delictiva — Policía Nacional
+owner:
+  link: https://www.policia.gov.co
+  location:
+    country:
+      id: CO
+      name: Colombia
+    level: 20
+  name: Policía Nacional de Colombia
+  type: Central government
+software:
+  id: drupal
+  name: Drupal
+status: active
+tags:
+- statistics
+- indicators
+- crime
+- security
+- government
+- Colombia
+topics:
+- id: GOVE
+  name: Government and public sector
+  type: eudatatheme
+- id: SOCI
+  name: Population and society
+  type: eudatatheme
+- id: Society
+  name: Society
+  type: iso19115
+uid: cdi00014257
