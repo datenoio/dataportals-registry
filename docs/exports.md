@@ -21,10 +21,10 @@ Do not mix these three numbers. Exports lag YAML until `python scripts/builder.p
 | Layer | Date | Catalogs | Scheduled | Software | Countries |
 |-------|------|----------|-----------|----------|-----------|
 | **Published GitHub snapshot** | v1.28.0, 11 December 2026 | **43,606** | **0** | **790** | **225** |
-| **Working-tree exports** | last `build` in this tree (29 December 2026) | **43,601** (`catalogs.jsonl.zst`) | **0** | **790** | **225** |
-| **Current source YAML** | 29 December 2026 | **43,601** (`data/entities/`) | **0** (`data/scheduled/`) | **790** | **225** |
+| **Working-tree exports** | last `build` in this tree (31 December 2026) | **43,802** (`catalogs.jsonl.zst`) | **0** | **790** | **225** |
+| **Current source YAML** | 31 December 2026 | **43,802** (`data/entities/`) | **0** (`data/scheduled/`) | **789** | **225** |
 
-Working-tree exports match entity YAML (**43,601** catalogs, **0** scheduled, **790** software). `full.jsonl` is **43,601** (entities plus the scheduled records). Canonical software IDs: `data/reference/software_ids.yaml`.
+Working-tree exports hold **790** software definitions until the next `build`; source YAML has **789**. `full.jsonl` is **43,802** (entities plus the scheduled records). Canonical software IDs: `data/reference/software_ids.yaml`.
 
 Filter by catalog type or software in DuckDB / Parquet (see [query-examples.md](query-examples.md)); there are no pre-sliced `bytype/` or `bysoftware/` dumps.
 

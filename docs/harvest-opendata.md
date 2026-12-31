@@ -570,7 +570,7 @@ GET https://host/data/
 
 ## OneGov Election Day (`onegov`) {#onegov}
 
-Swiss election and vote portals. Filter exports on `software.id = 'onegov'`. Distinct from Tyler OpenGov (`opengov`).
+Swiss election and vote portals. Filter exports on `software.id = 'onegov'`. Distinct from OpenGov (`opengov`).
 
 ```text
 GET https://host/catalog.rdf
@@ -790,10 +790,6 @@ GET https://host/catalog.json
 ```
 
 **Keep:** **dataset** entries. **Drop:** bucket listings and every STAC **item**.
-
-## D4Science (`d4science`) {#d4science}
-
-**Keep:** **public catalogue items** on the VRE (gCat / documented dataset list). **Drop:** workspace files, private VREs, and d4science.org marketing. Stop on `401`.
 
 ## Semantic MediaWiki (`smw`) {#smw}
 

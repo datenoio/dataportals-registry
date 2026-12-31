@@ -3520,7 +3520,6 @@ NO_STANDARD_PROBE = {
     "wormbase": "WormBase release pages are HTML.",
     "ibmcognos": "IBM Cognos BI package list is login or instance-specific.",
     "statplanet": "StatPlanet data.csv / settings.csv paths are instance-specific.",
-    "datainsight": "Public insight dataset lists are rare; most tenants are login-only BI.",
     "bicontour": "Contour BI report catalog paths are instance-specific.",
     "gsimaps": "GSI Maps (地理院地図) viewer; layer list lives in layers.txt, no standard catalog API.",
     "openhinata": "open-hinata / ひなたGIS viewer; layers are hardcoded in js/layers.js, no catalog API.",

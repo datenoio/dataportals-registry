@@ -3010,7 +3010,7 @@ Cloud spatial analytics and Builder maps. Site: [carto.com](https://carto.com). 
 
 ## Copernicus DHuS (`copernicusdhus`) {#copernicusdhus}
 
-ESA Data Hub System for Sentinel catalogs. Source: [SentinelDataHub/DHuS](https://github.com/SentinelDataHub/DHuS). Distinct from CDS (`copernicuscds`).
+ESA Data Hub System for Sentinel catalogs. Source: [SentinelDataHub/dhus-distribution](https://github.com/SentinelDataHub/dhus-distribution). Distinct from CDS (`copernicuscds`).
 
 **Signals:** `/dhus/` web UI; DHuS OData; national hubs such as ESTHub.
 

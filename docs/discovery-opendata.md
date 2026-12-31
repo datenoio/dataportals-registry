@@ -128,7 +128,7 @@ Hosted municipal catalog from B Inc. Product site: [odp.jig.jp](https://odp.jig.
 
 ## DKAN (`dkan`) {#dkan}
 
-Drupal portal from [GetDKAN](https://github.com/GetDKAN/dkan). Two public shells, checked September 2026:
+Drupal portal, developed on [Drupal.org](https://www.drupal.org/project/dkan); the GitHub repository [GetDKAN/dkan](https://github.com/GetDKAN/dkan) is archived. Two public shells, checked September 2026:
 
 - **DKAN 1** (Drupal 7 install profile [dkan-drops-7](https://github.com/GetDKAN/dkan-drops-7)). HTML serves `profiles/dkan/` and, on the default theme, `nuboot_radix`. The generator meta says Drupal 7. The “Powered by DKAN” block is easy to remove.
 - **DKAN 2** (Drupal `getdkan/dkan` plus the React shell [data-catalog-app](https://github.com/GetDKAN/data-catalog-app)). The shell’s `index.html` ships the title `DKAN data catalog`, the meta description `DKAN is an open-source data management platform.`, and `/dkan-avatar-blue.png` (often copied to `/frontend/build/`). A custom title keeps the description. The Drupal backend HTML can omit the string `dkan`.
@@ -662,7 +662,7 @@ Technical Design hosted DCAT catalogs for Italian municipalities. Host: [pa-onli
 
 ## OpenGov (`opengov`) {#opengov}
 
-Tyler / OpenGov financial transparency SaaS for US cities and states. Public tenants are `{org}.opengov.com` with `/transparency` and `/data` report views.
+OpenGov (Cox Enterprises) financial transparency SaaS for US cities and states. Public tenants are `{org}.opengov.com` with `/transparency` and `/data` report views.
 
 **Signals:** hostname `*.opengov.com`; path `/transparency` or `/data/`; Highcharts budget explorer; “Transparency Home”.
 
@@ -1295,20 +1295,6 @@ ECMWF Climate / Atmosphere / CEMS data stores. Hub: [cds.climate.copernicus.eu](
 | Censys | `web.names: "cds.climate.copernicus.eu"` |
 | FOFA | `host="cds.climate.copernicus.eu"` |
 
-## D4Science (`d4science`) {#d4science}
-
-CNR virtual research environments with a gCube CKAN data-catalogue. Site: [d4science.org](https://www.d4science.org).
-
-**Signals:** `/web/{lab}/data-catalogue`; `gcube-ckan-datacatalog`; D4Science VRE chrome.
-
-**Confirm:** GET the public data-catalogue for that VRE. One catalog per lab catalogue, not the D4Science marketing home.
-
-| Tool | Query |
-|------|-------|
-| Google | `"D4Science" (catalog OR "open data")` OR `inurl:d4science.org/web` |
-| Censys | `web.names: "d4science.org"` |
-| FOFA | `domain="d4science.org"` |
-
 ## data.gov.my (`datagovmy`) {#datagovmy}
 
 Malaysia national open-data stack. Hub: [data.gov.my](https://www.data.gov.my).
@@ -1439,7 +1425,6 @@ Find tenant names in Certificate Transparency (`%.tabliondata.com`), then GET. U
 | `tablion` | see above | |
 | `strapi` | see above | |
 | `smw` | see above | |
-| `d4science` | see above | |
 | `rdfrepository` | see above | |
 | `resourcecontracts` | see above | |
 | `openspending` | see above | |

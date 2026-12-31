@@ -127,7 +127,7 @@ Adding a software definition: [software-taxonomy.md](software-taxonomy.md). Agen
 | `cubewerx` | geo | [discovery-geoportals-sdi](discovery-geoportals-sdi.md#cubewerx) | [harvest-geoportals](harvest-geoportals.md#cubewerx) | yes |
 | `cwis` | scientific | [discovery-scientific-domain](discovery-scientific-domain.md#cwis) | [harvest-scientific-domain](harvest-scientific-domain.md#cwis) | yes |
 | `cyverse` | scientific | [discovery-scientific-domain](discovery-scientific-domain.md#cyverse) | [harvest-scientific-domain](harvest-scientific-domain.md#cyverse) | — |
-| `d4science` | opendata | [discovery-opendata](discovery-opendata.md#d4science) | [harvest-opendata](harvest-opendata.md#d4science) | — |
+| `d4science` | scientific | [discovery-scientific](discovery-scientific.md#d4science) | [harvest-scientific](harvest-scientific.md#d4science) | — |
 | `dabar` | scientific | [discovery-scientific](discovery-scientific.md#dabar) | [harvest-scientific](harvest-scientific.md#dabar) | yes |
 | `dachs` | scientific | [discovery-scientific-domain](discovery-scientific-domain.md#dachs) | [harvest-scientific-domain](harvest-scientific-domain.md#dachs) | yes |
 | `daiquiri` | scientific | [discovery-scientific-domain](discovery-scientific-domain.md#daiquiri) | [harvest-scientific-domain](harvest-scientific-domain.md#daiquiri) | — |
@@ -141,7 +141,6 @@ Adding a software definition: [software-taxonomy.md](software-taxonomy.md). Agen
 | `datafair` | opendata | [discovery-opendata](discovery-opendata.md#datafair) | [harvest-opendata](harvest-opendata.md#datafair) | yes |
 | `datagovmy` | opendata | [discovery-opendata](discovery-opendata.md#datagovmy) | [harvest-opendata](harvest-opendata.md#datagovmy) | — |
 | `datahubproject` | metadata | [discovery-metadata](discovery-metadata.md#datahubproject) | [harvest-metadata](harvest-metadata.md#datahubproject) | yes |
-| `datainsight` | indicators | [discovery-indicators](discovery-indicators.md#datainsight) | [harvest-indicators](harvest-indicators.md#datainsight) | — |
 | `datalad` | scientific | [discovery-scientific](discovery-scientific.md#datalad) | [harvest-scientific](harvest-scientific.md#datalad) | — |
 | `datalibrary` | geo | [discovery-geoportals-sdi](discovery-geoportals-sdi.md#datalibrary) | [harvest-earthdata](harvest-earthdata.md#datalibrary) | yes |
 | `dataloket` | opendata | [discovery-opendata](discovery-opendata.md#dataloket) | [harvest-opendata](harvest-opendata.md#dataloket) | yes |

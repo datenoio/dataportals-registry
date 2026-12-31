@@ -1148,7 +1148,7 @@ Instrument-data repository. Site: [mytardis.org](https://www.mytardis.org). Docs
 
 ## NYU Data Catalog (`nyudatacatalog`) {#nyudatacatalog}
 
-Open-source institutional dataset catalog (medical-library forks). Source: [NYU-DataCatalog/data-catalog](https://github.com/NYU-DataCatalog/data-catalog).
+Open-source institutional dataset catalog (medical-library forks). Source: [nyuhsl/data-catalog](https://github.com/nyuhsl/data-catalog).
 
 **Signals:** NYU Data Catalog chrome; Drupal/PHP data-catalog listings.
 
@@ -1211,10 +1211,25 @@ Library discovery over catalogs and repositories. Site: [vufind.org](https://vuf
 | Censys | `web.endpoints.http.body: "VuFind"` |
 | FOFA | `body="VuFind"` |
 
+## D4Science (`d4science`) {#d4science}
+
+CNR virtual research environments with a gCube CKAN data-catalogue. Site: [d4science.org](https://www.d4science.org).
+
+**Signals:** `/web/{lab}/data-catalogue`; `gcube-ckan-datacatalog`; D4Science VRE chrome.
+
+**Confirm:** GET the public data-catalogue for that VRE. One catalog per lab catalogue, not the D4Science marketing home.
+
+| Tool | Query |
+|------|-------|
+| Google | `"D4Science" (catalog OR "open data")` OR `inurl:d4science.org/web` |
+| Censys | `web.names: "d4science.org"` |
+| FOFA | `domain="d4science.org"` |
+
 ## Other scientific platforms
 
 | `software.id` | Signals | Typical query |
 |---------------|---------|---------------|
+| `d4science` | see above | |
 | `haplo` | see above | |
 | `worktribe` | see above | |
 | `seek` | see above | |
