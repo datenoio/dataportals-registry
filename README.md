@@ -45,15 +45,15 @@ More patterns: [docs/query-examples.md](docs/query-examples.md). Join keys and c
 
 ### Data exports
 
-Last published snapshot (**v1.28.0**, 2026-12-11: 43,606 catalogs, 790 software, 0 scheduled). Working-tree exports below predate the removal of one software definition from source YAML. `data/software/types.yaml` is the category dictionary and is not a platform. Record-count contract: [docs/exports.md](docs/exports.md#record-counts).
+Last published snapshot (**v1.28.0**, 2026-12-11: 43,606 catalogs, 790 software, 0 scheduled). Working-tree exports below match source YAML. `data/software/types.yaml` is the category dictionary and is not a platform. Record-count contract: [docs/exports.md](docs/exports.md#record-counts).
 
 | File | Contents |
 |------|----------|
 | `data/datasets/catalogs.jsonl.zst` | **43,802** catalog records |
-| `data/datasets/software.jsonl` (+ `.zst`) | **790** software / platform definitions |
+| `data/datasets/software.jsonl` (+ `.zst`) | **789** software / platform definitions |
 | `data/datasets/scheduled.jsonl` (+ `.zst`) | **0** scheduled records |
 | `data/datasets/full.jsonl` (+ `.zst`) | Entities + scheduled (**43,802**) |
-| `data/datasets/full.parquet`, `data/datasets/datasets.duckdb` | Analytics-friendly copies of `full.jsonl` (**43,802** rows; DuckDB `software` table: **790**) |
+| `data/datasets/full.parquet`, `data/datasets/datasets.duckdb` | Analytics-friendly copies of `full.jsonl` (**43,802** rows; DuckDB `software` table: **789**) |
 
 Rebuild from YAML (never hand-edit `data/datasets/`):
 
