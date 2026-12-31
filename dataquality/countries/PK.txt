@@ -1,36 +1,11 @@
 DATA QUALITY REPORT - COUNTRY: PK
 ================================================================================
-Generated: 2026-12-31 10:43:01
+Generated: 2026-12-31 10:59:15
 Country Code: PK
 Total Records with Issues: 14
-Total Issues Found: 34
+Total Issues Found: 31
 
 === ISSUES BY TYPE ===
-
-[COVERAGE_NORMALIZATION]
-Count: 3
-Priority: IMPORTANT
-
-File: PK/PK-BA/indicators/bospndbalochistangovpk.yaml
-Record ID: bospndbalochistangovpk
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'PK', 'name': 'Pakistan'}, 'level': 30, 'subregion': {'id': 'PK-BA', 'name': 'Balochistan'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: PK/PK-GB/indicators/emisgilgitbaltistangovpk.yaml
-Record ID: emisgilgitbaltistangovpk
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'PK', 'name': 'Pakistan'}, 'level': 30, 'subregion': {'id': 'PK-GB', 'name': 'Gilgit-Baltistan'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: PK/PK-PB/indicators/amispk.yaml
-Record ID: amispk
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'PK', 'name': 'Pakistan'}, 'level': 30, 'subregion': {'id': 'PK-PB', 'name': 'Punjab'}}
-Suggested Action: Add macroregion information to coverage location
 
 [MISSING_OWNER_LINK]
 Count: 7
@@ -268,7 +243,6 @@ Suggested Action: Add at least one endpoint because software.id='wordpress' is m
 
 === SUMMARY BY ISSUE TYPE ===
 
-COVERAGE_NORMALIZATION: 3 issues
 MISSING_OWNER_LINK: 7 issues
 MISSING_TAGS: 10 issues
 MISSING_TOPICS: 10 issues
@@ -284,14 +258,6 @@ Issues:
   - MISSING_TAGS: tags
   - MISSING_OWNER_LINK: owner.link
 
-Record ID: bospndbalochistangovpk
-File: PK/PK-BA/indicators/bospndbalochistangovpk.yaml
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS: topics
-  - MISSING_TAGS: tags
-  - COVERAGE_NORMALIZATION: coverage[0].location.macroregion
-
 Record ID: sedgobpk
 File: PK/PK-BA/opendata/sedgobpk.yaml
 Issue Count: 3
@@ -299,14 +265,6 @@ Issues:
   - MISSING_TOPICS: topics
   - MISSING_TAGS: tags
   - MISSING_OWNER_LINK: owner.link
-
-Record ID: emisgilgitbaltistangovpk
-File: PK/PK-GB/indicators/emisgilgitbaltistangovpk.yaml
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS: topics
-  - MISSING_TAGS: tags
-  - COVERAGE_NORMALIZATION: coverage[0].location.macroregion
 
 Record ID: sdgsupportunitkpgovpk
 File: PK/PK-KP/indicators/sdgsupportunitkpgovpk.yaml
@@ -323,14 +281,6 @@ Issues:
   - MISSING_TOPICS: topics
   - MISSING_TAGS: tags
   - MISSING_OWNER_LINK: owner.link
-
-Record ID: amispk
-File: PK/PK-PB/indicators/amispk.yaml
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS: topics
-  - MISSING_TAGS: tags
-  - COVERAGE_NORMALIZATION: coverage[0].location.macroregion
 
 Record ID: pdmapunjabgovpk
 File: PK/PK-PB/indicators/pdmapunjabgovpk.yaml

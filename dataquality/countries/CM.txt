@@ -1,22 +1,11 @@
 DATA QUALITY REPORT - COUNTRY: CM
 ================================================================================
-Generated: 2026-12-31 10:43:02
+Generated: 2026-12-31 10:59:15
 Country Code: CM
 Total Records with Issues: 1
-Total Issues Found: 4
+Total Issues Found: 2
 
 === ISSUES BY TYPE ===
-
-[COVERAGE_NORMALIZATION]
-Count: 1
-Priority: IMPORTANT
-
-File: CM/Federal/other/cameroontradeportalcm.yaml
-Record ID: cameroontradeportalcm
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'CM', 'name': 'Cameroon'}, 'level': 20}
-Suggested Action: Add macroregion information to coverage location
 
 [MISSING_TAGS]
 Count: 1
@@ -40,32 +29,8 @@ Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-[OWNER_LEVEL_MISSING]
-Count: 1
-Priority: IMPORTANT
-
-File: CM/Federal/other/cameroontradeportalcm.yaml
-Record ID: cameroontradeportalcm
-Issue: OWNER_LEVEL_MISSING
-Field: owner.location.level
-Current Value: {'owner_type': 'Central government', 'level': None}
-Suggested Action: Set owner.location.level to 20 for a national government owner, or 10 when the owner is supranational.
-
 
 === SUMMARY BY ISSUE TYPE ===
 
-COVERAGE_NORMALIZATION: 1 issue
 MISSING_TAGS: 1 issue
 MISSING_TOPICS: 1 issue
-OWNER_LEVEL_MISSING: 1 issue
-
-=== RECORDS WITH MULTIPLE ISSUES (3+) ===
-
-Record ID: cameroontradeportalcm
-File: CM/Federal/other/cameroontradeportalcm.yaml
-Issue Count: 4
-Issues:
-  - MISSING_TOPICS: topics
-  - MISSING_TAGS: tags
-  - COVERAGE_NORMALIZATION: coverage[0].location.macroregion
-  - OWNER_LEVEL_MISSING: owner.location.level

@@ -1,36 +1,11 @@
 DATA QUALITY REPORT - COUNTRY: NG
 ================================================================================
-Generated: 2026-12-31 10:43:02
+Generated: 2026-12-31 10:59:15
 Country Code: NG
 Total Records with Issues: 5
-Total Issues Found: 15
+Total Issues Found: 12
 
 === ISSUES BY TYPE ===
-
-[COVERAGE_NORMALIZATION]
-Count: 3
-Priority: IMPORTANT
-
-File: NG/Federal/indicators/msdatfmohconnectgovng.yaml
-Record ID: msdatfmohconnectgovng
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'NG', 'name': 'Nigeria'}, 'level': 20}
-Suggested Action: Add macroregion information to coverage location
-
-File: NG/Federal/indicators/ndicdatabankorg.yaml
-Record ID: ndicdatabankorg
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'NG', 'name': 'Nigeria'}, 'level': 20}
-Suggested Action: Add macroregion information to coverage location
-
-File: NG/Federal/indicators/nigeriafoodpricetrackingng.yaml
-Record ID: nigeriafoodpricetrackingng
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'NG', 'name': 'Nigeria'}, 'level': 20}
-Suggested Action: Add macroregion information to coverage location
 
 [MISSING_DESCRIPTION]
 Count: 1
@@ -135,7 +110,6 @@ Suggested Action: Add relevant topics based on catalog_type and description
 
 === SUMMARY BY ISSUE TYPE ===
 
-COVERAGE_NORMALIZATION: 3 issues
 MISSING_DESCRIPTION: 1 issue
 MISSING_OWNER_LINK: 1 issue
 MISSING_TAGS: 5 issues
@@ -150,30 +124,6 @@ Issues:
   - MISSING_TOPICS: topics
   - MISSING_TAGS: tags
   - MISSING_DESCRIPTION: description
-
-Record ID: msdatfmohconnectgovng
-File: NG/Federal/indicators/msdatfmohconnectgovng.yaml
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS: topics
-  - MISSING_TAGS: tags
-  - COVERAGE_NORMALIZATION: coverage[0].location.macroregion
-
-Record ID: ndicdatabankorg
-File: NG/Federal/indicators/ndicdatabankorg.yaml
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS: topics
-  - MISSING_TAGS: tags
-  - COVERAGE_NORMALIZATION: coverage[0].location.macroregion
-
-Record ID: nigeriafoodpricetrackingng
-File: NG/Federal/indicators/nigeriafoodpricetrackingng.yaml
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS: topics
-  - MISSING_TAGS: tags
-  - COVERAGE_NORMALIZATION: coverage[0].location.macroregion
 
 Record ID: nccgovng
 File: NG/Federal/indicators/nccgovng.yaml

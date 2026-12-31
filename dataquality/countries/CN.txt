@@ -1,43 +1,11 @@
 DATA QUALITY REPORT - COUNTRY: CN
 ================================================================================
-Generated: 2026-12-31 10:43:02
+Generated: 2026-12-31 10:59:15
 Country Code: CN
 Total Records with Issues: 9
-Total Issues Found: 18
+Total Issues Found: 14
 
 === ISSUES BY TYPE ===
-
-[COVERAGE_NORMALIZATION]
-Count: 4
-Priority: IMPORTANT
-
-File: CN/CN-CQ/indicators/datatjjcqgovcn.yaml
-Record ID: datatjjcqgovcn
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'CN', 'name': 'China'}, 'level': 30, 'subregion': {'id': 'CN-CQ', 'name': 'Chongqing Shi'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: CN/CN-NX/indicators/datatjnxgovcn.yaml
-Record ID: datatjnxgovcn
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'CN', 'name': 'China'}, 'level': 30, 'subregion': {'id': 'CN-NX', 'name': 'Ningxia Huizu Zizhiqu'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: CN/CN-GX/indicators/gxsjtjjgxzfgovcn.yaml
-Record ID: gxsjtjjgxzfgovcn
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'CN', 'name': 'China'}, 'level': 30, 'subregion': {'id': 'CN-GX', 'name': 'Guangxi Zhuangzu Zizhiqu'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: CN/CN-HB/indicators/tjjhubeigovcn.yaml
-Record ID: tjjhubeigovcn
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'CN', 'name': 'China'}, 'level': 30, 'subregion': {'id': 'CN-HB', 'name': 'Hubei Sheng'}}
-Suggested Action: Add macroregion information to coverage location
 
 [MISSING_TAGS]
 Count: 5
@@ -156,42 +124,7 @@ Suggested Action: Add at least one endpoint because software.id='tripal' is mark
 
 === SUMMARY BY ISSUE TYPE ===
 
-COVERAGE_NORMALIZATION: 4 issues
 MISSING_TAGS: 5 issues
 MISSING_TOPICS: 5 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL: 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_TRIPAL: 3 issues
-
-=== RECORDS WITH MULTIPLE ISSUES (3+) ===
-
-Record ID: datatjjcqgovcn
-File: CN/CN-CQ/indicators/datatjjcqgovcn.yaml
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS: topics
-  - MISSING_TAGS: tags
-  - COVERAGE_NORMALIZATION: coverage[0].location.macroregion
-
-Record ID: datatjnxgovcn
-File: CN/CN-NX/indicators/datatjnxgovcn.yaml
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS: topics
-  - MISSING_TAGS: tags
-  - COVERAGE_NORMALIZATION: coverage[0].location.macroregion
-
-Record ID: gxsjtjjgxzfgovcn
-File: CN/CN-GX/indicators/gxsjtjjgxzfgovcn.yaml
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS: topics
-  - MISSING_TAGS: tags
-  - COVERAGE_NORMALIZATION: coverage[0].location.macroregion
-
-Record ID: tjjhubeigovcn
-File: CN/CN-HB/indicators/tjjhubeigovcn.yaml
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS: topics
-  - MISSING_TAGS: tags
-  - COVERAGE_NORMALIZATION: coverage[0].location.macroregion

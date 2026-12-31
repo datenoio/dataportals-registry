@@ -1,251 +1,11 @@
 DATA QUALITY ANALYSIS REPORT
 ================================================================================
-Generated: 2026-12-31 10:43:01
+Generated: 2026-12-31 10:59:15
 Total Records Analyzed: 43802
-Total Issues Found: 898
-Records with Issues: 524
+Total Issues Found: 868
+Records with Issues: 520
 
 === ISSUES BY TYPE ===
-
-[API_STATUS_MISMATCH]
-Count: 4
-Priority: IMPORTANT
-
-File: GR/Federal/geo/airspacenoagr.yaml
-Record ID: airspacenoagr
-Country: GR
-Issue: API_STATUS_MISMATCH
-Field: api
-Current Value: api=False, endpoints=1
-Suggested Action: Set api=True since endpoints are present, or remove endpoints
-
-File: KR/Federal/geo/eiaresearchkeirekr.yaml
-Record ID: eiaresearchkeirekr
-Country: KR
-Issue: API_STATUS_MISMATCH
-Field: api
-Current Value: api=False, endpoints=4
-Suggested Action: Set api=True since endpoints are present, or remove endpoints
-
-File: MK/Federal/geo/mapcukgovmk.yaml
-Record ID: mapcukgovmk
-Country: MK
-Issue: API_STATUS_MISMATCH
-Field: api
-Current Value: api=False, endpoints=4
-Suggested Action: Set api=True since endpoints are present, or remove endpoints
-
-File: HN/Federal/geo/territoriosenriesgounaheduhn.yaml
-Record ID: territoriosenriesgounaheduhn
-Country: HN
-Issue: API_STATUS_MISMATCH
-Field: api
-Current Value: api=False, endpoints=4
-Suggested Action: Set api=True since endpoints are present, or remove endpoints
-
-[COVERAGE_NORMALIZATION]
-Count: 25
-Priority: IMPORTANT
-
-File: PK/PK-BA/indicators/bospndbalochistangovpk.yaml
-Record ID: bospndbalochistangovpk
-Country: PK
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'PK', 'name': 'Pakistan'}, 'level': 30, 'subregion': {'id': 'PK-BA', 'name': 'Balochistan'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: PK/PK-GB/indicators/emisgilgitbaltistangovpk.yaml
-Record ID: emisgilgitbaltistangovpk
-Country: PK
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'PK', 'name': 'Pakistan'}, 'level': 30, 'subregion': {'id': 'PK-GB', 'name': 'Gilgit-Baltistan'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: PK/PK-PB/indicators/amispk.yaml
-Record ID: amispk
-Country: PK
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'PK', 'name': 'Pakistan'}, 'level': 30, 'subregion': {'id': 'PK-PB', 'name': 'Punjab'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: NG/Federal/indicators/msdatfmohconnectgovng.yaml
-Record ID: msdatfmohconnectgovng
-Country: NG
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'NG', 'name': 'Nigeria'}, 'level': 20}
-Suggested Action: Add macroregion information to coverage location
-
-File: NG/Federal/indicators/ndicdatabankorg.yaml
-Record ID: ndicdatabankorg
-Country: NG
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'NG', 'name': 'Nigeria'}, 'level': 20}
-Suggested Action: Add macroregion information to coverage location
-
-File: NG/Federal/indicators/nigeriafoodpricetrackingng.yaml
-Record ID: nigeriafoodpricetrackingng
-Country: NG
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'NG', 'name': 'Nigeria'}, 'level': 20}
-Suggested Action: Add macroregion information to coverage location
-
-File: CN/CN-CQ/indicators/datatjjcqgovcn.yaml
-Record ID: datatjjcqgovcn
-Country: CN
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'CN', 'name': 'China'}, 'level': 30, 'subregion': {'id': 'CN-CQ', 'name': 'Chongqing Shi'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: CN/CN-NX/indicators/datatjnxgovcn.yaml
-Record ID: datatjnxgovcn
-Country: CN
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'CN', 'name': 'China'}, 'level': 30, 'subregion': {'id': 'CN-NX', 'name': 'Ningxia Huizu Zizhiqu'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: CN/CN-GX/indicators/gxsjtjjgxzfgovcn.yaml
-Record ID: gxsjtjjgxzfgovcn
-Country: CN
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'CN', 'name': 'China'}, 'level': 30, 'subregion': {'id': 'CN-GX', 'name': 'Guangxi Zhuangzu Zizhiqu'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: CN/CN-HB/indicators/tjjhubeigovcn.yaml
-Record ID: tjjhubeigovcn
-Country: CN
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'CN', 'name': 'China'}, 'level': 30, 'subregion': {'id': 'CN-HB', 'name': 'Hubei Sheng'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: DE/DE-MV/indicators/rathausrostockdestadtbereichskatalog.yaml
-Record ID: rathausrostockdestadtbereichskatalog
-Country: DE
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'DE', 'name': 'Germany'}, 'level': 30, 'subregion': {'id': 'DE-MV', 'name': 'Mecklenburg-Vorpommern'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: DE/DE-NW/indicators/datenatlaskreissoestde.yaml
-Record ID: datenatlaskreissoestde
-Country: DE
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'DE', 'name': 'Germany'}, 'level': 30, 'subregion': {'id': 'DE-NW', 'name': 'Nordrhein-Westfalen'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: DE/DE-NW/indicators/www2bonndestrukturdatenatlas.yaml
-Record ID: www2bonndestrukturdatenatlas
-Country: DE
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'DE', 'name': 'Germany'}, 'level': 30, 'subregion': {'id': 'DE-NW', 'name': 'Nordrhein-Westfalen'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: DE/DE-NW/indicators/wwwduesseldorfdewohnquartiere.yaml
-Record ID: wwwduesseldorfdewohnquartiere
-Country: DE
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'DE', 'name': 'Germany'}, 'level': 30, 'subregion': {'id': 'DE-NW', 'name': 'Nordrhein-Westfalen'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: DE/DE-HH/indicators/wwwstatistiknorddemetropolregion.yaml
-Record ID: wwwstatistiknorddemetropolregion
-Country: DE
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'DE', 'name': 'Germany'}, 'level': 30, 'subregion': {'id': 'DE-HH', 'name': 'Hamburg'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: DE/DE-SN/indicators/wwwdresdendeauskunftatlas.yaml
-Record ID: wwwdresdendeauskunftatlas
-Country: DE
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'DE', 'name': 'Germany'}, 'level': 30, 'subregion': {'id': 'DE-SN', 'name': 'Sachsen'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: DE/DE-SH/indicators/serviceschleswigflensburgdesozialbericht.yaml
-Record ID: serviceschleswigflensburgdesozialbericht
-Country: DE
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'DE', 'name': 'Germany'}, 'level': 30, 'subregion': {'id': 'DE-SH', 'name': 'Schleswig-Holstein'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: DE/DE-BY/indicators/mstatistikmuenchendeindikatorenatlas.yaml
-Record ID: mstatistikmuenchendeindikatorenatlas
-Country: DE
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'DE', 'name': 'Germany'}, 'level': 30, 'subregion': {'id': 'DE-BY', 'name': 'Bayern'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: DE/DE-BY/indicators/onlineservice2nuernbergdebezirksatlas.yaml
-Record ID: onlineservice2nuernbergdebezirksatlas
-Country: DE
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'DE', 'name': 'Germany'}, 'level': 30, 'subregion': {'id': 'DE-BY', 'name': 'Bayern'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: DE/DE-BY/indicators/mstatistikmuenchendemonatszahlenmonitoring.yaml
-Record ID: mstatistikmuenchendemonatszahlenmonitoring
-Country: DE
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'DE', 'name': 'Germany'}, 'level': 30, 'subregion': {'id': 'DE-BY', 'name': 'Bayern'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: DE/DE-HE/indicators/statistikportalfrankfurtde.yaml
-Record ID: statistikportalfrankfurtde
-Country: DE
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'DE', 'name': 'Germany'}, 'level': 30, 'subregion': {'id': 'DE-HE', 'name': 'Hessen'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: DE/DE-HE/indicators/statistikportalfrankfurtdegrossstaedte.yaml
-Record ID: statistikportalfrankfurtdegrossstaedte
-Country: DE
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'DE', 'name': 'Germany'}, 'level': 30, 'subregion': {'id': 'DE-HE', 'name': 'Hessen'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: DE/DE-BW/indicators/ibbwbwdedatenatlas.yaml
-Record ID: ibbwbwdedatenatlas
-Country: DE
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'DE', 'name': 'Germany'}, 'level': 30, 'subregion': {'id': 'DE-BW', 'name': 'Baden-Württemberg'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: DE/DE-NI/indicators/informiertosnabrueckdekosmos.yaml
-Record ID: informiertosnabrueckdekosmos
-Country: DE
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'DE', 'name': 'Germany'}, 'level': 30, 'subregion': {'id': 'DE-NI', 'name': 'Niedersachsen'}}
-Suggested Action: Add macroregion information to coverage location
-
-File: CM/Federal/other/cameroontradeportalcm.yaml
-Record ID: cameroontradeportalcm
-Country: CM
-Issue: COVERAGE_NORMALIZATION
-Field: coverage[0].location.macroregion
-Current Value: {'country': {'id': 'CM', 'name': 'Cameroon'}, 'level': 20}
-Suggested Action: Add macroregion information to coverage location
 
 [IS_NATIONAL_AGENCY_OR_TOPIC]
 Count: 14
@@ -1740,18 +1500,6 @@ Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
 ... and 201 more records with this issue
-
-[OWNER_LEVEL_MISSING]
-Count: 1
-Priority: IMPORTANT
-
-File: CM/Federal/other/cameroontradeportalcm.yaml
-Record ID: cameroontradeportalcm
-Country: CM
-Issue: OWNER_LEVEL_MISSING
-Field: owner.location.level
-Current Value: {'owner_type': 'Central government', 'level': None}
-Suggested Action: Set owner.location.level to 20 for a national government owner, or 10 when the owner is supranational.
 
 [PLACEHOLDER_TITLE]
 Count: 16
@@ -3780,15 +3528,12 @@ Suggested Action: Tag is too short (less than 3 characters), consider removing o
 
 === SUMMARY BY ISSUE TYPE ===
 
-API_STATUS_MISMATCH (IMPORTANT): 4 issues
-COVERAGE_NORMALIZATION (IMPORTANT): 25 issues
 IS_NATIONAL_AGENCY_OR_TOPIC (MEDIUM): 14 issues
 MISSING_DESCRIPTION (MEDIUM): 2 issues
 MISSING_OWNER_LINK (LOW): 74 issues
 MISSING_RIGHTS (LOW): 17 issues
 MISSING_TAGS (LOW): 245 issues
 MISSING_TOPICS (LOW): 251 issues
-OWNER_LEVEL_MISSING (IMPORTANT): 1 issue
 PLACEHOLDER_TITLE (MEDIUM): 16 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISHUB (MEDIUM): 8 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISSERVER (MEDIUM): 3 issues
@@ -3831,7 +3576,6 @@ TAG_HYGIENE (MEDIUM): 1 issue
 
 === SUMMARY BY PRIORITY ===
 
-IMPORTANT: 30 issues
 MEDIUM: 281 issues
 LOW: 587 issues
 
@@ -3888,16 +3632,6 @@ Issues:
   - SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PXWEB (MEDIUM): endpoints
   - MISSING_OWNER_LINK (LOW): owner.link
 
-Record ID: cameroontradeportalcm
-File: CM/Federal/other/cameroontradeportalcm.yaml
-Country: CM
-Issue Count: 4
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-  - OWNER_LEVEL_MISSING (IMPORTANT): owner.location.level
-
 Record ID: bemissedgobpk
 File: PK/PK-BA/indicators/bemissedgobpk.yaml
 Country: PK
@@ -3907,15 +3641,6 @@ Issues:
   - MISSING_TAGS (LOW): tags
   - MISSING_OWNER_LINK (LOW): owner.link
 
-Record ID: bospndbalochistangovpk
-File: PK/PK-BA/indicators/bospndbalochistangovpk.yaml
-Country: PK
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
 Record ID: sedgobpk
 File: PK/PK-BA/opendata/sedgobpk.yaml
 Country: PK
@@ -3924,15 +3649,6 @@ Issues:
   - MISSING_TOPICS (LOW): topics
   - MISSING_TAGS (LOW): tags
   - MISSING_OWNER_LINK (LOW): owner.link
-
-Record ID: emisgilgitbaltistangovpk
-File: PK/PK-GB/indicators/emisgilgitbaltistangovpk.yaml
-Country: PK
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
 
 Record ID: sdgsupportunitkpgovpk
 File: PK/PK-KP/indicators/sdgsupportunitkpgovpk.yaml
@@ -3951,15 +3667,6 @@ Issues:
   - MISSING_TOPICS (LOW): topics
   - MISSING_TAGS (LOW): tags
   - MISSING_OWNER_LINK (LOW): owner.link
-
-Record ID: amispk
-File: PK/PK-PB/indicators/amispk.yaml
-Country: PK
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
 
 Record ID: pdmapunjabgovpk
 File: PK/PK-PB/indicators/pdmapunjabgovpk.yaml
@@ -4015,33 +3722,6 @@ Issues:
   - MISSING_TAGS (LOW): tags
   - MISSING_DESCRIPTION (MEDIUM): description
 
-Record ID: msdatfmohconnectgovng
-File: NG/Federal/indicators/msdatfmohconnectgovng.yaml
-Country: NG
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: ndicdatabankorg
-File: NG/Federal/indicators/ndicdatabankorg.yaml
-Country: NG
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: nigeriafoodpricetrackingng
-File: NG/Federal/indicators/nigeriafoodpricetrackingng.yaml
-Country: NG
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
 Record ID: nccgovng
 File: NG/Federal/indicators/nccgovng.yaml
 Country: NG
@@ -4050,42 +3730,6 @@ Issues:
   - MISSING_TOPICS (LOW): topics
   - MISSING_TAGS (LOW): tags
   - MISSING_OWNER_LINK (LOW): owner.link
-
-Record ID: datatjjcqgovcn
-File: CN/CN-CQ/indicators/datatjjcqgovcn.yaml
-Country: CN
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: datatjnxgovcn
-File: CN/CN-NX/indicators/datatjnxgovcn.yaml
-Country: CN
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: gxsjtjjgxzfgovcn
-File: CN/CN-GX/indicators/gxsjtjjgxzfgovcn.yaml
-Country: CN
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: tjjhubeigovcn
-File: CN/CN-HB/indicators/tjjhubeigovcn.yaml
-Country: CN
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
 
 Record ID: baeswbgovin
 File: IN/IN-WB/indicators/baeswbgovin.yaml
@@ -4573,132 +4217,6 @@ Issues:
   - MISSING_TAGS (LOW): tags
   - MISSING_OWNER_LINK (LOW): owner.link
 
-Record ID: rathausrostockdestadtbereichskatalog
-File: DE/DE-MV/indicators/rathausrostockdestadtbereichskatalog.yaml
-Country: DE
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: datenatlaskreissoestde
-File: DE/DE-NW/indicators/datenatlaskreissoestde.yaml
-Country: DE
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: www2bonndestrukturdatenatlas
-File: DE/DE-NW/indicators/www2bonndestrukturdatenatlas.yaml
-Country: DE
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: wwwduesseldorfdewohnquartiere
-File: DE/DE-NW/indicators/wwwduesseldorfdewohnquartiere.yaml
-Country: DE
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: wwwstatistiknorddemetropolregion
-File: DE/DE-HH/indicators/wwwstatistiknorddemetropolregion.yaml
-Country: DE
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: wwwdresdendeauskunftatlas
-File: DE/DE-SN/indicators/wwwdresdendeauskunftatlas.yaml
-Country: DE
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: serviceschleswigflensburgdesozialbericht
-File: DE/DE-SH/indicators/serviceschleswigflensburgdesozialbericht.yaml
-Country: DE
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: mstatistikmuenchendeindikatorenatlas
-File: DE/DE-BY/indicators/mstatistikmuenchendeindikatorenatlas.yaml
-Country: DE
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: onlineservice2nuernbergdebezirksatlas
-File: DE/DE-BY/indicators/onlineservice2nuernbergdebezirksatlas.yaml
-Country: DE
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: mstatistikmuenchendemonatszahlenmonitoring
-File: DE/DE-BY/indicators/mstatistikmuenchendemonatszahlenmonitoring.yaml
-Country: DE
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: statistikportalfrankfurtde
-File: DE/DE-HE/indicators/statistikportalfrankfurtde.yaml
-Country: DE
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: statistikportalfrankfurtdegrossstaedte
-File: DE/DE-HE/indicators/statistikportalfrankfurtdegrossstaedte.yaml
-Country: DE
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: ibbwbwdedatenatlas
-File: DE/DE-BW/indicators/ibbwbwdedatenatlas.yaml
-Country: DE
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
-Record ID: informiertosnabrueckdekosmos
-File: DE/DE-NI/indicators/informiertosnabrueckdekosmos.yaml
-Country: DE
-Issue Count: 3
-Issues:
-  - MISSING_TOPICS (LOW): topics
-  - MISSING_TAGS (LOW): tags
-  - COVERAGE_NORMALIZATION (IMPORTANT): coverage[0].location.macroregion
-
 Record ID: odlinfobfsde
 File: DE/Federal/indicators/odlinfobfsde.yaml
 Country: DE
@@ -4743,3 +4261,75 @@ Issues:
   - MISSING_TOPICS (LOW): topics
   - MISSING_TAGS (LOW): tags
   - MISSING_OWNER_LINK (LOW): owner.link
+
+Record ID: painelticceticbr
+File: BR/Federal/indicators/painelticceticbr.yaml
+Country: BR
+Issue Count: 3
+Issues:
+  - MISSING_TOPICS (LOW): topics
+  - MISSING_TAGS (LOW): tags
+  - MISSING_OWNER_LINK (LOW): owner.link
+
+Record ID: observatoireemploioccitaniefr
+File: FR/FR-OCC/indicators/observatoireemploioccitaniefr.yaml
+Country: FR
+Issue Count: 3
+Issues:
+  - MISSING_TOPICS (LOW): topics
+  - MISSING_TAGS (LOW): tags
+  - SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL (MEDIUM): endpoints
+
+Record ID: observatoireemploinouvelleaquitainefr
+File: FR/FR-NAQ/indicators/observatoireemploinouvelleaquitainefr.yaml
+Country: FR
+Issue Count: 3
+Issues:
+  - MISSING_TOPICS (LOW): topics
+  - MISSING_TAGS (LOW): tags
+  - SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL (MEDIUM): endpoints
+
+Record ID: observatoireemploiiledefrancefr
+File: FR/FR-IDF/indicators/observatoireemploiiledefrancefr.yaml
+Country: FR
+Issue Count: 3
+Issues:
+  - MISSING_TOPICS (LOW): topics
+  - MISSING_TAGS (LOW): tags
+  - SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL (MEDIUM): endpoints
+
+Record ID: observatoirenumeriquegouvfr
+File: FR/Federal/indicators/observatoirenumeriquegouvfr.yaml
+Country: FR
+Issue Count: 3
+Issues:
+  - MISSING_TOPICS (LOW): topics
+  - MISSING_TAGS (LOW): tags
+  - MISSING_OWNER_LINK (LOW): owner.link
+
+Record ID: onisrsecuriteroutieregouvfr
+File: FR/Federal/indicators/onisrsecuriteroutieregouvfr.yaml
+Country: FR
+Issue Count: 3
+Issues:
+  - MISSING_TOPICS (LOW): topics
+  - MISSING_TAGS (LOW): tags
+  - SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL (MEDIUM): endpoints
+
+Record ID: wwwdataestures
+File: ES/Federal/indicators/wwwdataestures.yaml
+Country: ES
+Issue Count: 3
+Issues:
+  - MISSING_TOPICS (LOW): topics
+  - MISSING_TAGS (LOW): tags
+  - SOFTWARE_EXPECTED_ENDPOINTS_MISSING_WORDPRESS (MEDIUM): endpoints
+
+Record ID: otletransportesgobes
+File: ES/Federal/indicators/otletransportesgobes.yaml
+Country: ES
+Issue Count: 3
+Issues:
+  - MISSING_TOPICS (LOW): topics
+  - MISSING_TAGS (LOW): tags
+  - SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL (MEDIUM): endpoints
