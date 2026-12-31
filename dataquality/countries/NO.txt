@@ -1,9 +1,9 @@
 DATA QUALITY REPORT - COUNTRY: NO
 ================================================================================
-Generated: 2026-12-10 23:08:28
+Generated: 2026-12-31 10:43:02
 Country Code: NO
-Total Records with Issues: 2
-Total Issues Found: 3
+Total Records with Issues: 7
+Total Issues Found: 13
 
 === ISSUES BY TYPE ===
 
@@ -29,6 +29,84 @@ Field: rights
 Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'unknown', 'tos_url': None}
 Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
 
+[MISSING_TAGS]
+Count: 5
+Priority: LOW
+
+File: NO/NO-50/indicators/trondelagitallno.yaml
+Record ID: trondelagitallno
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NO/Federal/indicators/bufdirbarnefattigdommonitor.yaml
+Record ID: bufdirbarnefattigdommonitor
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NO/Federal/indicators/bufdirbarnevernmonitor.yaml
+Record ID: bufdirbarnevernmonitor
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NO/Federal/indicators/analysebrettetudirno.yaml
+Record ID: analysebrettetudirno
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NO/Federal/indicators/statistikkhusbankennno.yaml
+Record ID: statistikkhusbankennno
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+[MISSING_TOPICS]
+Count: 5
+Priority: LOW
+
+File: NO/NO-50/indicators/trondelagitallno.yaml
+Record ID: trondelagitallno
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NO/Federal/indicators/bufdirbarnefattigdommonitor.yaml
+Record ID: bufdirbarnefattigdommonitor
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NO/Federal/indicators/bufdirbarnevernmonitor.yaml
+Record ID: bufdirbarnevernmonitor
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NO/Federal/indicators/analysebrettetudirno.yaml
+Record ID: analysebrettetudirno
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NO/Federal/indicators/statistikkhusbankennno.yaml
+Record ID: statistikkhusbankennno
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GBIFPLATFORM]
 Count: 1
 Priority: MEDIUM
@@ -45,4 +123,6 @@ Suggested Action: Add at least one endpoint because software.id='gbifplatform' i
 
 IS_NATIONAL_AGENCY_OR_TOPIC: 1 issue
 MISSING_RIGHTS: 1 issue
+MISSING_TAGS: 5 issues
+MISSING_TOPICS: 5 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GBIFPLATFORM: 1 issue

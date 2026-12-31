@@ -1,9 +1,9 @@
 DATA QUALITY REPORT - RULE: MISSING_RIGHTS
 ================================================================================
-Generated: 2026-12-10 23:08:28
+Generated: 2026-12-31 10:43:02
 Issue Type: MISSING_RIGHTS
 Priority: LOW
-Total Issues Found: 22
+Total Issues Found: 17
 
 === SUMMARY BY COUNTRY ===
 
@@ -17,23 +17,16 @@ CO: 1 issue
 CR: 1 issue
 EE: 1 issue
 FI: 1 issue
-IQ: 1 issue
 IR: 1 issue
 IT: 1 issue
-JP: 1 issue
-KE: 1 issue
 KZ: 1 issue
 NO: 1 issue
 NZ: 1 issue
-RU: 1 issue
 TN: 1 issue
-UZ: 1 issue
 VE: 1 issue
 
 === SUMMARY BY RECORD ===
 
-dataegovuz: 1 issue
-opendatagoke: 1 issue
 cataloguedatagovtnz: 1 issue
 datanorgeno: 1 issue
 opendatagoval: 1 issue
@@ -44,34 +37,15 @@ datosgocr: 1 issue
 datagovco: 1 issue
 datigovit: 1 issue
 opencanadaca: 1 issue
-datagovru: 1 issue
 datosgobve: 1 issue
 datosgobbo: 1 issue
 datagovbt: 1 issue
 dataegovkz: 1 issue
 datagvat: 1 issue
 avoindatafi: 1 issue
-nogpgoviq: 1 issue
-dataegogovjp: 1 issue
 datagovtn: 1 issue
 
 === ISSUES ===
-
-File: UZ/Federal/opendata/dataegovuz.yaml
-Record ID: dataegovuz
-Country: UZ
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {"license_id": null, "license_name": null, "license_url": null, "privacy_policy_url": null, "rights_type": "unknown", "tos_url": null}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
-
-File: KE/Federal/opendata/opendatagoke.yaml
-Record ID: opendatagoke
-Country: KE
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {"license_id": null, "license_name": null, "license_url": null, "privacy_policy_url": null, "rights_type": "unknown", "tos_url": null}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
 
 File: NZ/Federal/opendata/cataloguedatagovtnz.yaml
 Record ID: cataloguedatagovtnz
@@ -153,14 +127,6 @@ Field: rights
 Current Value: {"license_id": null, "license_name": null, "license_url": null, "privacy_policy_url": null, "rights_type": "granular", "tos_url": null}
 Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
 
-File: RU/Federal/opendata/datagovru.yaml
-Record ID: datagovru
-Country: RU
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {"license_id": null, "license_name": null, "license_url": null, "privacy_policy_url": null, "rights_type": "unknown", "tos_url": null}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
-
 File: VE/Federal/opendata/datosgobve.yaml
 Record ID: datosgobve
 Country: VE
@@ -207,22 +173,6 @@ Country: FI
 Issue: MISSING_RIGHTS
 Field: rights
 Current Value: {"license_id": null, "license_name": null, "license_url": null, "privacy_policy_url": null, "rights_type": "granular", "tos_url": null}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
-
-File: IQ/Federal/opendata/nogpgoviq.yaml
-Record ID: nogpgoviq
-Country: IQ
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {"license_id": null, "license_name": null, "license_url": null, "privacy_policy_url": null, "rights_type": "global", "tos_url": "https://nogp.gov.iq/POLICIES.aspx"}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
-
-File: JP/Federal/opendata/dataegogovjp.yaml
-Record ID: dataegogovjp
-Country: JP
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {"license_id": null, "license_name": null, "license_url": null, "privacy_policy_url": null, "rights_type": "unknown", "tos_url": null}
 Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
 
 File: TN/Federal/opendata/datagovtn.yaml

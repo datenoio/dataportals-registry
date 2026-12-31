@@ -1,9 +1,9 @@
 DATA QUALITY REPORT - COUNTRY: ES
 ================================================================================
-Generated: 2026-12-10 23:08:28
+Generated: 2026-12-31 10:43:02
 Country Code: ES
-Total Records with Issues: 29
-Total Issues Found: 41
+Total Records with Issues: 30
+Total Issues Found: 42
 
 === ISSUES BY TYPE ===
 
@@ -216,8 +216,15 @@ Current Value: {'software_id': 'ckan', 'has_api': 'Yes', 'endpoints_count': 0}
 Suggested Action: Add at least one endpoint because software.id='ckan' is marked as API-capable in software definitions
 
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL]
-Count: 9
+Count: 10
 Priority: MEDIUM
+
+File: ES/ES-CM/opendata/datosabiertoscastillalamanchaes.yaml
+Record ID: datosabiertoscastillalamanchaes
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL
+Field: endpoints
+Current Value: {'software_id': 'drupal', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='drupal' is marked as API-capable in software definitions
 
 File: ES/ES-CL/opendata/datospfcyles.yaml
 Record ID: datospfcyles
@@ -324,7 +331,7 @@ Suggested Action: Add at least one endpoint because software.id='wordpress' is m
 MISSING_TAGS: 10 issues
 MISSING_TOPICS: 10 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_CKAN: 8 issues
-SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL: 9 issues
+SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL: 10 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_INVENIO: 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_WORDPRESS: 3 issues
 

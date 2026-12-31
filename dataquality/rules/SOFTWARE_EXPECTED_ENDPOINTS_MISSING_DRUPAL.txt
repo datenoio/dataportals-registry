@@ -1,9 +1,9 @@
 DATA QUALITY REPORT - RULE: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL
 ================================================================================
-Generated: 2026-12-10 23:08:28
+Generated: 2026-12-31 10:43:02
 Issue Type: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL
 Priority: MEDIUM
-Total Issues Found: 78
+Total Issues Found: 79
 
 Rule: Identifies records using software.id='drupal' (API-capable per software definitions) that have no endpoints listed. Add at least one API endpoint for discovery and integration.
 
@@ -16,7 +16,7 @@ CA: 2 issues
 CN: 1 issue
 DE: 4 issues
 EE: 2 issues
-ES: 9 issues
+ES: 10 issues
 EU: 1 issue
 FR: 7 issues
 IE: 1 issue
@@ -100,6 +100,7 @@ onisrsecuriteroutieregouvfr: 1 issue
 limitesmaritimesgouvfr: 1 issue
 wwwgazelinsermfr: 1 issue
 wwwgeodairfr: 1 issue
+datosabiertoscastillalamanchaes: 1 issue
 datospfcyles: 1 issue
 valledemenaesparticipaciondatosabiertoscatalogoded: 1 issue
 wwwjuntadeandaluciaesindea: 1 issue
@@ -631,6 +632,14 @@ Suggested Action: Add at least one endpoint because software.id='drupal' is mark
 File: FR/Federal/scientific/wwwgeodairfr.yaml
 Record ID: wwwgeodairfr
 Country: FR
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL
+Field: endpoints
+Current Value: {"software_id": "drupal", "has_api": "Yes", "endpoints_count": 0}
+Suggested Action: Add at least one endpoint because software.id='drupal' is marked as API-capable in software definitions
+
+File: ES/ES-CM/opendata/datosabiertoscastillalamanchaes.yaml
+Record ID: datosabiertoscastillalamanchaes
+Country: ES
 Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL
 Field: endpoints
 Current Value: {"software_id": "drupal", "has_api": "Yes", "endpoints_count": 0}

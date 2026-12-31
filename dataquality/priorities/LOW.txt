@@ -1,8 +1,8 @@
 DATA QUALITY REPORT - PRIORITY: LOW
 ================================================================================
-Generated: 2026-12-10 23:08:28
+Generated: 2026-12-31 10:43:02
 Priority Level: LOW
-Total Issues Found: 448
+Total Issues Found: 587
 
 === ISSUES BY TYPE ===
 
@@ -602,23 +602,7 @@ Current Value: None
 Suggested Action: Add owner organization website URL
 
 [MISSING_RIGHTS]
-Count: 22
-
-File: UZ/Federal/opendata/dataegovuz.yaml
-Record ID: dataegovuz
-Country: UZ
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'unknown', 'tos_url': None}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
-
-File: KE/Federal/opendata/opendatagoke.yaml
-Record ID: opendatagoke
-Country: KE
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'unknown', 'tos_url': None}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
+Count: 17
 
 File: NZ/Federal/opendata/cataloguedatagovtnz.yaml
 Record ID: cataloguedatagovtnz
@@ -700,14 +684,6 @@ Field: rights
 Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'granular', 'tos_url': None}
 Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
 
-File: RU/Federal/opendata/datagovru.yaml
-Record ID: datagovru
-Country: RU
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'unknown', 'tos_url': None}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
-
 File: VE/Federal/opendata/datosgobve.yaml
 Record ID: datosgobve
 Country: VE
@@ -756,22 +732,6 @@ Field: rights
 Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'granular', 'tos_url': None}
 Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
 
-File: IQ/Federal/opendata/nogpgoviq.yaml
-Record ID: nogpgoviq
-Country: IQ
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'global', 'tos_url': 'https://nogp.gov.iq/POLICIES.aspx'}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
-
-File: JP/Federal/opendata/dataegogovjp.yaml
-Record ID: dataegogovjp
-Country: JP
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'unknown', 'tos_url': None}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
-
 File: TN/Federal/opendata/datagovtn.yaml
 Record ID: datagovtn
 Country: TN
@@ -781,7 +741,55 @@ Current Value: {'license_id': None, 'license_name': None, 'license_url': None, '
 Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
 
 [MISSING_TAGS]
-Count: 173
+Count: 245
+
+File: SE/SE-N/indicators/regionhallandshinyappsio.yaml
+Record ID: regionhallandshinyappsio
+Country: SE
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: SE/SE-N/indicators/analysregionhallandgithubio.yaml
+Record ID: analysregionhallandgithubio
+Country: SE
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: SE/SE-AB/indicators/wwwfolkhalsokollense.yaml
+Record ID: wwwfolkhalsokollense
+Country: SE
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: SE/Federal/indicators/wwwmise.yaml
+Record ID: wwwmise
+Country: SE
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: SE/Federal/indicators/appskemise.yaml
+Record ID: appskemise
+Country: SE
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: SE/Federal/indicators/segregationsbarometernboverketse.yaml
+Record ID: segregationsbarometernboverketse
+Country: SE
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
 
 File: PK/PK-BA/indicators/bemissedgobpk.yaml
 Record ID: bemissedgobpk
@@ -791,8 +799,24 @@ Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
+File: PK/PK-BA/indicators/bospndbalochistangovpk.yaml
+Record ID: bospndbalochistangovpk
+Country: PK
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
 File: PK/PK-BA/opendata/sedgobpk.yaml
 Record ID: sedgobpk
+Country: PK
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: PK/PK-GB/indicators/emisgilgitbaltistangovpk.yaml
+Record ID: emisgilgitbaltistangovpk
 Country: PK
 Issue: MISSING_TAGS
 Field: tags
@@ -809,6 +833,14 @@ Suggested Action: Extract tags from description and catalog_type
 
 File: PK/PK-SD/indicators/semissindheducationgovpk.yaml
 Record ID: semissindheducationgovpk
+Country: PK
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: PK/PK-PB/indicators/amispk.yaml
+Record ID: amispk
 Country: PK
 Issue: MISSING_TAGS
 Field: tags
@@ -879,8 +911,72 @@ Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
+File: UA/UA-46/indicators/dashboardcityadmlvivua.yaml
+Record ID: dashboardcityadmlvivua
+Country: UA
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: UA/UA-12/indicators/smartcitydniproradagovuacnap.yaml
+Record ID: smartcitydniproradagovuacnap
+Country: UA
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: UA/Federal/indicators/bidreamgovua.yaml
+Record ID: bidreamgovua
+Country: UA
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: UA/Federal/indicators/centerdiiagovuacnap.yaml
+Record ID: centerdiiagovuacnap
+Country: UA
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: UA/Federal/indicators/dashboardgpgovua.yaml
+Record ID: dashboardgpgovua
+Country: UA
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
 File: NG/NG-KD/indicators/ghskdbsng.yaml
 Record ID: ghskdbsng
+Country: NG
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NG/Federal/indicators/msdatfmohconnectgovng.yaml
+Record ID: msdatfmohconnectgovng
+Country: NG
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NG/Federal/indicators/ndicdatabankorg.yaml
+Record ID: ndicdatabankorg
+Country: NG
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NG/Federal/indicators/nigeriafoodpricetrackingng.yaml
+Record ID: nigeriafoodpricetrackingng
 Country: NG
 Issue: MISSING_TAGS
 Field: tags
@@ -922,6 +1018,158 @@ Suggested Action: Extract tags from description and catalog_type
 File: BE/BE-BRU/indicators/monitoringdesquartiersbrussels.yaml
 Record ID: monitoringdesquartiersbrussels
 Country: BE
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/hqscatlas.yaml
+Record ID: hqscatlas
+Country: NZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/webrearmbiegovtnz.yaml
+Record ID: webrearmbiegovtnz
+Country: NZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/regionsinfometricsconz.yaml
+Record ID: regionsinfometricsconz
+Country: NZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/wwweecagovtnz.yaml
+Record ID: wwweecagovtnz
+Country: NZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/tewhataio.yaml
+Record ID: tewhataio
+Country: NZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/wwwphfsciencenz.yaml
+Record ID: wwwphfsciencenz
+Country: NZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/tewhatuorashinyappsio.yaml
+Record ID: tewhatuorashinyappsio
+Country: NZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/teicmbiegovtnz.yaml
+Record ID: teicmbiegovtnz
+Country: NZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/hudlocalhousing.yaml
+Record ID: hudlocalhousing
+Country: NZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/hqscquality.yaml
+Record ID: hqscquality
+Country: NZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/hudurbanland.yaml
+Record ID: hudurbanland
+Country: NZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/statisticsnzshinyappsio.yaml
+Record ID: statisticsnzshinyappsio
+Country: NZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/mbienzshinyappsio.yaml
+Record ID: mbienzshinyappsio
+Country: NZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/wwwpolicegovtnz.yaml
+Record ID: wwwpolicegovtnz
+Country: NZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NO/NO-50/indicators/trondelagitallno.yaml
+Record ID: trondelagitallno
+Country: NO
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NO/Federal/indicators/bufdirbarnefattigdommonitor.yaml
+Record ID: bufdirbarnefattigdommonitor
+Country: NO
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NO/Federal/indicators/bufdirbarnevernmonitor.yaml
+Record ID: bufdirbarnevernmonitor
+Country: NO
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NO/Federal/indicators/analysebrettetudirno.yaml
+Record ID: analysebrettetudirno
+Country: NO
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NO/Federal/indicators/statistikkhusbankennno.yaml
+Record ID: statistikkhusbankennno
+Country: NO
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
@@ -975,8 +1223,40 @@ Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
+File: CN/CN-CQ/indicators/datatjjcqgovcn.yaml
+Record ID: datatjjcqgovcn
+Country: CN
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
 File: CN/CN-HA/opendata/wwwlhzwfwgovcn.yaml
 Record ID: wwwlhzwfwgovcn
+Country: CN
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: CN/CN-NX/indicators/datatjnxgovcn.yaml
+Record ID: datatjnxgovcn
+Country: CN
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: CN/CN-GX/indicators/gxsjtjjgxzfgovcn.yaml
+Record ID: gxsjtjjgxzfgovcn
+Country: CN
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: CN/CN-HB/indicators/tjjhubeigovcn.yaml
+Record ID: tjjhubeigovcn
 Country: CN
 Issue: MISSING_TAGS
 Field: tags
@@ -1127,6 +1407,38 @@ Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
+File: CZ/CZ-80/indicators/dataostravacz.yaml
+Record ID: dataostravacz
+Country: CZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: CZ/CZ-51/indicators/dashboardlibereccz.yaml
+Record ID: dashboardlibereccz
+Country: CZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: CZ/Federal/indicators/tourdatacz.yaml
+Record ID: tourdatacz
+Country: CZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: CZ/Federal/indicators/cslavjusticecz.yaml
+Record ID: cslavjusticecz
+Country: CZ
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
 File: CZ/CZ-31/geo/hrbitovtstreboncz.yaml
 Record ID: hrbitovtstreboncz
 Country: CZ
@@ -1231,362 +1543,58 @@ Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: RU/RU-KHM/indicators/monitoringadmhmaoru.yaml
-Record ID: monitoringadmhmaoru
-Country: RU
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: RU/RU-MAG/indicators/openbudget49govru.yaml
-Record ID: openbudget49govru
-Country: RU
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: World/Federal/indicators/data360worldbankorg.yaml
-Record ID: data360worldbankorg
-Country: World
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: World/Federal/indicators/goingdigitaloecdorg.yaml
-Record ID: goingdigitaloecdorg
-Country: World
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: World/Federal/indicators/internationalbudgetorg.yaml
-Record ID: internationalbudgetorg
-Country: World
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: ZA/Federal/scientific/vizieridiaacza.yaml
-Record ID: vizieridiaacza
-Country: ZA
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: SN/Federal/indicators/artpsn.yaml
-Record ID: artpsn
-Country: SN
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: SN/Federal/indicators/obfiloccom.yaml
-Record ID: obfiloccom
-Country: SN
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-WLS/indicators/wwwhealthmapswaleswalesnhsuk.yaml
-Record ID: wwwhealthmapswaleswalesnhsuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-WLS/indicators/datamapcymru.yaml
-Record ID: datamapcymru
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/Federal/indicators/wwwcentreforcitiesorg.yaml
-Record ID: wwwcentreforcitiesorg
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/Federal/indicators/wwwdomesticenergymapuk.yaml
-Record ID: wwwdomesticenergymapuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/Federal/indicators/analyticsphegovuk.yaml
-Record ID: analyticsphegovuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/Federal/indicators/dataportalorrgovuk.yaml
-Record ID: dataportalorrgovuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/Federal/indicators/datacvdpreventnhsuk.yaml
-Record ID: datacvdpreventnhsuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/indicators/wwwnottinghamshireinsightorguk.yaml
-Record ID: wwwnottinghamshireinsightorguk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/indicators/wwwnottinghaminsightorguk.yaml
-Record ID: wwwnottinghaminsightorguk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/indicators/wwwwestyorkscagovuk.yaml
-Record ID: wwwwestyorkscagovuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/indicators/midlandsengineobservatoryorg.yaml
-Record ID: midlandsengineobservatoryorg
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/indicators/trustforlondonorguk.yaml
-Record ID: trustforlondonorguk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/indicators/wwwlsronlineorg.yaml
-Record ID: wwwlsronlineorg
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/wwwdatawandinfo.yaml
-Record ID: wwwdatawandinfo
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/wwwcumbriaobservatoryorguk.yaml
-Record ID: wwwcumbriaobservatoryorguk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/bexleyjsnainfo.yaml
-Record ID: bexleyjsnainfo
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/wwwdurhaminsightinfo.yaml
-Record ID: wwwdurhaminsightinfo
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/intelhubeastridinggovuk.yaml
-Record ID: intelhubeastridinggovuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/wwweconomyhubcornwallgovuk.yaml
-Record ID: wwweconomyhubcornwallgovuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/wwwhertfordshiregovuk.yaml
-Record ID: wwwhertfordshiregovuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/wwwobservatorylewishamgovuk.yaml
-Record ID: wwwobservatorylewishamgovuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/wwwnorfolkinsightorguk.yaml
-Record ID: wwwnorfolkinsightorguk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/wwwdatarichinfo.yaml
-Record ID: wwwdatarichinfo
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/wwwnewhaminfo.yaml
-Record ID: wwwnewhaminfo
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/wwwhaveringdatanet.yaml
-Record ID: wwwhaveringdatanet
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/datamertongovuk.yaml
-Record ID: datamertongovuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/observatorykirkleesgovuk.yaml
-Record ID: observatorykirkleesgovuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/cambridgeshireinsightorguk.yaml
-Record ID: cambridgeshireinsightorguk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/insightsworcestershiregovuk.yaml
-Record ID: insightsworcestershiregovuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/datahubhillingdongovuk.yaml
-Record ID: datahubhillingdongovuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/opendata/observatoryderbyshiregovuk.yaml
-Record ID: observatoryderbyshiregovuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: GB/GB-ENG/geo/datawarwickshiregovuk.yaml
-Record ID: datawarwickshiregovuk
-Country: GB
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: NL/NL-FR/indicators/planbureaufrl.yaml
-Record ID: planbureaufrl
-Country: NL
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: NL/NL-LI/indicators/vrlandatabanknl.yaml
-Record ID: vrlandatabanknl
-Country: NL
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: NL/NL-LI/indicators/bbmdatabanknl.yaml
-Record ID: bbmdatabanknl
-Country: NL
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: NL/NL-ZH/indicators/drechtstedeninzichtnl.yaml
-Record ID: drechtstedeninzichtnl
-Country: NL
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-... and 73 more records with this issue
+... and 145 more records with this issue
 
 [MISSING_TOPICS]
-Count: 179
+Count: 251
+
+File: SE/SE-N/indicators/regionhallandshinyappsio.yaml
+Record ID: regionhallandshinyappsio
+Country: SE
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: SE/SE-N/indicators/analysregionhallandgithubio.yaml
+Record ID: analysregionhallandgithubio
+Country: SE
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: SE/SE-AB/indicators/wwwfolkhalsokollense.yaml
+Record ID: wwwfolkhalsokollense
+Country: SE
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: SE/Federal/indicators/wwwmise.yaml
+Record ID: wwwmise
+Country: SE
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: SE/Federal/indicators/appskemise.yaml
+Record ID: appskemise
+Country: SE
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: SE/Federal/indicators/segregationsbarometernboverketse.yaml
+Record ID: segregationsbarometernboverketse
+Country: SE
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
 
 File: PK/PK-BA/indicators/bemissedgobpk.yaml
 Record ID: bemissedgobpk
@@ -1596,8 +1604,24 @@ Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
+File: PK/PK-BA/indicators/bospndbalochistangovpk.yaml
+Record ID: bospndbalochistangovpk
+Country: PK
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
 File: PK/PK-BA/opendata/sedgobpk.yaml
 Record ID: sedgobpk
+Country: PK
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: PK/PK-GB/indicators/emisgilgitbaltistangovpk.yaml
+Record ID: emisgilgitbaltistangovpk
 Country: PK
 Issue: MISSING_TOPICS
 Field: topics
@@ -1614,6 +1638,14 @@ Suggested Action: Add relevant topics based on catalog_type and description
 
 File: PK/PK-SD/indicators/semissindheducationgovpk.yaml
 Record ID: semissindheducationgovpk
+Country: PK
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: PK/PK-PB/indicators/amispk.yaml
+Record ID: amispk
 Country: PK
 Issue: MISSING_TOPICS
 Field: topics
@@ -1684,8 +1716,72 @@ Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
+File: UA/UA-46/indicators/dashboardcityadmlvivua.yaml
+Record ID: dashboardcityadmlvivua
+Country: UA
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: UA/UA-12/indicators/smartcitydniproradagovuacnap.yaml
+Record ID: smartcitydniproradagovuacnap
+Country: UA
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: UA/Federal/indicators/bidreamgovua.yaml
+Record ID: bidreamgovua
+Country: UA
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: UA/Federal/indicators/centerdiiagovuacnap.yaml
+Record ID: centerdiiagovuacnap
+Country: UA
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: UA/Federal/indicators/dashboardgpgovua.yaml
+Record ID: dashboardgpgovua
+Country: UA
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
 File: NG/NG-KD/indicators/ghskdbsng.yaml
 Record ID: ghskdbsng
+Country: NG
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NG/Federal/indicators/msdatfmohconnectgovng.yaml
+Record ID: msdatfmohconnectgovng
+Country: NG
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NG/Federal/indicators/ndicdatabankorg.yaml
+Record ID: ndicdatabankorg
+Country: NG
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NG/Federal/indicators/nigeriafoodpricetrackingng.yaml
+Record ID: nigeriafoodpricetrackingng
 Country: NG
 Issue: MISSING_TOPICS
 Field: topics
@@ -1727,6 +1823,158 @@ Suggested Action: Add relevant topics based on catalog_type and description
 File: BE/BE-BRU/indicators/monitoringdesquartiersbrussels.yaml
 Record ID: monitoringdesquartiersbrussels
 Country: BE
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/hqscatlas.yaml
+Record ID: hqscatlas
+Country: NZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/webrearmbiegovtnz.yaml
+Record ID: webrearmbiegovtnz
+Country: NZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/regionsinfometricsconz.yaml
+Record ID: regionsinfometricsconz
+Country: NZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/wwweecagovtnz.yaml
+Record ID: wwweecagovtnz
+Country: NZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/tewhataio.yaml
+Record ID: tewhataio
+Country: NZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/wwwphfsciencenz.yaml
+Record ID: wwwphfsciencenz
+Country: NZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/tewhatuorashinyappsio.yaml
+Record ID: tewhatuorashinyappsio
+Country: NZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/teicmbiegovtnz.yaml
+Record ID: teicmbiegovtnz
+Country: NZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/hudlocalhousing.yaml
+Record ID: hudlocalhousing
+Country: NZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/hqscquality.yaml
+Record ID: hqscquality
+Country: NZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/hudurbanland.yaml
+Record ID: hudurbanland
+Country: NZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/statisticsnzshinyappsio.yaml
+Record ID: statisticsnzshinyappsio
+Country: NZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/mbienzshinyappsio.yaml
+Record ID: mbienzshinyappsio
+Country: NZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/wwwpolicegovtnz.yaml
+Record ID: wwwpolicegovtnz
+Country: NZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NO/NO-50/indicators/trondelagitallno.yaml
+Record ID: trondelagitallno
+Country: NO
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NO/Federal/indicators/bufdirbarnefattigdommonitor.yaml
+Record ID: bufdirbarnefattigdommonitor
+Country: NO
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NO/Federal/indicators/bufdirbarnevernmonitor.yaml
+Record ID: bufdirbarnevernmonitor
+Country: NO
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NO/Federal/indicators/analysebrettetudirno.yaml
+Record ID: analysebrettetudirno
+Country: NO
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NO/Federal/indicators/statistikkhusbankennno.yaml
+Record ID: statistikkhusbankennno
+Country: NO
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
@@ -1780,8 +2028,40 @@ Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
+File: CN/CN-CQ/indicators/datatjjcqgovcn.yaml
+Record ID: datatjjcqgovcn
+Country: CN
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
 File: CN/CN-HA/opendata/wwwlhzwfwgovcn.yaml
 Record ID: wwwlhzwfwgovcn
+Country: CN
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: CN/CN-NX/indicators/datatjnxgovcn.yaml
+Record ID: datatjnxgovcn
+Country: CN
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: CN/CN-GX/indicators/gxsjtjjgxzfgovcn.yaml
+Record ID: gxsjtjjgxzfgovcn
+Country: CN
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: CN/CN-HB/indicators/tjjhubeigovcn.yaml
+Record ID: tjjhubeigovcn
 Country: CN
 Issue: MISSING_TOPICS
 Field: topics
@@ -1980,6 +2260,38 @@ Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
+File: CZ/CZ-80/indicators/dataostravacz.yaml
+Record ID: dataostravacz
+Country: CZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: CZ/CZ-51/indicators/dashboardlibereccz.yaml
+Record ID: dashboardlibereccz
+Country: CZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: CZ/Federal/indicators/tourdatacz.yaml
+Record ID: tourdatacz
+Country: CZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: CZ/Federal/indicators/cslavjusticecz.yaml
+Record ID: cslavjusticecz
+Country: CZ
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
 File: CZ/CZ-31/geo/hrbitovtstreboncz.yaml
 Record ID: hrbitovtstreboncz
 Country: CZ
@@ -2036,367 +2348,15 @@ Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: RU/RU-BA/indicators/budgetbashkortostanru.yaml
-Record ID: budgetbashkortostanru
-Country: RU
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: RU/RU-BU/indicators/openbudgetgovrbru.yaml
-Record ID: openbudgetgovrbru
-Country: RU
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: RU/RU-KRS/opendata/admrkurskruopendata.yaml
-Record ID: admrkurskruopendata
-Country: RU
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: RU/RU-KRS/geo/geoportalrkurskru.yaml
-Record ID: geoportalrkurskru
-Country: RU
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: RU/Federal/indicators/wwwbudgetgovru.yaml
-Record ID: wwwbudgetgovru
-Country: RU
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: RU/Federal/scientific/vizierinasanru.yaml
-Record ID: vizierinasanru
-Country: RU
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: RU/RU-KHM/indicators/monitoringadmhmaoru.yaml
-Record ID: monitoringadmhmaoru
-Country: RU
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: RU/RU-MAG/indicators/openbudget49govru.yaml
-Record ID: openbudget49govru
-Country: RU
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: World/Federal/indicators/data360worldbankorg.yaml
-Record ID: data360worldbankorg
-Country: World
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: World/Federal/indicators/goingdigitaloecdorg.yaml
-Record ID: goingdigitaloecdorg
-Country: World
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: World/Federal/indicators/internationalbudgetorg.yaml
-Record ID: internationalbudgetorg
-Country: World
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: ZA/Federal/scientific/vizieridiaacza.yaml
-Record ID: vizieridiaacza
-Country: ZA
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: SN/Federal/indicators/artpsn.yaml
-Record ID: artpsn
-Country: SN
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: SN/Federal/indicators/obfiloccom.yaml
-Record ID: obfiloccom
-Country: SN
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-WLS/indicators/wwwhealthmapswaleswalesnhsuk.yaml
-Record ID: wwwhealthmapswaleswalesnhsuk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-WLS/indicators/datamapcymru.yaml
-Record ID: datamapcymru
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/Federal/indicators/wwwcentreforcitiesorg.yaml
-Record ID: wwwcentreforcitiesorg
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/Federal/indicators/wwwdomesticenergymapuk.yaml
-Record ID: wwwdomesticenergymapuk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/Federal/indicators/analyticsphegovuk.yaml
-Record ID: analyticsphegovuk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/Federal/indicators/dataportalorrgovuk.yaml
-Record ID: dataportalorrgovuk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/Federal/indicators/datacvdpreventnhsuk.yaml
-Record ID: datacvdpreventnhsuk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/indicators/wwwnottinghamshireinsightorguk.yaml
-Record ID: wwwnottinghamshireinsightorguk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/indicators/wwwnottinghaminsightorguk.yaml
-Record ID: wwwnottinghaminsightorguk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/indicators/wwwwestyorkscagovuk.yaml
-Record ID: wwwwestyorkscagovuk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/indicators/midlandsengineobservatoryorg.yaml
-Record ID: midlandsengineobservatoryorg
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/indicators/trustforlondonorguk.yaml
-Record ID: trustforlondonorguk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/indicators/wwwlsronlineorg.yaml
-Record ID: wwwlsronlineorg
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/wwwdatawandinfo.yaml
-Record ID: wwwdatawandinfo
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/wwwcumbriaobservatoryorguk.yaml
-Record ID: wwwcumbriaobservatoryorguk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/bexleyjsnainfo.yaml
-Record ID: bexleyjsnainfo
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/wwwdurhaminsightinfo.yaml
-Record ID: wwwdurhaminsightinfo
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/intelhubeastridinggovuk.yaml
-Record ID: intelhubeastridinggovuk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/wwweconomyhubcornwallgovuk.yaml
-Record ID: wwweconomyhubcornwallgovuk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/wwwhertfordshiregovuk.yaml
-Record ID: wwwhertfordshiregovuk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/wwwobservatorylewishamgovuk.yaml
-Record ID: wwwobservatorylewishamgovuk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/wwwnorfolkinsightorguk.yaml
-Record ID: wwwnorfolkinsightorguk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/wwwdatarichinfo.yaml
-Record ID: wwwdatarichinfo
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/wwwnewhaminfo.yaml
-Record ID: wwwnewhaminfo
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/wwwhaveringdatanet.yaml
-Record ID: wwwhaveringdatanet
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/datamertongovuk.yaml
-Record ID: datamertongovuk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/observatorykirkleesgovuk.yaml
-Record ID: observatorykirkleesgovuk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/cambridgeshireinsightorguk.yaml
-Record ID: cambridgeshireinsightorguk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/insightsworcestershiregovuk.yaml
-Record ID: insightsworcestershiregovuk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: GB/GB-ENG/opendata/datahubhillingdongovuk.yaml
-Record ID: datahubhillingdongovuk
-Country: GB
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-... and 79 more records with this issue
+... and 151 more records with this issue
 
 
 === SUMMARY BY ISSUE TYPE ===
 
 MISSING_OWNER_LINK: 74 issues
-MISSING_RIGHTS: 22 issues
-MISSING_TAGS: 173 issues
-MISSING_TOPICS: 179 issues
+MISSING_RIGHTS: 17 issues
+MISSING_TAGS: 245 issues
+MISSING_TOPICS: 251 issues
 
 === SUMMARY BY COUNTRY ===
 
@@ -2411,11 +2371,12 @@ BR: 3 issues
 BT: 1 issue
 CA: 1 issue
 CH: 6 issues
-CN: 2 issues
+CM: 2 issues
+CN: 10 issues
 CO: 1 issue
 CR: 1 issue
-CZ: 3 issues
-DE: 15 issues
+CZ: 11 issues
+DE: 43 issues
 DK: 21 issues
 EE: 1 issue
 ES: 20 issues
@@ -2423,23 +2384,24 @@ FI: 5 issues
 FR: 31 issues
 GB: 88 issues
 IN: 21 issues
-IQ: 1 issue
 IR: 1 issue
 IS: 2 issues
 IT: 15 issues
-JP: 1 issue
-KE: 3 issues
+KE: 2 issues
 KZ: 1 issue
-NG: 5 issues
+NG: 11 issues
 NL: 62 issues
-NO: 1 issue
-NZ: 1 issue
-PK: 21 issues
-RU: 41 issues
+NO: 11 issues
+NZ: 29 issues
+PK: 27 issues
+RU: 40 issues
+SE: 12 issues
 SN: 6 issues
+TH: 26 issues
 TN: 1 issue
+UA: 10 issues
 US: 4 issues
-UZ: 9 issues
+UZ: 8 issues
 VE: 1 issue
 World: 8 issues
 ZA: 3 issues

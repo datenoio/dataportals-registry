@@ -1,9 +1,9 @@
 DATA QUALITY REPORT - COUNTRY: AT
 ================================================================================
-Generated: 2026-12-10 23:08:28
+Generated: 2026-12-31 10:43:02
 Country Code: AT
-Total Records with Issues: 9
-Total Issues Found: 20
+Total Records with Issues: 8
+Total Issues Found: 19
 
 === ISSUES BY TYPE ===
 
@@ -160,17 +160,6 @@ Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-[SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PHAIDRA]
-Count: 1
-Priority: MEDIUM
-
-File: AT/Federal/scientific/phaidraustpat.yaml
-Record ID: phaidraustpat
-Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PHAIDRA
-Field: endpoints
-Current Value: {'software_id': 'phaidra', 'has_api': 'Yes', 'endpoints_count': 0}
-Suggested Action: Add at least one endpoint because software.id='phaidra' is marked as API-capable in software definitions
-
 
 === SUMMARY BY ISSUE TYPE ===
 
@@ -179,7 +168,6 @@ MISSING_OWNER_LINK: 3 issues
 MISSING_RIGHTS: 1 issue
 MISSING_TAGS: 7 issues
 MISSING_TOPICS: 7 issues
-SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PHAIDRA: 1 issue
 
 === RECORDS WITH MULTIPLE ISSUES (3+) ===
 

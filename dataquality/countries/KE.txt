@@ -1,9 +1,9 @@
 DATA QUALITY REPORT - COUNTRY: KE
 ================================================================================
-Generated: 2026-12-10 23:08:28
+Generated: 2026-12-31 10:43:02
 Country Code: KE
 Total Records with Issues: 3
-Total Issues Found: 5
+Total Issues Found: 3
 
 === ISSUES BY TYPE ===
 
@@ -36,42 +36,8 @@ Field: owner.link
 Current Value: None
 Suggested Action: Add owner organization website URL
 
-[MISSING_RIGHTS]
-Count: 1
-Priority: LOW
-
-File: KE/Federal/opendata/opendatagoke.yaml
-Record ID: opendatagoke
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'unknown', 'tos_url': None}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
-
-[SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISHUB]
-Count: 1
-Priority: MEDIUM
-
-File: KE/Federal/opendata/opendatagoke.yaml
-Record ID: opendatagoke
-Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISHUB
-Field: endpoints
-Current Value: {'software_id': 'arcgishub', 'has_api': 'Yes', 'endpoints_count': 0}
-Suggested Action: Add at least one endpoint because software.id='arcgishub' is marked as API-capable in software definitions
-
 
 === SUMMARY BY ISSUE TYPE ===
 
 IS_NATIONAL_AGENCY_OR_TOPIC: 1 issue
 MISSING_OWNER_LINK: 2 issues
-MISSING_RIGHTS: 1 issue
-SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISHUB: 1 issue
-
-=== RECORDS WITH MULTIPLE ISSUES (3+) ===
-
-Record ID: opendatagoke
-File: KE/Federal/opendata/opendatagoke.yaml
-Issue Count: 3
-Issues:
-  - SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISHUB: endpoints
-  - MISSING_RIGHTS: rights
-  - IS_NATIONAL_AGENCY_OR_TOPIC: properties.is_national

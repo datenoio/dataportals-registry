@@ -1,22 +1,41 @@
 DATA QUALITY REPORT - RULE: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DKAN
 ================================================================================
-Generated: 2026-12-10 23:08:28
+Generated: 2026-12-31 10:43:02
 Issue Type: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DKAN
 Priority: MEDIUM
-Total Issues Found: 2
+Total Issues Found: 4
 
 Rule: Identifies records using software.id='dkan' (API-capable per software definitions) that have no endpoints listed. Add at least one API endpoint for discovery and integration.
 
 === SUMMARY BY COUNTRY ===
 
 IN: 2 issues
+US: 2 issues
 
 === SUMMARY BY RECORD ===
 
+dataopenoaklandorg: 1 issue
+egriddataorg: 1 issue
 opendatabensclcom: 1 issue
 opendatacsclcoin: 1 issue
 
 === ISSUES ===
+
+File: US/US-CA/opendata/dataopenoaklandorg.yaml
+Record ID: dataopenoaklandorg
+Country: US
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DKAN
+Field: endpoints
+Current Value: {"software_id": "dkan", "has_api": "Yes", "endpoints_count": 0}
+Suggested Action: Add at least one endpoint because software.id='dkan' is marked as API-capable in software definitions
+
+File: US/Federal/opendata/egriddataorg.yaml
+Record ID: egriddataorg
+Country: US
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DKAN
+Field: endpoints
+Current Value: {"software_id": "dkan", "has_api": "Yes", "endpoints_count": 0}
+Suggested Action: Add at least one endpoint because software.id='dkan' is marked as API-capable in software definitions
 
 File: IN/IN-KA/opendata/opendatabensclcom.yaml
 Record ID: opendatabensclcom

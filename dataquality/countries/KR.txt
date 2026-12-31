@@ -1,0 +1,24 @@
+DATA QUALITY REPORT - COUNTRY: KR
+================================================================================
+Generated: 2026-12-31 10:43:02
+Country Code: KR
+Total Records with Issues: 1
+Total Issues Found: 1
+
+=== ISSUES BY TYPE ===
+
+[API_STATUS_MISMATCH]
+Count: 1
+Priority: IMPORTANT
+
+File: KR/Federal/geo/eiaresearchkeirekr.yaml
+Record ID: eiaresearchkeirekr
+Issue: API_STATUS_MISMATCH
+Field: api
+Current Value: api=False, endpoints=4
+Suggested Action: Set api=True since endpoints are present, or remove endpoints
+
+
+=== SUMMARY BY ISSUE TYPE ===
+
+API_STATUS_MISMATCH: 1 issue
