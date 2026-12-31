@@ -1,9 +1,9 @@
 DATA QUALITY ANALYSIS REPORT
 ================================================================================
-Generated: 2026-12-10 23:08:28
-Total Records Analyzed: 43606
-Total Issues Found: 727
-Records with Issues: 448
+Generated: 2026-12-31 10:59:15
+Total Records Analyzed: 43802
+Total Issues Found: 868
+Records with Issues: 520
 
 === ISSUES BY TYPE ===
 
@@ -550,24 +550,8 @@ Suggested Action: Add owner organization website URL
 ... and 24 more records with this issue
 
 [MISSING_RIGHTS]
-Count: 22
+Count: 17
 Priority: LOW
-
-File: UZ/Federal/opendata/dataegovuz.yaml
-Record ID: dataegovuz
-Country: UZ
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'unknown', 'tos_url': None}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
-
-File: KE/Federal/opendata/opendatagoke.yaml
-Record ID: opendatagoke
-Country: KE
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'unknown', 'tos_url': None}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
 
 File: NZ/Federal/opendata/cataloguedatagovtnz.yaml
 Record ID: cataloguedatagovtnz
@@ -649,14 +633,6 @@ Field: rights
 Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'granular', 'tos_url': None}
 Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
 
-File: RU/Federal/opendata/datagovru.yaml
-Record ID: datagovru
-Country: RU
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'unknown', 'tos_url': None}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
-
 File: VE/Federal/opendata/datosgobve.yaml
 Record ID: datosgobve
 Country: VE
@@ -705,22 +681,6 @@ Field: rights
 Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'granular', 'tos_url': None}
 Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
 
-File: IQ/Federal/opendata/nogpgoviq.yaml
-Record ID: nogpgoviq
-Country: IQ
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'global', 'tos_url': 'https://nogp.gov.iq/POLICIES.aspx'}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
-
-File: JP/Federal/opendata/dataegogovjp.yaml
-Record ID: dataegogovjp
-Country: JP
-Issue: MISSING_RIGHTS
-Field: rights
-Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'unknown', 'tos_url': None}
-Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
-
 File: TN/Federal/opendata/datagovtn.yaml
 Record ID: datagovtn
 Country: TN
@@ -730,8 +690,56 @@ Current Value: {'license_id': None, 'license_name': None, 'license_url': None, '
 Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
 
 [MISSING_TAGS]
-Count: 173
+Count: 245
 Priority: LOW
+
+File: SE/SE-N/indicators/regionhallandshinyappsio.yaml
+Record ID: regionhallandshinyappsio
+Country: SE
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: SE/SE-N/indicators/analysregionhallandgithubio.yaml
+Record ID: analysregionhallandgithubio
+Country: SE
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: SE/SE-AB/indicators/wwwfolkhalsokollense.yaml
+Record ID: wwwfolkhalsokollense
+Country: SE
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: SE/Federal/indicators/wwwmise.yaml
+Record ID: wwwmise
+Country: SE
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: SE/Federal/indicators/appskemise.yaml
+Record ID: appskemise
+Country: SE
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: SE/Federal/indicators/segregationsbarometernboverketse.yaml
+Record ID: segregationsbarometernboverketse
+Country: SE
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
 
 File: PK/PK-BA/indicators/bemissedgobpk.yaml
 Record ID: bemissedgobpk
@@ -741,8 +749,24 @@ Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
+File: PK/PK-BA/indicators/bospndbalochistangovpk.yaml
+Record ID: bospndbalochistangovpk
+Country: PK
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
 File: PK/PK-BA/opendata/sedgobpk.yaml
 Record ID: sedgobpk
+Country: PK
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: PK/PK-GB/indicators/emisgilgitbaltistangovpk.yaml
+Record ID: emisgilgitbaltistangovpk
 Country: PK
 Issue: MISSING_TAGS
 Field: tags
@@ -759,6 +783,14 @@ Suggested Action: Extract tags from description and catalog_type
 
 File: PK/PK-SD/indicators/semissindheducationgovpk.yaml
 Record ID: semissindheducationgovpk
+Country: PK
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: PK/PK-PB/indicators/amispk.yaml
+Record ID: amispk
 Country: PK
 Issue: MISSING_TAGS
 Field: tags
@@ -829,8 +861,72 @@ Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
+File: UA/UA-46/indicators/dashboardcityadmlvivua.yaml
+Record ID: dashboardcityadmlvivua
+Country: UA
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: UA/UA-12/indicators/smartcitydniproradagovuacnap.yaml
+Record ID: smartcitydniproradagovuacnap
+Country: UA
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: UA/Federal/indicators/bidreamgovua.yaml
+Record ID: bidreamgovua
+Country: UA
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: UA/Federal/indicators/centerdiiagovuacnap.yaml
+Record ID: centerdiiagovuacnap
+Country: UA
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: UA/Federal/indicators/dashboardgpgovua.yaml
+Record ID: dashboardgpgovua
+Country: UA
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
 File: NG/NG-KD/indicators/ghskdbsng.yaml
 Record ID: ghskdbsng
+Country: NG
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NG/Federal/indicators/msdatfmohconnectgovng.yaml
+Record ID: msdatfmohconnectgovng
+Country: NG
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NG/Federal/indicators/ndicdatabankorg.yaml
+Record ID: ndicdatabankorg
+Country: NG
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NG/Federal/indicators/nigeriafoodpricetrackingng.yaml
+Record ID: nigeriafoodpricetrackingng
 Country: NG
 Issue: MISSING_TAGS
 Field: tags
@@ -877,267 +973,179 @@ Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: BD/BD-C/indicators/dnccinnovationlabgithubiodenguedashboard.yaml
-Record ID: dnccinnovationlabgithubiodenguedashboard
-Country: BD
+File: NZ/Federal/indicators/hqscatlas.yaml
+Record ID: hqscatlas
+Country: NZ
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: BD/Federal/indicators/aimserdgovbd.yaml
-Record ID: aimserdgovbd
-Country: BD
+File: NZ/Federal/indicators/webrearmbiegovtnz.yaml
+Record ID: webrearmbiegovtnz
+Country: NZ
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: BD/Federal/indicators/dashboarddghsgovbd.yaml
-Record ID: dashboarddghsgovbd
-Country: BD
+File: NZ/Federal/indicators/regionsinfometricsconz.yaml
+Record ID: regionsinfometricsconz
+Country: NZ
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: BD/Federal/indicators/esgbgmeacombd.yaml
-Record ID: esgbgmeacombd
-Country: BD
+File: NZ/Federal/indicators/wwweecagovtnz.yaml
+Record ID: wwweecagovtnz
+Country: NZ
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: BD/Federal/indicators/solarsredagovbd.yaml
-Record ID: solarsredagovbd
-Country: BD
+File: NZ/Federal/indicators/tewhataio.yaml
+Record ID: tewhataio
+Country: NZ
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: BJ/Federal/other/tradeportalbj.yaml
-Record ID: tradeportalbj
-Country: BJ
+File: NZ/Federal/indicators/wwwphfsciencenz.yaml
+Record ID: wwwphfsciencenz
+Country: NZ
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: CN/CN-HA/opendata/wwwlhzwfwgovcn.yaml
-Record ID: wwwlhzwfwgovcn
-Country: CN
+File: NZ/Federal/indicators/tewhatuorashinyappsio.yaml
+Record ID: tewhatuorashinyappsio
+Country: NZ
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: IN/IN-PB/indicators/esopbgovin.yaml
-Record ID: esopbgovin
-Country: IN
+File: NZ/Federal/indicators/teicmbiegovtnz.yaml
+Record ID: teicmbiegovtnz
+Country: NZ
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: IN/IN-WB/indicators/baeswbgovin.yaml
-Record ID: baeswbgovin
-Country: IN
+File: NZ/Federal/indicators/hudlocalhousing.yaml
+Record ID: hudlocalhousing
+Country: NZ
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: IN/IN-OD/indicators/desodishagovin.yaml
-Record ID: desodishagovin
-Country: IN
+File: NZ/Federal/indicators/hqscquality.yaml
+Record ID: hqscquality
+Country: NZ
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: IN/IN-CG/indicators/descggovin.yaml
-Record ID: descggovin
-Country: IN
+File: NZ/Federal/indicators/hudurbanland.yaml
+Record ID: hudurbanland
+Country: NZ
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: IN/IN-UK/indicators/desdataukgovin.yaml
-Record ID: desdataukgovin
-Country: IN
+File: NZ/Federal/indicators/statisticsnzshinyappsio.yaml
+Record ID: statisticsnzshinyappsio
+Country: NZ
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: IN/IN-UK/indicators/districtepatrikaukgovin.yaml
-Record ID: districtepatrikaukgovin
-Country: IN
+File: NZ/Federal/indicators/mbienzshinyappsio.yaml
+Record ID: mbienzshinyappsio
+Country: NZ
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: IN/Federal/scientific/vizieriucaain.yaml
-Record ID: vizieriucaain
-Country: IN
+File: NZ/Federal/indicators/wwwpolicegovtnz.yaml
+Record ID: wwwpolicegovtnz
+Country: NZ
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: IN/IN-RJ/indicators/iiprajasthangovin.yaml
-Record ID: iiprajasthangovin
-Country: IN
+File: NO/NO-50/indicators/trondelagitallno.yaml
+Record ID: trondelagitallno
+Country: NO
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
-File: IN/IN-RJ/indicators/psrrajasthangovin.yaml
-Record ID: psrrajasthangovin
-Country: IN
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: IN/IN-RJ/indicators/saarrajasthangovin.yaml
-Record ID: saarrajasthangovin
-Country: IN
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: IT/IT-52/indicators/ottoscanapromozionedatiindicatori.yaml
-Record ID: ottoscanapromozionedatiindicatori
-Country: IT
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: IT/IT-45/indicators/datiregistrotumoriemiliaromagnait.yaml
-Record ID: datiregistrotumoriemiliaromagnait
-Country: IT
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: IT/Federal/indicators/quotazioniomiagenziaentrate.yaml
-Record ID: quotazioniomiagenziaentrate
-Country: IT
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: IT/Federal/indicators/wwweduscopioit.yaml
-Record ID: wwweduscopioit
-Country: IT
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: IT/Federal/indicators/openbdaprgsmefgovit.yaml
-Record ID: openbdaprgsmefgovit
-Country: IT
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: IT/Federal/indicators/sviluppolavoroitaliacruscotti.yaml
-Record ID: sviluppolavoroitaliacruscotti
-Country: IT
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: IT/Federal/indicators/pneagenasit.yaml
-Record ID: pneagenasit
-Country: IT
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: IS/Federal/api/apisis.yaml
-Record ID: apisis
-Country: IS
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: CZ/CZ-31/geo/hrbitovtstreboncz.yaml
-Record ID: hrbitovtstreboncz
-Country: CZ
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: RU/RU-ORE/indicators/budgetorbru.yaml
-Record ID: budgetorbru
-Country: RU
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: RU/RU-NIZ/indicators/mfnnovru.yaml
-Record ID: mfnnovru
-Country: RU
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: RU/RU-NIZ/indicators/budgetnnru.yaml
-Record ID: budgetnnru
-Country: RU
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: RU/RU-LEN/indicators/monitoringlenregru.yaml
-Record ID: monitoringlenregru
-Country: RU
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: RU/RU-KR/indicators/budgetkareliaru.yaml
-Record ID: budgetkareliaru
-Country: RU
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-File: RU/RU-ME/indicators/maristatmarirumunstinet.yaml
-Record ID: maristatmarirumunstinet
-Country: RU
-Issue: MISSING_TAGS
-Field: tags
-Current Value: []
-Suggested Action: Extract tags from description and catalog_type
-
-... and 123 more records with this issue
+... and 195 more records with this issue
 
 [MISSING_TOPICS]
-Count: 179
+Count: 251
 Priority: LOW
+
+File: SE/SE-N/indicators/regionhallandshinyappsio.yaml
+Record ID: regionhallandshinyappsio
+Country: SE
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: SE/SE-N/indicators/analysregionhallandgithubio.yaml
+Record ID: analysregionhallandgithubio
+Country: SE
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: SE/SE-AB/indicators/wwwfolkhalsokollense.yaml
+Record ID: wwwfolkhalsokollense
+Country: SE
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: SE/Federal/indicators/wwwmise.yaml
+Record ID: wwwmise
+Country: SE
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: SE/Federal/indicators/appskemise.yaml
+Record ID: appskemise
+Country: SE
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: SE/Federal/indicators/segregationsbarometernboverketse.yaml
+Record ID: segregationsbarometernboverketse
+Country: SE
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
 
 File: PK/PK-BA/indicators/bemissedgobpk.yaml
 Record ID: bemissedgobpk
@@ -1147,8 +1155,24 @@ Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
+File: PK/PK-BA/indicators/bospndbalochistangovpk.yaml
+Record ID: bospndbalochistangovpk
+Country: PK
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
 File: PK/PK-BA/opendata/sedgobpk.yaml
 Record ID: sedgobpk
+Country: PK
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: PK/PK-GB/indicators/emisgilgitbaltistangovpk.yaml
+Record ID: emisgilgitbaltistangovpk
 Country: PK
 Issue: MISSING_TOPICS
 Field: topics
@@ -1165,6 +1189,14 @@ Suggested Action: Add relevant topics based on catalog_type and description
 
 File: PK/PK-SD/indicators/semissindheducationgovpk.yaml
 Record ID: semissindheducationgovpk
+Country: PK
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: PK/PK-PB/indicators/amispk.yaml
+Record ID: amispk
 Country: PK
 Issue: MISSING_TOPICS
 Field: topics
@@ -1235,8 +1267,72 @@ Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
+File: UA/UA-46/indicators/dashboardcityadmlvivua.yaml
+Record ID: dashboardcityadmlvivua
+Country: UA
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: UA/UA-12/indicators/smartcitydniproradagovuacnap.yaml
+Record ID: smartcitydniproradagovuacnap
+Country: UA
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: UA/Federal/indicators/bidreamgovua.yaml
+Record ID: bidreamgovua
+Country: UA
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: UA/Federal/indicators/centerdiiagovuacnap.yaml
+Record ID: centerdiiagovuacnap
+Country: UA
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: UA/Federal/indicators/dashboardgpgovua.yaml
+Record ID: dashboardgpgovua
+Country: UA
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
 File: NG/NG-KD/indicators/ghskdbsng.yaml
 Record ID: ghskdbsng
+Country: NG
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NG/Federal/indicators/msdatfmohconnectgovng.yaml
+Record ID: msdatfmohconnectgovng
+Country: NG
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NG/Federal/indicators/ndicdatabankorg.yaml
+Record ID: ndicdatabankorg
+Country: NG
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NG/Federal/indicators/nigeriafoodpricetrackingng.yaml
+Record ID: nigeriafoodpricetrackingng
 Country: NG
 Issue: MISSING_TOPICS
 Field: topics
@@ -1283,263 +1379,127 @@ Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: BD/BD-C/indicators/dnccinnovationlabgithubiodenguedashboard.yaml
-Record ID: dnccinnovationlabgithubiodenguedashboard
-Country: BD
+File: NZ/Federal/indicators/hqscatlas.yaml
+Record ID: hqscatlas
+Country: NZ
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: BD/Federal/indicators/aimserdgovbd.yaml
-Record ID: aimserdgovbd
-Country: BD
+File: NZ/Federal/indicators/webrearmbiegovtnz.yaml
+Record ID: webrearmbiegovtnz
+Country: NZ
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: BD/Federal/indicators/dashboarddghsgovbd.yaml
-Record ID: dashboarddghsgovbd
-Country: BD
+File: NZ/Federal/indicators/regionsinfometricsconz.yaml
+Record ID: regionsinfometricsconz
+Country: NZ
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: BD/Federal/indicators/esgbgmeacombd.yaml
-Record ID: esgbgmeacombd
-Country: BD
+File: NZ/Federal/indicators/wwweecagovtnz.yaml
+Record ID: wwweecagovtnz
+Country: NZ
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: BD/Federal/indicators/solarsredagovbd.yaml
-Record ID: solarsredagovbd
-Country: BD
+File: NZ/Federal/indicators/tewhataio.yaml
+Record ID: tewhataio
+Country: NZ
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: BJ/Federal/other/tradeportalbj.yaml
-Record ID: tradeportalbj
-Country: BJ
+File: NZ/Federal/indicators/wwwphfsciencenz.yaml
+Record ID: wwwphfsciencenz
+Country: NZ
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: CN/CN-HA/opendata/wwwlhzwfwgovcn.yaml
-Record ID: wwwlhzwfwgovcn
-Country: CN
+File: NZ/Federal/indicators/tewhatuorashinyappsio.yaml
+Record ID: tewhatuorashinyappsio
+Country: NZ
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: IN/IN-PB/indicators/esopbgovin.yaml
-Record ID: esopbgovin
-Country: IN
+File: NZ/Federal/indicators/teicmbiegovtnz.yaml
+Record ID: teicmbiegovtnz
+Country: NZ
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: IN/IN-WB/indicators/baeswbgovin.yaml
-Record ID: baeswbgovin
-Country: IN
+File: NZ/Federal/indicators/hudlocalhousing.yaml
+Record ID: hudlocalhousing
+Country: NZ
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: IN/IN-OD/indicators/desodishagovin.yaml
-Record ID: desodishagovin
-Country: IN
+File: NZ/Federal/indicators/hqscquality.yaml
+Record ID: hqscquality
+Country: NZ
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: IN/IN-CG/indicators/descggovin.yaml
-Record ID: descggovin
-Country: IN
+File: NZ/Federal/indicators/hudurbanland.yaml
+Record ID: hudurbanland
+Country: NZ
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: IN/IN-UK/indicators/desdataukgovin.yaml
-Record ID: desdataukgovin
-Country: IN
+File: NZ/Federal/indicators/statisticsnzshinyappsio.yaml
+Record ID: statisticsnzshinyappsio
+Country: NZ
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: IN/IN-UK/indicators/districtepatrikaukgovin.yaml
-Record ID: districtepatrikaukgovin
-Country: IN
+File: NZ/Federal/indicators/mbienzshinyappsio.yaml
+Record ID: mbienzshinyappsio
+Country: NZ
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: IN/Federal/scientific/vizieriucaain.yaml
-Record ID: vizieriucaain
-Country: IN
+File: NZ/Federal/indicators/wwwpolicegovtnz.yaml
+Record ID: wwwpolicegovtnz
+Country: NZ
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: IN/IN-RJ/indicators/iiprajasthangovin.yaml
-Record ID: iiprajasthangovin
-Country: IN
+File: NO/NO-50/indicators/trondelagitallno.yaml
+Record ID: trondelagitallno
+Country: NO
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
 Suggested Action: Add relevant topics based on catalog_type and description
 
-File: IN/IN-RJ/indicators/psrrajasthangovin.yaml
-Record ID: psrrajasthangovin
-Country: IN
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: IN/IN-RJ/indicators/saarrajasthangovin.yaml
-Record ID: saarrajasthangovin
-Country: IN
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: CH/CH-BE/indicators/wwwbernchbernzahlen.yaml
-Record ID: wwwbernchbernzahlen
-Country: CH
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: CH/CH-JU/indicators/statjurach.yaml
-Record ID: statjurach
-Country: CH
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: CH/CH-VD/indicators/wwwlausannechstatistique.yaml
-Record ID: wwwlausannechstatistique
-Country: CH
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: CH/Federal/indicators/wwwobsanch.yaml
-Record ID: wwwobsanch
-Country: CH
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: CH/Federal/indicators/wwwamstatch.yaml
-Record ID: wwwamstatch
-Country: CH
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: CH/Federal/geo/wwwastraadminchdashboard.yaml
-Record ID: wwwastraadminchdashboard
-Country: CH
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: IT/IT-52/indicators/ottoscanapromozionedatiindicatori.yaml
-Record ID: ottoscanapromozionedatiindicatori
-Country: IT
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: IT/IT-45/indicators/datiregistrotumoriemiliaromagnait.yaml
-Record ID: datiregistrotumoriemiliaromagnait
-Country: IT
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: IT/Federal/indicators/quotazioniomiagenziaentrate.yaml
-Record ID: quotazioniomiagenziaentrate
-Country: IT
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: IT/Federal/indicators/wwweduscopioit.yaml
-Record ID: wwweduscopioit
-Country: IT
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: IT/Federal/indicators/openbdaprgsmefgovit.yaml
-Record ID: openbdaprgsmefgovit
-Country: IT
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: IT/Federal/indicators/sviluppolavoroitaliacruscotti.yaml
-Record ID: sviluppolavoroitaliacruscotti
-Country: IT
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: IT/Federal/indicators/pneagenasit.yaml
-Record ID: pneagenasit
-Country: IT
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: IS/Federal/api/apisis.yaml
-Record ID: apisis
-Country: IS
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-File: CZ/CZ-31/geo/hrbitovtstreboncz.yaml
-Record ID: hrbitovtstreboncz
-Country: CZ
-Issue: MISSING_TOPICS
-Field: topics
-Current Value: []
-Suggested Action: Add relevant topics based on catalog_type and description
-
-... and 129 more records with this issue
+... and 201 more records with this issue
 
 [PLACEHOLDER_TITLE]
 Count: 16
@@ -1674,7 +1634,7 @@ Current Value: Jobindsats.dk
 Suggested Action: Replace domain/path-based title with a descriptive portal name.
 
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISHUB]
-Count: 9
+Count: 8
 Priority: MEDIUM
 
 File: SE/Federal/geo/kartorsfvse.yaml
@@ -1696,14 +1656,6 @@ Suggested Action: Add at least one endpoint because software.id='arcgishub' is m
 File: US/US-CA/opendata/datacarlsbadcagov.yaml
 Record ID: datacarlsbadcagov
 Country: US
-Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISHUB
-Field: endpoints
-Current Value: {'software_id': 'arcgishub', 'has_api': 'Yes', 'endpoints_count': 0}
-Suggested Action: Add at least one endpoint because software.id='arcgishub' is marked as API-capable in software definitions
-
-File: KE/Federal/opendata/opendatagoke.yaml
-Record ID: opendatagoke
-Country: KE
 Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISHUB
 Field: endpoints
 Current Value: {'software_id': 'arcgishub', 'has_api': 'Yes', 'endpoints_count': 0}
@@ -1750,7 +1702,7 @@ Current Value: {'software_id': 'arcgishub', 'has_api': 'Yes', 'endpoints_count':
 Suggested Action: Add at least one endpoint because software.id='arcgishub' is marked as API-capable in software definitions
 
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISSERVER]
-Count: 4
+Count: 3
 Priority: MEDIUM
 
 File: SK/SK-TC/geo/gistsksk.yaml
@@ -1772,14 +1724,6 @@ Suggested Action: Add at least one endpoint because software.id='arcgisserver' i
 File: AW/Federal/geo/gisinfraaw.yaml
 Record ID: gisinfraaw
 Country: AW
-Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISSERVER
-Field: endpoints
-Current Value: {'software_id': 'arcgisserver', 'has_api': 'Yes', 'endpoints_count': 0}
-Suggested Action: Add at least one endpoint because software.id='arcgisserver' is marked as API-capable in software definitions
-
-File: IL/IL-D/geo/gispmatamarcoilportal.yaml
-Record ID: gispmatamarcoilportal
-Country: IL
 Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISSERVER
 Field: endpoints
 Current Value: {'software_id': 'arcgisserver', 'has_api': 'Yes', 'endpoints_count': 0}
@@ -2074,8 +2018,24 @@ Current Value: {'software_id': 'dataverse', 'has_api': 'Yes', 'endpoints_count':
 Suggested Action: Add at least one endpoint because software.id='dataverse' is marked as API-capable in software definitions
 
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DKAN]
-Count: 2
+Count: 4
 Priority: MEDIUM
+
+File: US/US-CA/opendata/dataopenoaklandorg.yaml
+Record ID: dataopenoaklandorg
+Country: US
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DKAN
+Field: endpoints
+Current Value: {'software_id': 'dkan', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='dkan' is marked as API-capable in software definitions
+
+File: US/Federal/opendata/egriddataorg.yaml
+Record ID: egriddataorg
+Country: US
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DKAN
+Field: endpoints
+Current Value: {'software_id': 'dkan', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='dkan' is marked as API-capable in software definitions
 
 File: IN/IN-KA/opendata/opendatabensclcom.yaml
 Record ID: opendatabensclcom
@@ -2094,7 +2054,7 @@ Current Value: {'software_id': 'dkan', 'has_api': 'Yes', 'endpoints_count': 0}
 Suggested Action: Add at least one endpoint because software.id='dkan' is marked as API-capable in software definitions
 
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL]
-Count: 78
+Count: 79
 Priority: MEDIUM
 
 File: SE/Federal/scientific/kibkise.yaml
@@ -2497,7 +2457,7 @@ Field: endpoints
 Current Value: {'software_id': 'drupal', 'has_api': 'Yes', 'endpoints_count': 0}
 Suggested Action: Add at least one endpoint because software.id='drupal' is marked as API-capable in software definitions
 
-... and 28 more records with this issue
+... and 29 more records with this issue
 
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DSPACE]
 Count: 6
@@ -2624,7 +2584,7 @@ Current Value: {'software_id': 'figshare', 'has_api': 'Yes', 'endpoints_count': 
 Suggested Action: Add at least one endpoint because software.id='figshare' is marked as API-capable in software definitions
 
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GBIFPLATFORM]
-Count: 2
+Count: 3
 Priority: MEDIUM
 
 File: NO/Federal/scientific/datalivingnorwayno.yaml
@@ -2638,6 +2598,14 @@ Suggested Action: Add at least one endpoint because software.id='gbifplatform' i
 File: CH/Federal/scientific/swissnatcollch.yaml
 Record ID: swissnatcollch
 Country: CH
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GBIFPLATFORM
+Field: endpoints
+Current Value: {'software_id': 'gbifplatform', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='gbifplatform' is marked as API-capable in software definitions
+
+File: NP/Federal/scientific/hkhbificimodorg.yaml
+Record ID: hkhbificimodorg
+Country: NP
 Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GBIFPLATFORM
 Field: endpoints
 Current Value: {'software_id': 'gbifplatform', 'has_api': 'Yes', 'endpoints_count': 0}
@@ -2995,21 +2963,17 @@ Field: endpoints
 Current Value: {'software_id': 'palapa', 'has_api': 'Yes', 'endpoints_count': 0}
 Suggested Action: Add at least one endpoint because software.id='palapa' is marked as API-capable in software definitions
 
-[SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PHAIDRA]
-Count: 1
-Priority: MEDIUM
-
-File: AT/Federal/scientific/phaidraustpat.yaml
-Record ID: phaidraustpat
-Country: AT
-Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PHAIDRA
-Field: endpoints
-Current Value: {'software_id': 'phaidra', 'has_api': 'Yes', 'endpoints_count': 0}
-Suggested Action: Add at least one endpoint because software.id='phaidra' is marked as API-capable in software definitions
-
 [SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PXWEB]
-Count: 2
+Count: 3
 Priority: MEDIUM
+
+File: TW/TW-TPE/indicators/pxwebcagovtaipei.yaml
+Record ID: pxwebcagovtaipei
+Country: TW
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PXWEB
+Field: endpoints
+Current Value: {'software_id': 'pxweb', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='pxweb' is marked as API-capable in software definitions
 
 File: DK/DK-84/indicators/kkstatistikbankdk.yaml
 Record ID: kkstatistikbankdk
@@ -3567,24 +3531,24 @@ Suggested Action: Tag is too short (less than 3 characters), consider removing o
 IS_NATIONAL_AGENCY_OR_TOPIC (MEDIUM): 14 issues
 MISSING_DESCRIPTION (MEDIUM): 2 issues
 MISSING_OWNER_LINK (LOW): 74 issues
-MISSING_RIGHTS (LOW): 22 issues
-MISSING_TAGS (LOW): 173 issues
-MISSING_TOPICS (LOW): 179 issues
+MISSING_RIGHTS (LOW): 17 issues
+MISSING_TAGS (LOW): 245 issues
+MISSING_TOPICS (LOW): 251 issues
 PLACEHOLDER_TITLE (MEDIUM): 16 issues
-SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISHUB (MEDIUM): 9 issues
-SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISSERVER (MEDIUM): 4 issues
+SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISHUB (MEDIUM): 8 issues
+SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISSERVER (MEDIUM): 3 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_BENTO (MEDIUM): 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_BITRIX (MEDIUM): 20 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_CKAN (MEDIUM): 12 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DATAVERSE (MEDIUM): 1 issue
-SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DKAN (MEDIUM): 2 issues
-SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL (MEDIUM): 78 issues
+SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DKAN (MEDIUM): 4 issues
+SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL (MEDIUM): 79 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DSPACE (MEDIUM): 6 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DSPACECRIS (MEDIUM): 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_EPRINTS (MEDIUM): 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ESGF (MEDIUM): 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_FIGSHARE (MEDIUM): 4 issues
-SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GBIFPLATFORM (MEDIUM): 2 issues
+SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GBIFPLATFORM (MEDIUM): 3 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEOCORTEX (MEDIUM): 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GEONETWORK (MEDIUM): 8 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GRAVITEE (MEDIUM): 1 issue
@@ -3601,8 +3565,7 @@ SOFTWARE_EXPECTED_ENDPOINTS_MISSING_OPENDATASOFT (MEDIUM): 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_OPENSCIENCESI (MEDIUM): 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_OPUS (MEDIUM): 3 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PALAPA (MEDIUM): 3 issues
-SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PHAIDRA (MEDIUM): 1 issue
-SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PXWEB (MEDIUM): 2 issues
+SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PXWEB (MEDIUM): 3 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_SKOSMOS (MEDIUM): 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_STRAPI (MEDIUM): 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_SUPERSET (MEDIUM): 1 issue
@@ -3613,8 +3576,8 @@ TAG_HYGIENE (MEDIUM): 1 issue
 
 === SUMMARY BY PRIORITY ===
 
-MEDIUM: 279 issues
-LOW: 448 issues
+MEDIUM: 281 issues
+LOW: 587 issues
 
 === RECORDS WITH MULTIPLE ISSUES (3+) ===
 
@@ -3767,15 +3730,6 @@ Issues:
   - MISSING_TOPICS (LOW): topics
   - MISSING_TAGS (LOW): tags
   - MISSING_OWNER_LINK (LOW): owner.link
-
-Record ID: opendatagoke
-File: KE/Federal/opendata/opendatagoke.yaml
-Country: KE
-Issue Count: 3
-Issues:
-  - SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISHUB (MEDIUM): endpoints
-  - MISSING_RIGHTS (LOW): rights
-  - IS_NATIONAL_AGENCY_OR_TOPIC (MEDIUM): properties.is_national
 
 Record ID: baeswbgovin
 File: IN/IN-WB/indicators/baeswbgovin.yaml

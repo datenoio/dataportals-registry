@@ -1,9 +1,9 @@
 DATA QUALITY REPORT - COUNTRY: NZ
 ================================================================================
-Generated: 2026-12-10 23:08:28
+Generated: 2026-12-31 10:59:15
 Country Code: NZ
-Total Records with Issues: 1
-Total Issues Found: 2
+Total Records with Issues: 15
+Total Issues Found: 30
 
 === ISSUES BY TYPE ===
 
@@ -29,8 +29,214 @@ Field: rights
 Current Value: {'license_id': None, 'license_name': None, 'license_url': None, 'privacy_policy_url': None, 'rights_type': 'granular', 'tos_url': None}
 Suggested Action: Add rights.license_id, license_name, and license_url for this official national open-data portal.
 
+[MISSING_TAGS]
+Count: 14
+Priority: LOW
+
+File: NZ/Federal/indicators/hqscatlas.yaml
+Record ID: hqscatlas
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/webrearmbiegovtnz.yaml
+Record ID: webrearmbiegovtnz
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/regionsinfometricsconz.yaml
+Record ID: regionsinfometricsconz
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/wwweecagovtnz.yaml
+Record ID: wwweecagovtnz
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/tewhataio.yaml
+Record ID: tewhataio
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/wwwphfsciencenz.yaml
+Record ID: wwwphfsciencenz
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/tewhatuorashinyappsio.yaml
+Record ID: tewhatuorashinyappsio
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/teicmbiegovtnz.yaml
+Record ID: teicmbiegovtnz
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/hudlocalhousing.yaml
+Record ID: hudlocalhousing
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/hqscquality.yaml
+Record ID: hqscquality
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/hudurbanland.yaml
+Record ID: hudurbanland
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/statisticsnzshinyappsio.yaml
+Record ID: statisticsnzshinyappsio
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/mbienzshinyappsio.yaml
+Record ID: mbienzshinyappsio
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NZ/Federal/indicators/wwwpolicegovtnz.yaml
+Record ID: wwwpolicegovtnz
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+[MISSING_TOPICS]
+Count: 14
+Priority: LOW
+
+File: NZ/Federal/indicators/hqscatlas.yaml
+Record ID: hqscatlas
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/webrearmbiegovtnz.yaml
+Record ID: webrearmbiegovtnz
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/regionsinfometricsconz.yaml
+Record ID: regionsinfometricsconz
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/wwweecagovtnz.yaml
+Record ID: wwweecagovtnz
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/tewhataio.yaml
+Record ID: tewhataio
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/wwwphfsciencenz.yaml
+Record ID: wwwphfsciencenz
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/tewhatuorashinyappsio.yaml
+Record ID: tewhatuorashinyappsio
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/teicmbiegovtnz.yaml
+Record ID: teicmbiegovtnz
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/hudlocalhousing.yaml
+Record ID: hudlocalhousing
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/hqscquality.yaml
+Record ID: hqscquality
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/hudurbanland.yaml
+Record ID: hudurbanland
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/statisticsnzshinyappsio.yaml
+Record ID: statisticsnzshinyappsio
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/mbienzshinyappsio.yaml
+Record ID: mbienzshinyappsio
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NZ/Federal/indicators/wwwpolicegovtnz.yaml
+Record ID: wwwpolicegovtnz
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
 
 === SUMMARY BY ISSUE TYPE ===
 
 IS_NATIONAL_AGENCY_OR_TOPIC: 1 issue
 MISSING_RIGHTS: 1 issue
+MISSING_TAGS: 14 issues
+MISSING_TOPICS: 14 issues

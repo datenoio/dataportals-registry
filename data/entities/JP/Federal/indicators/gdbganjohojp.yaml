@@ -1,0 +1,54 @@
+access_mode:
+- open
+api: false
+api_status: uncertain
+catalog_type: Indicators catalog
+content_types:
+- indicator
+coverage:
+- location:
+    country:
+      id: JP
+      name: Japan
+    level: 20
+    macroregion:
+      id: '030'
+      name: Eastern Asia
+description: National Cancer Center graph database. Choose site, year, and measure
+  to view cancer incidence, mortality, and survival by prefecture.
+id: gdbganjohojp
+langs:
+- id: JA
+  name: Japanese
+link: https://gdb.ganjoho.jp/graph_db/index
+name: がん統計グラフデータベース
+owner:
+  link: https://www.ncc.go.jp/
+  location:
+    country:
+      id: JP
+      name: Japan
+    level: 20
+  name: 国立がん研究センター
+  type: Academy
+properties:
+  has_doi: false
+  is_national: false
+software:
+  id: custom
+  name: Custom software
+status: active
+tags:
+- statistics
+- indicators
+- health
+- cancer
+- Japan
+topics:
+- id: HEAL
+  name: Health
+  type: eudatatheme
+- id: Health
+  name: Health
+  type: iso19115
+uid: cdi00014236

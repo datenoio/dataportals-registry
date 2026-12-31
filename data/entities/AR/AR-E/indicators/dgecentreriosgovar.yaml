@@ -1,0 +1,65 @@
+access_mode:
+- open
+api: true
+api_status: active
+catalog_type: Indicators catalog
+content_types:
+- indicator
+- dataset
+coverage:
+- location:
+    country:
+      id: AR
+      name: Argentina
+    level: 30
+    macroregion:
+      id: '005'
+      name: South America
+    subregion:
+      id: AR-E
+      name: Entre Ríos
+description: 'Provincial statistics portal of Entre Ríos: thematic series pages (agriculture,
+  basic basket, rentals) with Excel downloads, a census table search tool and the
+  digital statistical yearbook.'
+endpoints:
+- type: wordpress:catalog
+  url: https://www.entrerios.gov.ar/dgec/wp-json/
+id: dgecentreriosgovar
+langs:
+- id: ES
+  name: Spanish
+link: https://www.entrerios.gov.ar/dgec/
+name: Estadística y Censos Entre Ríos (DGEC)
+owner:
+  link: https://www.entrerios.gov.ar/dgec/
+  location:
+    country:
+      id: AR
+      name: Argentina
+    level: 30
+    subregion:
+      id: AR-E
+      name: Entre Ríos
+  name: Dirección General de Estadística y Censos de Entre Ríos
+  type: Regional government
+software:
+  id: wordpress
+  name: WordPress
+status: active
+tags:
+- statistics
+- indicators
+- government
+- Argentina
+- Entre Ríos
+topics:
+- id: ECON
+  name: Economy and finance
+  type: eudatatheme
+- id: SOCI
+  name: Population and society
+  type: eudatatheme
+- id: REGI
+  name: Regions and cities
+  type: eudatatheme
+uid: cdi00014108

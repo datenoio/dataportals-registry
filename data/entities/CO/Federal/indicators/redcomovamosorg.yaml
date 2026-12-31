@@ -1,0 +1,62 @@
+access_mode:
+- open
+api: true
+api_status: active
+catalog_type: Indicators catalog
+content_types:
+- indicator
+- dataset
+coverage:
+- location:
+    country:
+      id: CO
+      name: Colombia
+    level: 20
+    macroregion:
+      id: '005'
+      name: South America
+description: 'Network of 16 citizen-monitoring programmes covering 32 Colombian cities. Publishes comparative
+  quality-of-life indicators: Encuesta de Percepción Ciudadana Comparada (interactive Power BI), Índice
+  de Ciudades Universitaria, Índice de Progreso Social, youth progress index and SDG territorialisation.'
+endpoints:
+- type: wordpress:catalog
+  url: https://redcomovamos.org/wp-json/
+id: redcomovamosorg
+langs:
+- id: ES
+  name: Spanish
+link: https://redcomovamos.org
+name: Red de Ciudades Cómo Vamos
+owner:
+  link: https://redcomovamos.org
+  location:
+    country:
+      id: CO
+      name: Colombia
+    level: 20
+  name: Red de Ciudades Cómo Vamos
+  type: Civil society
+software:
+  id: wordpress
+  name: WordPress
+status: active
+tags:
+- statistics
+- indicators
+- quality of life
+- civil society
+- Colombia
+topics:
+- id: SOCI
+  name: Population and society
+  type: eudatatheme
+- id: REGI
+  name: Regions and cities
+  type: eudatatheme
+- id: GOVE
+  name: Government and public sector
+  type: eudatatheme
+- id: Society
+  name: Society
+  type: iso19115
+uid: cdi00014264

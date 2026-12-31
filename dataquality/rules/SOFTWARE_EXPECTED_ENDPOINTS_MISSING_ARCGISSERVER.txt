@@ -1,16 +1,15 @@
 DATA QUALITY REPORT - RULE: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISSERVER
 ================================================================================
-Generated: 2026-12-10 23:08:28
+Generated: 2026-12-31 10:59:15
 Issue Type: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISSERVER
 Priority: MEDIUM
-Total Issues Found: 4
+Total Issues Found: 3
 
 Rule: Identifies records using software.id='arcgisserver' (API-capable per software definitions) that have no endpoints listed. Add at least one API endpoint for discovery and integration.
 
 === SUMMARY BY COUNTRY ===
 
 AW: 1 issue
-IL: 1 issue
 SK: 1 issue
 SM: 1 issue
 
@@ -19,7 +18,6 @@ SM: 1 issue
 gistsksk: 1 issue
 mappeonlinepasm: 1 issue
 gisinfraaw: 1 issue
-gispmatamarcoilportal: 1 issue
 
 === ISSUES ===
 
@@ -42,14 +40,6 @@ Suggested Action: Add at least one endpoint because software.id='arcgisserver' i
 File: AW/Federal/geo/gisinfraaw.yaml
 Record ID: gisinfraaw
 Country: AW
-Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISSERVER
-Field: endpoints
-Current Value: {"software_id": "arcgisserver", "has_api": "Yes", "endpoints_count": 0}
-Suggested Action: Add at least one endpoint because software.id='arcgisserver' is marked as API-capable in software definitions
-
-File: IL/IL-D/geo/gispmatamarcoilportal.yaml
-Record ID: gispmatamarcoilportal
-Country: IL
 Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_ARCGISSERVER
 Field: endpoints
 Current Value: {"software_id": "arcgisserver", "has_api": "Yes", "endpoints_count": 0}

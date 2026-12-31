@@ -1,0 +1,24 @@
+DATA QUALITY REPORT - COUNTRY: TW
+================================================================================
+Generated: 2026-12-31 10:59:15
+Country Code: TW
+Total Records with Issues: 1
+Total Issues Found: 1
+
+=== ISSUES BY TYPE ===
+
+[SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PXWEB]
+Count: 1
+Priority: MEDIUM
+
+File: TW/TW-TPE/indicators/pxwebcagovtaipei.yaml
+Record ID: pxwebcagovtaipei
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PXWEB
+Field: endpoints
+Current Value: {'software_id': 'pxweb', 'has_api': 'Yes', 'endpoints_count': 0}
+Suggested Action: Add at least one endpoint because software.id='pxweb' is marked as API-capable in software definitions
+
+
+=== SUMMARY BY ISSUE TYPE ===
+
+SOFTWARE_EXPECTED_ENDPOINTS_MISSING_PXWEB: 1 issue

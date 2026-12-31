@@ -1,0 +1,59 @@
+access_mode:
+- open
+api: true
+api_status: active
+catalog_type: Indicators catalog
+content_types:
+- indicator
+coverage:
+- location:
+    country:
+      id: BR
+      name: Brazil
+    level: 30
+    macroregion:
+      id: '005'
+      name: South America
+    subregion:
+      id: BR-SE
+      name: Sergipe
+description: 'Observatório de Sergipe vinculado à Seplan: painéis interativos (RAIS,
+  Novo CAGED, contas municipais), Sergipe em Números e séries estatísticas estaduais.'
+endpoints:
+- type: wordpress:catalog
+  url: https://observatorio.se.gov.br/wp-json/
+id: observatoriosegovbr
+langs:
+- id: PT
+  name: Portuguese
+link: https://observatorio.se.gov.br/
+name: Observatório de Sergipe
+owner:
+  link: https://www.se.gov.br/
+  location:
+    country:
+      id: BR
+      name: Brazil
+    level: 30
+    subregion:
+      id: BR-SE
+      name: Sergipe
+  name: Secretaria Especial de Planejamento, Orçamento e Inovação de Sergipe
+  type: Regional government
+software:
+  id: wordpress
+  name: WordPress
+status: active
+tags:
+- statistics
+- indicators
+- government
+- Brazil
+topics:
+- id: GOVE
+  name: Government and public sector
+  type: eudatatheme
+- id: Society
+  name: Society
+  type: iso19115
+uid: cdi00014152

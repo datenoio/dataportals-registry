@@ -1,9 +1,9 @@
 DATA QUALITY REPORT - COUNTRY: DE
 ================================================================================
-Generated: 2026-12-10 23:08:28
+Generated: 2026-12-31 10:59:15
 Country Code: DE
-Total Records with Issues: 26
-Total Issues Found: 34
+Total Records with Issues: 40
+Total Issues Found: 62
 
 === ISSUES BY TYPE ===
 
@@ -19,8 +19,50 @@ Current Value: None
 Suggested Action: Add owner organization website URL
 
 [MISSING_TAGS]
-Count: 7
+Count: 21
 Priority: LOW
+
+File: DE/DE-MV/indicators/rathausrostockdestadtbereichskatalog.yaml
+Record ID: rathausrostockdestadtbereichskatalog
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: DE/DE-NW/indicators/datenatlaskreissoestde.yaml
+Record ID: datenatlaskreissoestde
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: DE/DE-NW/indicators/www2bonndestrukturdatenatlas.yaml
+Record ID: www2bonndestrukturdatenatlas
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: DE/DE-NW/indicators/wwwduesseldorfdewohnquartiere.yaml
+Record ID: wwwduesseldorfdewohnquartiere
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: DE/DE-HH/indicators/wwwstatistiknorddemetropolregion.yaml
+Record ID: wwwstatistiknorddemetropolregion
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: DE/DE-SN/indicators/wwwdresdendeauskunftatlas.yaml
+Record ID: wwwdresdendeauskunftatlas
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
 
 File: DE/DE-SN/indicators/statistikdresdendedemografiemonitor.yaml
 Record ID: statistikdresdendedemografiemonitor
@@ -31,6 +73,62 @@ Suggested Action: Extract tags from description and catalog_type
 
 File: DE/DE-SN/indicators/statistikdresdendeprognosemonitor.yaml
 Record ID: statistikdresdendeprognosemonitor
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: DE/DE-SH/indicators/serviceschleswigflensburgdesozialbericht.yaml
+Record ID: serviceschleswigflensburgdesozialbericht
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: DE/DE-BY/indicators/mstatistikmuenchendeindikatorenatlas.yaml
+Record ID: mstatistikmuenchendeindikatorenatlas
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: DE/DE-BY/indicators/onlineservice2nuernbergdebezirksatlas.yaml
+Record ID: onlineservice2nuernbergdebezirksatlas
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: DE/DE-BY/indicators/mstatistikmuenchendemonatszahlenmonitoring.yaml
+Record ID: mstatistikmuenchendemonatszahlenmonitoring
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: DE/DE-HE/indicators/statistikportalfrankfurtde.yaml
+Record ID: statistikportalfrankfurtde
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: DE/DE-HE/indicators/statistikportalfrankfurtdegrossstaedte.yaml
+Record ID: statistikportalfrankfurtdegrossstaedte
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: DE/DE-BW/indicators/ibbwbwdedatenatlas.yaml
+Record ID: ibbwbwdedatenatlas
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: DE/DE-NI/indicators/informiertosnabrueckdekosmos.yaml
+Record ID: informiertosnabrueckdekosmos
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
@@ -72,8 +170,50 @@ Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
 [MISSING_TOPICS]
-Count: 7
+Count: 21
 Priority: LOW
+
+File: DE/DE-MV/indicators/rathausrostockdestadtbereichskatalog.yaml
+Record ID: rathausrostockdestadtbereichskatalog
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: DE/DE-NW/indicators/datenatlaskreissoestde.yaml
+Record ID: datenatlaskreissoestde
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: DE/DE-NW/indicators/www2bonndestrukturdatenatlas.yaml
+Record ID: www2bonndestrukturdatenatlas
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: DE/DE-NW/indicators/wwwduesseldorfdewohnquartiere.yaml
+Record ID: wwwduesseldorfdewohnquartiere
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: DE/DE-HH/indicators/wwwstatistiknorddemetropolregion.yaml
+Record ID: wwwstatistiknorddemetropolregion
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: DE/DE-SN/indicators/wwwdresdendeauskunftatlas.yaml
+Record ID: wwwdresdendeauskunftatlas
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
 
 File: DE/DE-SN/indicators/statistikdresdendedemografiemonitor.yaml
 Record ID: statistikdresdendedemografiemonitor
@@ -84,6 +224,62 @@ Suggested Action: Add relevant topics based on catalog_type and description
 
 File: DE/DE-SN/indicators/statistikdresdendeprognosemonitor.yaml
 Record ID: statistikdresdendeprognosemonitor
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: DE/DE-SH/indicators/serviceschleswigflensburgdesozialbericht.yaml
+Record ID: serviceschleswigflensburgdesozialbericht
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: DE/DE-BY/indicators/mstatistikmuenchendeindikatorenatlas.yaml
+Record ID: mstatistikmuenchendeindikatorenatlas
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: DE/DE-BY/indicators/onlineservice2nuernbergdebezirksatlas.yaml
+Record ID: onlineservice2nuernbergdebezirksatlas
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: DE/DE-BY/indicators/mstatistikmuenchendemonatszahlenmonitoring.yaml
+Record ID: mstatistikmuenchendemonatszahlenmonitoring
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: DE/DE-HE/indicators/statistikportalfrankfurtde.yaml
+Record ID: statistikportalfrankfurtde
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: DE/DE-HE/indicators/statistikportalfrankfurtdegrossstaedte.yaml
+Record ID: statistikportalfrankfurtdegrossstaedte
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: DE/DE-BW/indicators/ibbwbwdedatenatlas.yaml
+Record ID: ibbwbwdedatenatlas
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: DE/DE-NI/indicators/informiertosnabrueckdekosmos.yaml
+Record ID: informiertosnabrueckdekosmos
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
@@ -293,8 +489,8 @@ Suggested Action: Add at least one endpoint because software.id='wordpress' is m
 === SUMMARY BY ISSUE TYPE ===
 
 MISSING_OWNER_LINK: 1 issue
-MISSING_TAGS: 7 issues
-MISSING_TOPICS: 7 issues
+MISSING_TAGS: 21 issues
+MISSING_TOPICS: 21 issues
 PLACEHOLDER_TITLE: 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL: 4 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DSPACE: 2 issues

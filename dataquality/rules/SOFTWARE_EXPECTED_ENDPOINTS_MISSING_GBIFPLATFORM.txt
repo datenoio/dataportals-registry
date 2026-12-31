@@ -1,9 +1,9 @@
 DATA QUALITY REPORT - RULE: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GBIFPLATFORM
 ================================================================================
-Generated: 2026-12-10 23:08:28
+Generated: 2026-12-31 10:59:15
 Issue Type: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GBIFPLATFORM
 Priority: MEDIUM
-Total Issues Found: 2
+Total Issues Found: 3
 
 Rule: Identifies records using software.id='gbifplatform' (API-capable per software definitions) that have no endpoints listed. Add at least one API endpoint for discovery and integration.
 
@@ -11,11 +11,13 @@ Rule: Identifies records using software.id='gbifplatform' (API-capable per softw
 
 CH: 1 issue
 NO: 1 issue
+NP: 1 issue
 
 === SUMMARY BY RECORD ===
 
 datalivingnorwayno: 1 issue
 swissnatcollch: 1 issue
+hkhbificimodorg: 1 issue
 
 === ISSUES ===
 
@@ -30,6 +32,14 @@ Suggested Action: Add at least one endpoint because software.id='gbifplatform' i
 File: CH/Federal/scientific/swissnatcollch.yaml
 Record ID: swissnatcollch
 Country: CH
+Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GBIFPLATFORM
+Field: endpoints
+Current Value: {"software_id": "gbifplatform", "has_api": "Yes", "endpoints_count": 0}
+Suggested Action: Add at least one endpoint because software.id='gbifplatform' is marked as API-capable in software definitions
+
+File: NP/Federal/scientific/hkhbificimodorg.yaml
+Record ID: hkhbificimodorg
+Country: NP
 Issue: SOFTWARE_EXPECTED_ENDPOINTS_MISSING_GBIFPLATFORM
 Field: endpoints
 Current Value: {"software_id": "gbifplatform", "has_api": "Yes", "endpoints_count": 0}

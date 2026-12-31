@@ -1,15 +1,22 @@
 DATA QUALITY REPORT - COUNTRY: CN
 ================================================================================
-Generated: 2026-12-10 23:08:28
+Generated: 2026-12-31 10:59:15
 Country Code: CN
-Total Records with Issues: 5
-Total Issues Found: 6
+Total Records with Issues: 9
+Total Issues Found: 14
 
 === ISSUES BY TYPE ===
 
 [MISSING_TAGS]
-Count: 1
+Count: 5
 Priority: LOW
+
+File: CN/CN-CQ/indicators/datatjjcqgovcn.yaml
+Record ID: datatjjcqgovcn
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
 
 File: CN/CN-HA/opendata/wwwlhzwfwgovcn.yaml
 Record ID: wwwlhzwfwgovcn
@@ -18,12 +25,61 @@ Field: tags
 Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
+File: CN/CN-NX/indicators/datatjnxgovcn.yaml
+Record ID: datatjnxgovcn
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: CN/CN-GX/indicators/gxsjtjjgxzfgovcn.yaml
+Record ID: gxsjtjjgxzfgovcn
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: CN/CN-HB/indicators/tjjhubeigovcn.yaml
+Record ID: tjjhubeigovcn
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
 [MISSING_TOPICS]
-Count: 1
+Count: 5
 Priority: LOW
+
+File: CN/CN-CQ/indicators/datatjjcqgovcn.yaml
+Record ID: datatjjcqgovcn
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
 
 File: CN/CN-HA/opendata/wwwlhzwfwgovcn.yaml
 Record ID: wwwlhzwfwgovcn
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: CN/CN-NX/indicators/datatjnxgovcn.yaml
+Record ID: datatjnxgovcn
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: CN/CN-GX/indicators/gxsjtjjgxzfgovcn.yaml
+Record ID: gxsjtjjgxzfgovcn
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: CN/CN-HB/indicators/tjjhubeigovcn.yaml
+Record ID: tjjhubeigovcn
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
@@ -68,7 +124,7 @@ Suggested Action: Add at least one endpoint because software.id='tripal' is mark
 
 === SUMMARY BY ISSUE TYPE ===
 
-MISSING_TAGS: 1 issue
-MISSING_TOPICS: 1 issue
+MISSING_TAGS: 5 issues
+MISSING_TOPICS: 5 issues
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_DRUPAL: 1 issue
 SOFTWARE_EXPECTED_ENDPOINTS_MISSING_TRIPAL: 3 issues

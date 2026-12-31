@@ -1,0 +1,62 @@
+access_mode:
+- open
+api: true
+api_status: active
+catalog_type: Open data portal
+content_types:
+- dataset
+coverage:
+- location:
+    country:
+      id: CL
+      name: Chile
+    level: 30
+    macroregion:
+      id: '005'
+      name: South America
+    subregion:
+      id: CL-AR
+      name: La Araucanía
+description: DKAN open data catalog of the Municipality of Temuco (Ilustre Municipalidad
+  de Temuco). Publishes municipal datasets on the DKAN platform, covering local
+  government, transparency, and city services data for the Araucanía Region capital.
+endpoints:
+- type: dkan:metastore
+  url: https://datos.temuco.cl/docroot/api/1/metastore/schemas/dataset/items
+id: datostemucocl
+langs:
+- id: ES
+  name: Spanish
+link: https://datos.temuco.cl
+name: Datos Abiertos Temuco
+owner:
+  link: https://www.temuco.cl
+  location:
+    country:
+      id: CL
+      name: Chile
+    level: 30
+    subregion:
+      id: CL-AR
+      name: La Araucanía
+  name: Municipalidad de Temuco
+  type: Local government
+properties:
+  is_national: false
+rights:
+  license_id: null
+  license_name: null
+  license_url: null
+software:
+  id: dkan
+  name: DKAN
+status: active
+tags:
+- municipal
+- transparency
+- DKAN
+topics:
+- id: GOVE
+  name: Government and public sector
+  type: eudatatheme
+uid: cdi00014271

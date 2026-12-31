@@ -1,9 +1,9 @@
 DATA QUALITY REPORT - COUNTRY: NG
 ================================================================================
-Generated: 2026-12-10 23:08:28
+Generated: 2026-12-31 10:59:15
 Country Code: NG
-Total Records with Issues: 2
-Total Issues Found: 6
+Total Records with Issues: 5
+Total Issues Found: 12
 
 === ISSUES BY TYPE ===
 
@@ -30,11 +30,32 @@ Current Value: None
 Suggested Action: Add owner organization website URL
 
 [MISSING_TAGS]
-Count: 2
+Count: 5
 Priority: LOW
 
 File: NG/NG-KD/indicators/ghskdbsng.yaml
 Record ID: ghskdbsng
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NG/Federal/indicators/msdatfmohconnectgovng.yaml
+Record ID: msdatfmohconnectgovng
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NG/Federal/indicators/ndicdatabankorg.yaml
+Record ID: ndicdatabankorg
+Issue: MISSING_TAGS
+Field: tags
+Current Value: []
+Suggested Action: Extract tags from description and catalog_type
+
+File: NG/Federal/indicators/nigeriafoodpricetrackingng.yaml
+Record ID: nigeriafoodpricetrackingng
 Issue: MISSING_TAGS
 Field: tags
 Current Value: []
@@ -48,11 +69,32 @@ Current Value: []
 Suggested Action: Extract tags from description and catalog_type
 
 [MISSING_TOPICS]
-Count: 2
+Count: 5
 Priority: LOW
 
 File: NG/NG-KD/indicators/ghskdbsng.yaml
 Record ID: ghskdbsng
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NG/Federal/indicators/msdatfmohconnectgovng.yaml
+Record ID: msdatfmohconnectgovng
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NG/Federal/indicators/ndicdatabankorg.yaml
+Record ID: ndicdatabankorg
+Issue: MISSING_TOPICS
+Field: topics
+Current Value: []
+Suggested Action: Add relevant topics based on catalog_type and description
+
+File: NG/Federal/indicators/nigeriafoodpricetrackingng.yaml
+Record ID: nigeriafoodpricetrackingng
 Issue: MISSING_TOPICS
 Field: topics
 Current Value: []
@@ -70,8 +112,8 @@ Suggested Action: Add relevant topics based on catalog_type and description
 
 MISSING_DESCRIPTION: 1 issue
 MISSING_OWNER_LINK: 1 issue
-MISSING_TAGS: 2 issues
-MISSING_TOPICS: 2 issues
+MISSING_TAGS: 5 issues
+MISSING_TOPICS: 5 issues
 
 === RECORDS WITH MULTIPLE ISSUES (3+) ===
 
