@@ -1018,12 +1018,6 @@ Public Contour BI **indicator / report catalog**. Keep listed indicators or publ
 
 **Keep:** listed indicators or published reports. **Drop:** viewer-only map frames and intranet Contour.
 
-## Data Insight (`datainsight`) {#datainsight}
-
-Harvest only a **public** insight dataset list. Drop Veritas enterprise consoles and internal BI. Stop on `401`/`403`. Public catalogs are rare — if the UI is login-only, do not harvest.
-
-**Keep:** a public insight **dataset list**. **Drop:** Veritas enterprise consoles and internal BI.
-
 ## Data VAVT (`datavavt`) {#datavavt}
 
 ```text
@@ -1041,7 +1035,6 @@ Keep **public indicator tables**. Drop intranet VA/VT copies and login-only anal
 | `statplanet` | see above | Vendor demos; World Bank viewers |
 | `datavavt` | see above | Intranet |
 | `bicontour` | see above | Viewer-only |
-| `datainsight` | see above | Internal BI |
 
 ## GeCO-sys OpenData (`gecoopendata`) {#gecoopendata}
 

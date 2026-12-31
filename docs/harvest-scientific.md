@@ -961,6 +961,10 @@ GET https://preprints.arphahub.com/oai?verb=ListRecords&metadataPrefix=oai_dc
 
 **Keep:** preprints and data-bearing article records (occurrence/checklist/treatment data articles with DOIs). **Drop:** journal news, issue tables of contents, and full HTML article bodies; Pensoft journal *data* portals are `gbifplatform` — harvest those via [harvest-biodiversity.md](harvest-biodiversity.md#gbifplatform), not ARPHA OAI.
 
+## D4Science (`d4science`) {#d4science}
+
+**Keep:** **public catalogue items** on the VRE (gCat / documented dataset list). **Drop:** workspace files, private VREs, and d4science.org marketing. Stop on `401`.
+
 ## Dataset-native platforms (short)
 
 Little publication noise. Still skip non-dataset objects.

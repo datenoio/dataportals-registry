@@ -20,6 +20,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - OAI-PMH addresses of 49 DSpace catalogs list records; 4 dead DSpace portals are `inactive`.
 - Endpoints of GBIF hosted portals are limited to their own datasets.
 - Rebuild dataset exports to match source YAML: **43,600** catalogs, **0** scheduled, **790** software.
+- `d4science` moves from Open data portal to Scientific data repository, the type of all 3 catalogs that use it; `thredds` has subtype `protocol_or_api_server`.
+
+### Fixed
+
+- Software definitions: owners of `ceic`, `colectica`, `inaturalist`, `jkan`, `magda`, `opengov`, `opensdg`, and `wikibase`, and the owner country of `contao`.
+- Software definitions: wrong `metadata_support` flags in 14 records. `pygeoapi` serves OGC API and STAC, not CSW, WMS, WFS, or WCS. `librecat` has an API (OAI-PMH).
+- Software definitions: dead or archived repository links of `copernicusdhus`, `dkan`, `dspacecris`, `gen3`, `gravitee`, `jkan`, `mapbender`, `nyudatacatalog`, `opengeoportal`, `qgiscloud`, `scicat`, and `thredds`.
+- Software definitions: licenses of `databus`, `gc2`, `geotrek`, `gisquick`, `opengeoportal`, `phaidra`, `stacbrowser`, and `statplanet` match their repositories.
+- UNCTADstat (`cdi00001972`) uses `custom` instead of `datainsight`, an unrelated Veritas product for corporate files.
+
+### Removed
+
+- Software definition `datainsight`: no catalog uses it. The registry now has **789** software definitions.
 
 ## [1.28.0] - 2026-12-11
 

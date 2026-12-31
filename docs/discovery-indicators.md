@@ -1439,18 +1439,6 @@ Global Change Data Lab indicator catalog. Hub: [ourworldindata.org](https://ourw
 | Censys | `web.names: "ourworldindata.org"` |
 | FOFA | `host="ourworldindata.org"` |
 
-## Data Insight (`datainsight`) {#datainsight}
-
-Veritas Data Insight is enterprise unstructured-data intelligence. Product: [veritas.com](https://www.veritas.com/insights/data-insight). Public catalogs are rare.
-
-**Confirm:** GET a **public** dataset/catalog UI. Skip enterprise-only consoles and login walls. Stop on `401`.
-
-| Tool | Query |
-|------|-------|
-| Google | `"Veritas" "Data Insight" (catalog OR "open data")` |
-| Censys | `web.endpoints.http.body: "Data Insight"` |
-| FOFA | `body="Data Insight"` |
-
 ## Other indicator platforms
 
 | `software.id` | Where to look | Typical query |
@@ -1479,7 +1467,6 @@ Veritas Data Insight is enterprise unstructured-data intelligence. Product: [ver
 | `estat` | see above | |
 | `sidra` | see above | |
 | `fingertips` | see above | |
-| `datainsight` | see above | |
 
 National statistical office homepages often link “database”, “statbank”, “PC-Axis”, “SDMX”. Follow those links rather than guessing software from the NSO CMS.
 

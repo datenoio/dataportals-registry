@@ -1,5 +1,5 @@
 category: Scientific data repository
-subtype: domain_data_infrastructure
+subtype: protocol_or_api_server
 datatypes:
   datasets: 'Yes'
   fields: 'No'
@@ -35,7 +35,7 @@ metadata_support:
   sdmx: 'No'
   stac: 'No'
   swordapi: 'No'
-  wcs: 'No'
+  wcs: 'Yes'
   wfs: 'No'
   wms: 'Yes'
 name: Thredds
@@ -47,9 +47,9 @@ rights_management:
   supports_licenses: 'No'
 storage_type: Raw
 type: Software
-repository_url: https://github.com/Unidata/thredds
-documentation_url: https://docs.unidata.ucar.edu/thredds/current/tds/
-version: 4.6.21
+repository_url: https://github.com/Unidata/tds
+documentation_url: https://docs.unidata.ucar.edu/tds/current/userguide/index.html
+version: '5.12'
 export_formats:
 - BibTeX
 - GeoJSON
@@ -60,8 +60,9 @@ export_formats:
 - XML
 capabilities:
 - WMS service
+- WCS service
 - OPeNDAP access
 - NetCDF Subset Service
 - THREDDS Catalog discovery
-changelog_url: https://github.com/Unidata/thredds/releases
-last_updated: '2026-03-31T12:00:00Z'
+changelog_url: https://github.com/Unidata/tds/releases
+last_updated: '2026-12-31T00:00:00Z'
